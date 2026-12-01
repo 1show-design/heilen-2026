@@ -525,7 +525,6 @@ body { padding-bottom: 52px; }
   .nav-bar { gap: 0 28px; }
 }
 .home .hero-frame-main { height: min(50svh, 480px); }
-.home .hero-frame-main img { object-position: 60% 60%; }
 @media (min-width: 720px) { .home .hero-frame-main { height: max(420px, min(calc(100svh - var(--hh) - 360px), 800px)); } }   /* 11/1: 핵심 가치 3줄까지 첫 화면 안에 → 12/1: 글을 사진 밖으로 꺼내며 사진을 조금 키움 */
 .cta-top { margin: 4px 0 18px; grid-template-columns: 1fr 1fr; gap: 10px; }
 .cta-top .btn { min-height: 48px; padding-left: 8px; padding-right: 8px; font-size: .9rem; }
@@ -857,7 +856,7 @@ figure.meals figcaption { grid-column: 1 / -1; }
 .page-home .cards figure img { border-radius: 18px; }
 .page-home .home > figure.garden img { object-position: 50% 50%; }
 .page-home p.more a, .page-home .doctor-link a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid #d9cdbd; background: #fff; color: #2a2622; text-decoration: none; }
-.page-home section[aria-labelledby="sec-sangdam"] { background: #00469b; color: #fff; padding-bottom: 36px; }
+.page-home.page-home main > section[aria-labelledby="sec-sangdam"]:not(.gaeyo):not(.related) { background: #00469b; color: #fff; padding-bottom: 36px; }
 .page-home section[aria-labelledby="sec-sangdam"] h2, .page-home section[aria-labelledby="sec-sangdam"] p, .page-home section[aria-labelledby="sec-sangdam"] a:not(.btn) { color: #fff; }
 .page-home section[aria-labelledby="sec-sangdam"] .btn:not(.primary) { background: #fff; border-color: #fff; color: #00469b; }
 .page-home section.gaeyo { background: #fff; }
@@ -875,7 +874,6 @@ html:not(.show-marks) .slot-badge { display: none; }
 /* 12/1 총괄 창 검증 반영
    - 빈 사진 자리(data-slot-empty)는 공개 화면에서 접는다. 사진 넣기 도구는 html.show-marks 를 붙이면 다시 보인다.
      병실 카드의 특실 칸은 사진 자리만 접고 「특실」 이름(링크)은 남긴다. 두 장 나란히(.pair)에서 빈 자리가 접히면 남은 사진이 한 줄을 다 쓴다.
-   - 휴대폰 첫 화면 큰 사진: 위쪽 천장을 줄이고 가구·조명이 더 보이게 조금 당겨 아래쪽을 중심으로.
    - 휴대폰 둘째 사진(치료식): 큰 사진과 같은 12px 안쪽 여백에 모서리를 둥글게. */
 html:not(.show-marks) [data-slot-empty]:not(.slot-badge) { display: none; }
 html:not(.show-marks) .pair:has(> [data-slot-empty]) { grid-template-columns: 1fr; }
@@ -887,9 +885,17 @@ html:not(.show-marks) .cards.rooms > .r-main:has(> [data-slot-empty]) .room-cap 
   html:not(.show-marks) .cards.rooms > .r-main:has(> [data-slot-empty]) { grid-column: span 2; }
 }
 @media (max-width: 719px) {
-  .page-home .home .hero-frame-main img { object-position: 62% 100%; transform: scale(1.35); transform-origin: 62% 100%; }
   .page-home .home > figure.garden { margin-left: 12px; margin-right: 12px; }
 }
 /* 식사 종류 사진이 아직 없으면: 사진 자리는 접고 이름만 작은 칸으로(빈 4:3 상자가 줄지어 보이지 않게) */
 html:not(.show-marks) .cards.diets > div:has(> [data-slot-empty]) .room-cap { margin: 0; padding: 14px 8px; text-align: center; background: var(--paper-soft); border: 1px solid var(--line); border-radius: 14px; font-size: .85rem; }
 html:not(.show-marks) .cards.diets:has(> div > [data-slot-empty]) { row-gap: 10px; }
+/* 12/1 첫 화면 큰 사진은 벚꽃 핀 건물 외관 그대로(디렉터, 총괄 창 전달). PC 의 낮은 띠에서 시계탑 글자와 벚꽃이 함께 보이게
+   첫 화면에서만 사진 틀을 가운데 1200px 폭으로 좁히고 높이를 올려 사진 세로의 4분의 3 가량이 보이게 한다. 휴대폰은 기본값(42% 55%)으로 건물 전체가 보인다. */
+@media (min-width: 960px) {
+  .page-home .home .hero-frame-main { width: min(calc(100% - 48px), 1200px); justify-self: center; margin: 0; height: max(520px, min(calc(100svh - var(--hh) - 150px), 700px)); border-radius: 0 0 36px 36px; }
+  .page-home .home .hero-frame-main img { object-position: 50% 40%; }
+}
+
+/* 12/1 디렉터 「이것은 삭제」: 첫 화면 큰 제목은 화면에서 숨기고 검색·화면 읽기용으로만 남긴다. 사진 아래 상담 버튼 두 개는 지움(위쪽 띠·아래 고정 버튼에 있음). */
+.page-home .home h1.h1-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
