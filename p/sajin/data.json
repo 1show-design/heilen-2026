@@ -1,0 +1,4055 @@
+{
+ "made": "2026-12-01 15:40",
+ "pages": [
+  {
+   "file": "index.html",
+   "title": "첫 화면",
+   "sections": [
+    "입원·단기입원·외래 진료",
+    "온열암치료실",
+    "치료받으며 머무는 메디컬레지던스",
+    "의료진 소개",
+    "암정보 도서관",
+    "인증 내역",
+    "협력 병원",
+    "함께 보기",
+    "상담",
+    "병원 개요"
+   ]
+  },
+  {
+   "file": "ipwon.html",
+   "title": "암요양병원 입원 안내",
+   "sections": [
+    "입원 상담과 예약",
+    "병실 고르기",
+    "입원 준비와 오시는 날",
+    "입원 첫날",
+    "지내시는 동안",
+    "대학병원·암병원에 다녀오실 때",
+    "밤사이와 응급 상황",
+    "입원 기간과 퇴원",
+    "자주 묻는 질문",
+    "함께 보기",
+    "더 읽어 보기"
+   ]
+  },
+  {
+   "file": "chiryo.html",
+   "title": "치료실 안내",
+   "sections": [
+    "치료와 프로그램 안내",
+    "온열암치료실",
+    "암재활치료실",
+    "림프관리실",
+    "면역 및 통증 치료실",
+    "외래센터 블룸",
+    "2층 회복 정원과 황토 어싱장",
+    "층별 안내",
+    "부작용·합병증 관리",
+    "증상 및 분야별 진료 지침과 관리",
+    "자주 묻는 질문",
+    "함께 보기",
+    "더 읽어 보기"
+   ]
+  },
+  {
+   "file": "oerae.html",
+   "title": "단기입원·외래 회복치료 안내",
+   "sections": [
+    "입원 · 단기입원 · 외래 안내",
+    "필요한 기간만 입원하는 단기입원",
+    "외래 회복치료 7종",
+    "외래 일정은 어떻게 짜나요",
+    "입원 중 대학병원·암병원 외래 진료",
+    "퇴원 후에도 이어집니다",
+    "자주 묻는 질문",
+    "함께 보기",
+    "더 읽어 보기"
+   ]
+  },
+  {
+   "file": "program.html",
+   "title": "프로그램 안내",
+   "sections": [
+    "마음을 돌보는 정서 회복 프로그램",
+    "몸을 움직이는 운동치료 프로그램",
+    "암을 이기는 암치료 학습 프로그램",
+    "요일과 일자",
+    "예정 행사",
+    "지난 행사",
+    "참여 안내",
+    "함께 보기",
+    "더 읽어 보기"
+   ]
+  },
+  {
+   "file": "hoebok.html",
+   "title": "림프부종·통증·영양·피로·퇴원 후 관리",
+   "sections": [
+    "림프부종",
+    "통증",
+    "영양·식사",
+    "피로·체력",
+    "퇴원 후",
+    "자주 묻는 질문",
+    "함께 보기",
+    "더 읽어 보기"
+   ]
+  },
+  {
+   "file": "uiryojin.html",
+   "title": "의료진 소개",
+   "sections": [
+    "간호부",
+    "자주 묻는 질문",
+    "함께 보기",
+    "더 읽어 보기"
+   ]
+  },
+  {
+   "file": "osineungil.html",
+   "title": "오시는 길·면회 안내",
+   "sections": [
+    "위치 안내",
+    "지도로 길 찾기",
+    "면회는 어디서 하나요",
+    "병원 주변",
+    "자주 묻는 질문",
+    "함께 보기",
+    "더 읽어 보기"
+   ]
+  },
+  {
+   "file": "doseogwan.html",
+   "title": "암정보 도서관",
+   "sections": [
+    "새로 들어온 자료",
+    "암종별 서가",
+    "상황별 서가",
+    "영상 자료실",
+    "자문의 칼럼",
+    "다른 안내에서 답하는 질문",
+    "함께 보기",
+    "더 읽어 보기"
+   ]
+  },
+  {
+   "file": "faq.html",
+   "title": "암요양병원 자주 묻는 질문",
+   "sections": [
+    "암 관련",
+    "입퇴원 관련",
+    "병원 관련",
+    "프로그램 관련",
+    "비용 관련",
+    "함께 보기",
+    "더 읽어 보기"
+   ]
+  },
+  {
+   "file": "amjong.html",
+   "title": "암종별 회복 안내",
+   "sections": [
+    "암종별 안내",
+    "암종을 가리지 않고 같은 기준으로 관리합니다",
+    "함께 보기",
+    "더 읽어 보기"
+   ]
+  },
+  {
+   "file": "amjong-gapsangseonam.html",
+   "title": "갑상선암 수술 후 회복 안내",
+   "sections": [
+    "갑상선암 치료는 어떤 흐름으로 이어지나요",
+    "입원 첫날 — 이비인후과 주치의 진료로 시작합니다",
+    "입원 중 받으실 수 있는 치료",
+    "방사성요오드 치료 전후 — 치료 전에는 저요오드식, 치료 후에는 격리 1인 병실",
+    "퇴원 후 — 단기입원과 외래 진료로 이어 갑니다",
+    "식사 — 영양컨시어지",
+    "힐링 프로그램 — 수술과 치료에 따라 참여가 달라집니다",
+    "입원 생활 — 생활까지 배려한 병원 환경",
+    "안심 픽업과 오시는 길",
+    "자주 묻는 질문",
+    "함께 보기",
+    "더 읽어 보기"
+   ]
+  },
+  {
+   "file": "amjong-yubangam.html",
+   "title": "유방암 치료 단계별 회복 안내",
+   "sections": [
+    "유방암 치료는 어떤 순서로 이어지나요",
+    "이용 방법 — 환자의 상황에 따라 입원, 외래 진료 방법을 결정합니다",
+    "수술 후 관리",
+    "어느 단계든 · 면역 · 온열 치료",
+    "항암 · 방사선 시기의 치료",
+    "재활 · 식이 · 일상 복귀 준비",
+    "마음 회복 · 힐링 프로그램",
+    "입원 생활",
+    "안심 픽업과 오시는 길",
+    "자주 묻는 질문",
+    "함께 보기",
+    "더 읽어 보기"
+   ]
+  },
+  {
+   "file": "amjong-pyeam.html",
+   "title": "폐암 수술 후 회복 안내",
+   "sections": [
+    "폐암 치료는 어떤 순서로 이어지나요",
+    "수술 후 관리와 일상 복귀",
+    "수술 후 걱정",
+    "치료 항목",
+    "항암 중 걱정",
+    "입원과 외래 이용",
+    "힐링 프로그램 · 운동",
+    "안심 픽업과 오시는 길",
+    "자주 묻는 질문",
+    "함께 보기",
+    "더 읽어 보기"
+   ]
+  },
+  {
+   "file": "amjong-jeollipseonam.html",
+   "title": "전립선암 수술 후 회복 안내",
+   "sections": [
+    "전립선암 치료는 어떤 순서로 이어지나요",
+    "이용 방법 — 환자의 상황에 따라 입원, 외래 진료 방법을 결정합니다",
+    "수술 후 관리",
+    "소변이 새는 것과 배뇨 변화",
+    "골반저근 운동",
+    "로봇 수술 후 회복 입원",
+    "치료 항목",
+    "마음 회복 · 힐링 프로그램",
+    "퇴원 후 외래 진료로 이어지는 회복",
+    "안심 픽업과 오시는 길",
+    "함께 보기",
+    "더 읽어 보기"
+   ]
+  },
+  {
+   "file": "amjong-wiam.html",
+   "title": "위암 수술 후 회복 안내",
+   "sections": [
+    "위 절제 후 식사",
+    "식사 후 불편할 때",
+    "수술 후 체중 변화",
+    "수술 전 근육과 체력",
+    "수술 후 입원과 외래",
+    "자주 묻는 질문",
+    "함께 보기",
+    "더 읽어 보기"
+   ]
+  },
+  {
+   "file": "amjong-daejangam.html",
+   "title": "대장암·직장암 수술 후 회복 안내",
+   "sections": [
+    "수술 후 배변 변화",
+    "장루와 병실",
+    "항암 중 관리",
+    "수술하지 않고 지켜보는 기간",
+    "수술을 기다리는 동안",
+    "자주 묻는 질문",
+    "함께 보기",
+    "더 읽어 보기"
+   ]
+  },
+  {
+   "file": "amjong-ganam.html",
+   "title": "간암·담도암 치료 중 회복 안내",
+   "sections": [
+    "색전술을 받고 바로 요양병원에 가도 되나요?",
+    "먹는 표적항암제를 복용 중인데 입원할 수 있나요?",
+    "담도암 항암 중 메스껍고 못 먹을 때는 어떻게 하나요?",
+    "담낭암 수술 후 식사는 어떻게 해야 하나요?",
+    "간암 회복에는 무엇을 챙겨야 하나요?",
+    "자주 묻는 질문",
+    "함께 보기",
+    "더 읽어 보기"
+   ]
+  },
+  {
+   "file": "amjong-buinam.html",
+   "title": "난소암·자궁내막암·자궁경부암 수술 후 회복 안내",
+   "sections": [
+    "수술 후 회복",
+    "항암 중 관리",
+    "다리 붓기와 림프 관리",
+    "외래 진료로 이어가는 회복",
+    "입원 생활",
+    "자주 묻는 질문",
+    "함께 보기",
+    "더 읽어 보기"
+   ]
+  },
+  {
+   "file": "amjong-sikdoam.html",
+   "title": "식도암 수술 후 회복 안내",
+   "sections": [
+    "식도암 수술 후 식사는 어떻게 올려 가나요?",
+    "수술 후 죽도 못 먹을 때 영양은 어떻게 채우나요?",
+    "스텐트 시술 후 먹는데도 체중이 늘지 않으면 어떻게 하나요?",
+    "식도암 수술 후 눕는 자세와 병실은 어떻게 되나요?",
+    "체중이 많이 빠졌는데 항암이나 방사선 치료를 받을 수 있나요?",
+    "자주 묻는 질문",
+    "함께 보기",
+    "더 읽어 보기"
+   ]
+  },
+  {
+   "file": "amjong-chwejangam.html",
+   "title": "췌장암 항암 중 회복 안내",
+   "sections": [
+    "췌장암은 왜 수술보다 항암을 먼저 하나요?",
+    "항암 중 자꾸 살이 빠지는데 어떻게 하나요?",
+    "췌장암도 방사선 치료를 하나요? 치료 중에 요양병원을 이용할 수 있나요?",
+    "항암 사이에는 무엇을 해야 하나요? 회복 입원은 어떻게 하나요?",
+    "케모포트 소독과 식사는 요양병원에서 맞춰 줄 수 있나요?",
+    "자주 묻는 질문",
+    "함께 보기",
+    "더 읽어 보기"
+   ]
+  },
+  {
+   "file": "amjong-hyeoraegam.html",
+   "title": "혈액암·림프종 항암 중 회복 안내",
+   "sections": [
+    "림프종 항암 부작용은 언제가 가장 힘든가요?",
+    "항암 중 열이 나면 언제 응급실에 가야 하나요?",
+    "항암 중 감염이 걱정되는데 요양병원에서 지내도 되나요?",
+    "혈액 수치가 낮으면 운동하면 안 되나요?",
+    "항암 사이 회복 입원은 어떻게 하나요?",
+    "자주 묻는 질문",
+    "함께 보기",
+    "더 읽어 보기"
+   ]
+  },
+  {
+   "file": "amjong-sinjangam.html",
+   "title": "신장암·방광암 수술 후 회복 안내",
+   "sections": [
+    "남은 신장",
+    "식사와 물",
+    "인공방광과 소변 관리",
+    "방광이 예민할 때와 소변에 피가 비칠 때",
+    "회복 입원과 외래",
+    "자주 묻는 질문",
+    "함께 보기",
+    "더 읽어 보기"
+   ]
+  },
+  {
+   "file": "biyong.html",
+   "title": "비급여 진료비용 안내",
+   "sections": [
+    "함께 보기"
+   ]
+  },
+  {
+   "file": "baro.html",
+   "title": "바로가기",
+   "sections": [
+    "병원 정보",
+    "무엇이 궁금하신가요",
+    "암종별 회복 안내",
+    "암정보 도서관",
+    "공식 채널"
+   ]
+  }
+ ],
+ "slots": [
+  {
+   "page": "index.html",
+   "pageTitle": "첫 화면",
+   "sec": -1,
+   "section": "맨 위",
+   "kind": "photo",
+   "src": "gonggan-lounge-a.jpg",
+   "alt": "따뜻한 조명 아래 안락의자와 긴 식탁이 놓인 실내",
+   "changeable": false,
+   "w": 1600,
+   "h": 1067,
+   "hero": true,
+   "rec": [
+    2000,
+    0
+   ],
+   "recText": "가로 2000 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 2,
+   "usedIn": [
+    "첫 화면",
+    "단기입원·외래 회복치료 안내"
+   ]
+  },
+  {
+   "page": "index.html",
+   "pageTitle": "첫 화면",
+   "sec": -1,
+   "section": "맨 위",
+   "kind": "photo",
+   "src": "siksa-chiryosik-a.jpg",
+   "alt": "식판에 담긴 치료식 한 상",
+   "changeable": true,
+   "w": 1500,
+   "h": 1071,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "먼저 바꿀 사진(음식)",
+   "cat": "음식",
+   "uses": 4,
+   "usedIn": [
+    "첫 화면",
+    "유방암 치료 단계별 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "index.html",
+   "pageTitle": "첫 화면",
+   "sec": 0,
+   "section": "입원·단기입원·외래 진료",
+   "kind": "photo",
+   "src": "oerae-bloom-lounge-b.jpg",
+   "alt": "외래센터 블룸 라운지 소파",
+   "changeable": true,
+   "w": 1032,
+   "h": 716,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 2,
+   "usedIn": [
+    "첫 화면",
+    "림프부종·통증·영양·피로·퇴원 후 관리"
+   ]
+  },
+  {
+   "page": "index.html",
+   "pageTitle": "첫 화면",
+   "sec": 1,
+   "section": "온열암치료실",
+   "kind": "photo",
+   "src": "chiryo-goju-onyeol-6ef11aa.jpg",
+   "alt": "고주파온열암치료실",
+   "changeable": false,
+   "w": 1200,
+   "h": 800,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "먼저 바꿀 사진(계절)",
+   "cat": "계절",
+   "uses": 2,
+   "usedIn": [
+    "첫 화면",
+    "치료실 안내"
+   ]
+  },
+  {
+   "page": "index.html",
+   "pageTitle": "첫 화면",
+   "sec": 1,
+   "section": "온열암치료실",
+   "kind": "slot",
+   "slot": "index-chiryo-portrait",
+   "label": "세로 영상 또는 사진 · 9:16 · 1080×1920",
+   "portrait": true,
+   "changeable": true,
+   "rec": [
+    1080,
+    1920
+   ],
+   "recText": "1080×1920 이상",
+   "priority": "빈 자리"
+  },
+  {
+   "page": "index.html",
+   "pageTitle": "첫 화면",
+   "sec": 2,
+   "section": "치료받으며 머무는 메디컬레지던스",
+   "kind": "photo",
+   "src": "byeongsil-naver-vip-02.jpg",
+   "alt": "VIP실 침실과 나무 칸막이 너머 응접 공간",
+   "changeable": false,
+   "w": 1600,
+   "h": 1067,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 2,
+   "usedIn": [
+    "첫 화면",
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "index.html",
+   "pageTitle": "첫 화면",
+   "sec": 2,
+   "section": "치료받으며 머무는 메디컬레지던스",
+   "kind": "slot",
+   "slot": "index-teuksil",
+   "label": "특실 사진 · 4:3 · 1600×1200",
+   "portrait": false,
+   "changeable": true,
+   "rec": [
+    1600,
+    1200
+   ],
+   "recText": "1600×1200 이상",
+   "priority": "빈 자리"
+  },
+  {
+   "page": "index.html",
+   "pageTitle": "첫 화면",
+   "sec": 2,
+   "section": "치료받으며 머무는 메디컬레지던스",
+   "kind": "photo",
+   "src": "byeongsil-1insil-a-b54b9c1.jpg",
+   "alt": "1인실 병실",
+   "changeable": false,
+   "w": 2000,
+   "h": 1333,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 13,
+   "usedIn": [
+    "첫 화면",
+    "암요양병원 입원 안내",
+    "갑상선암 수술 후 회복 안내",
+    "유방암 치료 단계별 회복 안내",
+    "폐암 수술 후 회복 안내",
+    "전립선암 수술 후 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내",
+    "간암·담도암 치료 중 회복 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내",
+    "췌장암 항암 중 회복 안내",
+    "혈액암·림프종 항암 중 회복 안내",
+    "신장암·방광암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "index.html",
+   "pageTitle": "첫 화면",
+   "sec": 2,
+   "section": "치료받으며 머무는 메디컬레지던스",
+   "kind": "photo",
+   "src": "byeongsil-naver-2in-01.jpg",
+   "alt": "2인실 침대 두 개와 책상, TV가 있는 병실",
+   "changeable": false,
+   "w": 1600,
+   "h": 1200,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 2,
+   "usedIn": [
+    "첫 화면",
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "index.html",
+   "pageTitle": "첫 화면",
+   "sec": 2,
+   "section": "치료받으며 머무는 메디컬레지던스",
+   "kind": "photo",
+   "src": "byeongsil-naver-4in-03.jpg",
+   "alt": "4인실 중앙 통로 양쪽의 침대와 책상, 번호키 옷장",
+   "changeable": false,
+   "w": 1600,
+   "h": 1200,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 2,
+   "usedIn": [
+    "첫 화면",
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "index.html",
+   "pageTitle": "첫 화면",
+   "sec": 2,
+   "section": "치료받으며 머무는 메디컬레지던스",
+   "kind": "photo",
+   "src": "gonggan-lounge-b.jpg",
+   "alt": "10층 힐링프로그램실",
+   "changeable": true,
+   "w": 1067,
+   "h": 1600,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "먼저 바꿀 사진(같은 공간)",
+   "cat": "겹침",
+   "uses": 2,
+   "usedIn": [
+    "첫 화면",
+    "암요양병원 자주 묻는 질문"
+   ]
+  },
+  {
+   "page": "index.html",
+   "pageTitle": "첫 화면",
+   "sec": 3,
+   "section": "의료진 소개",
+   "kind": "photo",
+   "src": "uiryojin-kim-seonghun.jpg",
+   "alt": "김성훈 수석병원장",
+   "changeable": false,
+   "w": 1413,
+   "h": 1600,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 2,
+   "usedIn": [
+    "첫 화면",
+    "의료진 소개"
+   ]
+  },
+  {
+   "page": "index.html",
+   "pageTitle": "첫 화면",
+   "sec": 3,
+   "section": "의료진 소개",
+   "kind": "photo",
+   "src": "uiryojin-jang-ikwan.jpg",
+   "alt": "장익완 병원장",
+   "changeable": false,
+   "w": 1413,
+   "h": 1600,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 4,
+   "usedIn": [
+    "첫 화면",
+    "의료진 소개",
+    "폐암 수술 후 회복 안내",
+    "전립선암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "index.html",
+   "pageTitle": "첫 화면",
+   "sec": 3,
+   "section": "의료진 소개",
+   "kind": "photo",
+   "src": "uiryojin-lee-jeonggyeong.jpg",
+   "alt": "이정경 원장",
+   "changeable": false,
+   "w": 1413,
+   "h": 1600,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 3,
+   "usedIn": [
+    "첫 화면",
+    "의료진 소개",
+    "유방암 치료 단계별 회복 안내"
+   ]
+  },
+  {
+   "page": "index.html",
+   "pageTitle": "첫 화면",
+   "sec": 3,
+   "section": "의료진 소개",
+   "kind": "photo",
+   "src": "uiryojin-lee-chungi.jpg",
+   "alt": "이춘기 자문의",
+   "changeable": false,
+   "w": 1413,
+   "h": 1600,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 2,
+   "usedIn": [
+    "첫 화면",
+    "의료진 소개"
+   ]
+  },
+  {
+   "page": "index.html",
+   "pageTitle": "첫 화면",
+   "sec": 4,
+   "section": "암정보 도서관",
+   "kind": "photo",
+   "src": "haengsa-talk-concert-c.jpg",
+   "alt": "항암 토크 콘서트",
+   "changeable": true,
+   "w": 1086,
+   "h": 683,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "먼저 바꿀 사진(사람·글자)",
+   "cat": "사람",
+   "uses": 3,
+   "usedIn": [
+    "첫 화면",
+    "프로그램 안내",
+    "암정보 도서관"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": -1,
+   "section": "맨 위",
+   "kind": "photo",
+   "src": "byeongsil-1insil-a-b54b9c1.jpg",
+   "alt": "1인실 병실",
+   "changeable": false,
+   "w": 2000,
+   "h": 1333,
+   "hero": true,
+   "rec": [
+    2000,
+    0
+   ],
+   "recText": "가로 2000 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 13,
+   "usedIn": [
+    "첫 화면",
+    "암요양병원 입원 안내",
+    "갑상선암 수술 후 회복 안내",
+    "유방암 치료 단계별 회복 안내",
+    "폐암 수술 후 회복 안내",
+    "전립선암 수술 후 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내",
+    "간암·담도암 치료 중 회복 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내",
+    "췌장암 항암 중 회복 안내",
+    "혈액암·림프종 항암 중 회복 안내",
+    "신장암·방광암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 0,
+   "section": "입원 상담과 예약",
+   "kind": "photo",
+   "src": "gonggan-sangdamsil.jpg",
+   "alt": "상담 공간",
+   "changeable": true,
+   "w": 1280,
+   "h": 853,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 2,
+   "usedIn": [
+    "암요양병원 입원 안내",
+    "암요양병원 자주 묻는 질문"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 1,
+   "section": "병실 고르기",
+   "kind": "photo",
+   "src": "byeongsil-vip-geosil-97f0fe4.jpg",
+   "alt": "VIP실 거실과 침실",
+   "changeable": true,
+   "w": 1200,
+   "h": 800,
+   "hero": false,
+   "rec": [
+    2400,
+    1600
+   ],
+   "recText": "2400×1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 1,
+   "section": "병실 고르기",
+   "kind": "photo",
+   "src": "byeongsil-naver-vip-02.jpg",
+   "alt": "VIP실 침실과 나무 칸막이 너머 응접 공간",
+   "changeable": true,
+   "w": 1600,
+   "h": 1067,
+   "hero": false,
+   "rec": [
+    2000,
+    2000
+   ],
+   "recText": "2000×2000 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 2,
+   "usedIn": [
+    "첫 화면",
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 1,
+   "section": "병실 고르기",
+   "kind": "photo",
+   "src": "byeongsil-naver-vip-03.jpg",
+   "alt": "VIP실 TV장과 서랍장, 세면대, 냉장고",
+   "changeable": true,
+   "w": 1600,
+   "h": 1067,
+   "hero": false,
+   "rec": [
+    2000,
+    2000
+   ],
+   "recText": "2000×2000 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 1,
+   "section": "병실 고르기",
+   "kind": "photo",
+   "src": "byeongsil-naver-vip-04.jpg",
+   "alt": "VIP실 응접 공간의 의자와 탁자",
+   "changeable": true,
+   "w": 1600,
+   "h": 1067,
+   "hero": false,
+   "rec": [
+    2000,
+    2000
+   ],
+   "recText": "2000×2000 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 1,
+   "section": "병실 고르기",
+   "kind": "slot",
+   "slot": "ipwon-teuksil",
+   "label": "특실 대표 사진 · 3:2 · 2400×1600",
+   "portrait": false,
+   "changeable": true,
+   "rec": [
+    2400,
+    1600
+   ],
+   "recText": "2400×1600 이상",
+   "priority": "빈 자리"
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 1,
+   "section": "병실 고르기",
+   "kind": "photo",
+   "src": "byeongsil-naver-1in-01.jpg",
+   "alt": "1인실 거울과 책상, 탁자와 의자가 놓인 병실",
+   "changeable": true,
+   "w": 1600,
+   "h": 1067,
+   "hero": false,
+   "rec": [
+    2400,
+    1600
+   ],
+   "recText": "2400×1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 1,
+   "section": "병실 고르기",
+   "kind": "photo",
+   "src": "byeongsil-naver-1in-02.jpg",
+   "alt": "1인실 침대와 창가 책상",
+   "changeable": true,
+   "w": 1600,
+   "h": 1067,
+   "hero": false,
+   "rec": [
+    2000,
+    2000
+   ],
+   "recText": "2000×2000 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 1,
+   "section": "병실 고르기",
+   "kind": "photo",
+   "src": "byeongsil-naver-1in-03.jpg",
+   "alt": "1인실 침대와 탁자, 의자, 창",
+   "changeable": true,
+   "w": 1600,
+   "h": 1067,
+   "hero": false,
+   "rec": [
+    2000,
+    2000
+   ],
+   "recText": "2000×2000 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 1,
+   "section": "병실 고르기",
+   "kind": "photo",
+   "src": "byeongsil-naver-2in-01.jpg",
+   "alt": "2인실 침대 두 개와 책상, TV가 있는 병실",
+   "changeable": true,
+   "w": 1600,
+   "h": 1200,
+   "hero": false,
+   "rec": [
+    2400,
+    1600
+   ],
+   "recText": "2400×1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 2,
+   "usedIn": [
+    "첫 화면",
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 1,
+   "section": "병실 고르기",
+   "kind": "photo",
+   "src": "byeongsil-naver-2in-02.jpg",
+   "alt": "2인실 번호키 옷장과 세면대, 침대",
+   "changeable": true,
+   "w": 1600,
+   "h": 1200,
+   "hero": false,
+   "rec": [
+    2000,
+    2000
+   ],
+   "recText": "2000×2000 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 1,
+   "section": "병실 고르기",
+   "kind": "photo",
+   "src": "byeongsil-naver-2in-03.jpg",
+   "alt": "2인실 화장실의 변기와 세면대, 샤워 공간",
+   "changeable": true,
+   "w": 1067,
+   "h": 1600,
+   "hero": false,
+   "rec": [
+    2000,
+    2000
+   ],
+   "recText": "2000×2000 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 1,
+   "section": "병실 고르기",
+   "kind": "photo",
+   "src": "byeongsil-naver-4in-01.jpg",
+   "alt": "4인실 침대와 책상, TV, 화장실 입구가 보이는 병실",
+   "changeable": true,
+   "w": 1600,
+   "h": 1200,
+   "hero": false,
+   "rec": [
+    2400,
+    1600
+   ],
+   "recText": "2400×1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 1,
+   "section": "병실 고르기",
+   "kind": "photo",
+   "src": "byeongsil-naver-4in-02.jpg",
+   "alt": "4인실 침대와 칸막이 책상, TV",
+   "changeable": true,
+   "w": 1600,
+   "h": 1200,
+   "hero": false,
+   "rec": [
+    2000,
+    2000
+   ],
+   "recText": "2000×2000 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 1,
+   "section": "병실 고르기",
+   "kind": "photo",
+   "src": "byeongsil-naver-4in-03.jpg",
+   "alt": "4인실 중앙 통로 양쪽의 침대와 책상, 번호키 옷장",
+   "changeable": true,
+   "w": 1600,
+   "h": 1200,
+   "hero": false,
+   "rec": [
+    2000,
+    2000
+   ],
+   "recText": "2000×2000 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 2,
+   "usedIn": [
+    "첫 화면",
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 1,
+   "section": "병실 고르기",
+   "kind": "photo",
+   "src": "byeongsil-1insil-b.jpg",
+   "alt": "1인실 병실 침대",
+   "changeable": true,
+   "w": 1500,
+   "h": 938,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 2,
+   "usedIn": [
+    "암요양병원 입원 안내",
+    "갑상선암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 1,
+   "section": "병실 고르기",
+   "kind": "photo",
+   "src": "byeongsil-geosil-a.jpg",
+   "alt": "병실 거실 공간",
+   "changeable": true,
+   "w": 1500,
+   "h": 938,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 1,
+   "section": "병실 고르기",
+   "kind": "slot",
+   "slot": "ipwon-byeongsil-portrait",
+   "label": "세로 영상 또는 사진 · 9:16 · 1080×1920",
+   "portrait": true,
+   "changeable": true,
+   "rec": [
+    1080,
+    1920
+   ],
+   "recText": "1080×1920 이상",
+   "priority": "빈 자리"
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 4,
+   "section": "지내시는 동안",
+   "kind": "slot",
+   "slot": "ipwon-siksa-ilban",
+   "label": "일반식 사진 · 4:3 · 1600×1200",
+   "portrait": false,
+   "changeable": true,
+   "rec": [
+    1600,
+    1200
+   ],
+   "recText": "1600×1200 이상",
+   "priority": "빈 자리"
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 4,
+   "section": "지내시는 동안",
+   "kind": "slot",
+   "slot": "ipwon-siksa-hangam",
+   "label": "항암식 사진 · 4:3 · 1600×1200",
+   "portrait": false,
+   "changeable": true,
+   "rec": [
+    1600,
+    1200
+   ],
+   "recText": "1600×1200 이상",
+   "priority": "빈 자리"
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 4,
+   "section": "지내시는 동안",
+   "kind": "slot",
+   "slot": "ipwon-siksa-wijeoljesik",
+   "label": "위절제식 사진 · 4:3 · 1600×1200",
+   "portrait": false,
+   "changeable": true,
+   "rec": [
+    1600,
+    1200
+   ],
+   "recText": "1600×1200 이상",
+   "priority": "빈 자리"
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 4,
+   "section": "지내시는 동안",
+   "kind": "slot",
+   "slot": "ipwon-siksa-jeojansa",
+   "label": "저잔사식 사진 · 4:3 · 1600×1200",
+   "portrait": false,
+   "changeable": true,
+   "rec": [
+    1600,
+    1200
+   ],
+   "recText": "1600×1200 이상",
+   "priority": "빈 자리"
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 4,
+   "section": "지내시는 동안",
+   "kind": "slot",
+   "slot": "ipwon-siksa-jeoyeom",
+   "label": "저염식 사진 · 4:3 · 1600×1200",
+   "portrait": false,
+   "changeable": true,
+   "rec": [
+    1600,
+    1200
+   ],
+   "recText": "1600×1200 이상",
+   "priority": "빈 자리"
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 4,
+   "section": "지내시는 동안",
+   "kind": "slot",
+   "slot": "ipwon-siksa-jeoyodeu",
+   "label": "저요오드식 사진 · 4:3 · 1600×1200",
+   "portrait": false,
+   "changeable": true,
+   "rec": [
+    1600,
+    1200
+   ],
+   "recText": "1600×1200 이상",
+   "priority": "빈 자리"
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 4,
+   "section": "지내시는 동안",
+   "kind": "photo",
+   "src": "siksa-sikdan-01-6348fa3.jpg",
+   "alt": "식단 사진 1",
+   "changeable": false,
+   "w": 600,
+   "h": 800,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 4,
+   "section": "지내시는 동안",
+   "kind": "photo",
+   "src": "siksa-sikdan-02-76b8933.jpg",
+   "alt": "식단 사진 2",
+   "changeable": false,
+   "w": 600,
+   "h": 800,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 4,
+   "section": "지내시는 동안",
+   "kind": "photo",
+   "src": "siksa-sikdan-03-54bbe27.jpg",
+   "alt": "식단 사진 3",
+   "changeable": false,
+   "w": 600,
+   "h": 800,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 4,
+   "section": "지내시는 동안",
+   "kind": "photo",
+   "src": "siksa-sikdan-04-ec5939e.jpg",
+   "alt": "식단 사진 4",
+   "changeable": false,
+   "w": 600,
+   "h": 800,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 4,
+   "section": "지내시는 동안",
+   "kind": "photo",
+   "src": "siksa-sikdan-05-b333b2b.jpg",
+   "alt": "식단 사진 5",
+   "changeable": false,
+   "w": 600,
+   "h": 800,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 4,
+   "section": "지내시는 동안",
+   "kind": "photo",
+   "src": "siksa-sikdan-06-efeadcc.jpg",
+   "alt": "식단 사진 6",
+   "changeable": false,
+   "w": 600,
+   "h": 800,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 4,
+   "section": "지내시는 동안",
+   "kind": "photo",
+   "src": "siksa-sikdan-07-2341521.jpg",
+   "alt": "식단 사진 7",
+   "changeable": false,
+   "w": 600,
+   "h": 800,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 4,
+   "section": "지내시는 동안",
+   "kind": "photo",
+   "src": "siksa-sikdan-08-8e4c496.jpg",
+   "alt": "식단 사진 8",
+   "changeable": false,
+   "w": 600,
+   "h": 800,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 4,
+   "section": "지내시는 동안",
+   "kind": "photo",
+   "src": "siksa-sikdan-09-088a8ee.jpg",
+   "alt": "식단 사진 9",
+   "changeable": false,
+   "w": 600,
+   "h": 800,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 4,
+   "section": "지내시는 동안",
+   "kind": "photo",
+   "src": "siksa-sikdan-10-0f9507b.jpg",
+   "alt": "식단 사진 10",
+   "changeable": false,
+   "w": 600,
+   "h": 800,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 4,
+   "section": "지내시는 동안",
+   "kind": "photo",
+   "src": "siksa-sikdan-11-cba2c3f.jpg",
+   "alt": "식단 사진 11",
+   "changeable": false,
+   "w": 600,
+   "h": 800,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 4,
+   "section": "지내시는 동안",
+   "kind": "photo",
+   "src": "siksa-sikdan-12-d173901.jpg",
+   "alt": "식단 사진 12",
+   "changeable": false,
+   "w": 960,
+   "h": 1280,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 4,
+   "section": "지내시는 동안",
+   "kind": "photo",
+   "src": "gonggan-1f-gallery-myeonhoe.jpg",
+   "alt": "1층 갤러리(면회 장소)",
+   "changeable": true,
+   "w": 1600,
+   "h": 1131,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "먼저 바꿀 사진(글자)",
+   "cat": "글자",
+   "uses": 3,
+   "usedIn": [
+    "암요양병원 입원 안내",
+    "치료실 안내",
+    "오시는 길·면회 안내"
+   ]
+  },
+  {
+   "page": "chiryo.html",
+   "pageTitle": "치료실 안내",
+   "sec": -1,
+   "section": "맨 위",
+   "kind": "photo",
+   "src": "hero-geonmul-1600-1341f06.jpg",
+   "alt": "하일렌요양병원 건물 외관(봄)",
+   "changeable": false,
+   "w": 2000,
+   "h": 1499,
+   "hero": true,
+   "rec": [
+    2000,
+    0
+   ],
+   "recText": "가로 2000 이상",
+   "priority": "먼저 바꿀 사진(계절)",
+   "cat": "계절",
+   "uses": 1,
+   "usedIn": [
+    "치료실 안내"
+   ]
+  },
+  {
+   "page": "chiryo.html",
+   "pageTitle": "치료실 안내",
+   "sec": 1,
+   "section": "온열암치료실",
+   "kind": "photo",
+   "src": "chiryo-goju-onyeol-6ef11aa.jpg",
+   "alt": "고주파온열암치료실",
+   "changeable": false,
+   "w": 1200,
+   "h": 800,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "먼저 바꿀 사진(계절)",
+   "cat": "계절",
+   "uses": 2,
+   "usedIn": [
+    "첫 화면",
+    "치료실 안내"
+   ]
+  },
+  {
+   "page": "chiryo.html",
+   "pageTitle": "치료실 안내",
+   "sec": 1,
+   "section": "온열암치료실",
+   "kind": "photo",
+   "src": "chiryo-goap-sanso-af64c9f.jpg",
+   "alt": "고압산소치료실",
+   "changeable": false,
+   "w": 1200,
+   "h": 800,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "치료실 안내"
+   ]
+  },
+  {
+   "page": "chiryo.html",
+   "pageTitle": "치료실 안내",
+   "sec": 1,
+   "section": "온열암치료실",
+   "kind": "photo",
+   "src": "chiryo-jeonsin-onyeol-6957075.jpg",
+   "alt": "전신온열실",
+   "changeable": false,
+   "w": 1200,
+   "h": 800,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "치료실 안내"
+   ]
+  },
+  {
+   "page": "chiryo.html",
+   "pageTitle": "치료실 안내",
+   "sec": 1,
+   "section": "온열암치료실",
+   "kind": "slot",
+   "slot": "chiryo-onyeol-portrait",
+   "label": "세로 영상 또는 사진 · 9:16 · 1080×1920",
+   "portrait": true,
+   "changeable": true,
+   "rec": [
+    1080,
+    1920
+   ],
+   "recText": "1080×1920 이상",
+   "priority": "빈 자리"
+  },
+  {
+   "page": "chiryo.html",
+   "pageTitle": "치료실 안내",
+   "sec": 2,
+   "section": "암재활치료실",
+   "kind": "photo",
+   "src": "chiryo-jaehwal-undong-cda705f.jpg",
+   "alt": "3층 암재활치료실 운동치료 시간",
+   "changeable": false,
+   "w": 1448,
+   "h": 1086,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 4,
+   "usedIn": [
+    "치료실 안내",
+    "프로그램 안내",
+    "림프부종·통증·영양·피로·퇴원 후 관리",
+    "위암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "chiryo.html",
+   "pageTitle": "치료실 안내",
+   "sec": 3,
+   "section": "림프관리실",
+   "kind": "photo",
+   "src": "chiryo-amjaehwal-jeongyeong-265d343.jpg",
+   "alt": "3층 암재활치료실 전경",
+   "changeable": false,
+   "w": 1448,
+   "h": 1086,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 4,
+   "usedIn": [
+    "치료실 안내",
+    "림프부종·통증·영양·피로·퇴원 후 관리",
+    "유방암 치료 단계별 회복 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "chiryo.html",
+   "pageTitle": "치료실 안내",
+   "sec": 4,
+   "section": "면역 및 통증 치료실",
+   "kind": "photo",
+   "src": "chiryo-myeonyeok-jusasil-9c15b4d.jpg",
+   "alt": "면역주사실",
+   "changeable": false,
+   "w": 1536,
+   "h": 1024,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "치료실 안내"
+   ]
+  },
+  {
+   "page": "chiryo.html",
+   "pageTitle": "치료실 안내",
+   "sec": 5,
+   "section": "외래센터 블룸",
+   "kind": "photo",
+   "src": "oerae-bloom-lounge-geulja-eopsi-a20bc4d.jpg",
+   "alt": "9층 외래센터 블룸 라운지",
+   "changeable": true,
+   "w": 1200,
+   "h": 800,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 4,
+   "usedIn": [
+    "치료실 안내",
+    "단기입원·외래 회복치료 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내",
+    "식도암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "chiryo.html",
+   "pageTitle": "치료실 안내",
+   "sec": 6,
+   "section": "2층 회복 정원과 황토 어싱장",
+   "kind": "photo",
+   "src": "gonggan-2f-jeongwon.jpg",
+   "alt": "2층 회복 정원",
+   "changeable": true,
+   "w": 1028,
+   "h": 709,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "먼저 바꿀 사진(계절)",
+   "cat": "계절",
+   "uses": 1,
+   "usedIn": [
+    "치료실 안내"
+   ]
+  },
+  {
+   "page": "chiryo.html",
+   "pageTitle": "치료실 안내",
+   "sec": 6,
+   "section": "2층 회복 정원과 황토 어싱장",
+   "kind": "photo",
+   "src": "program-earthing-hwangto-b57dc38.jpg",
+   "alt": "맨발로 황토길을 걷는 어싱",
+   "changeable": false,
+   "w": 1101,
+   "h": 773,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "먼저 바꿀 사진(계절)",
+   "cat": "계절",
+   "uses": 1,
+   "usedIn": [
+    "치료실 안내"
+   ]
+  },
+  {
+   "page": "chiryo.html",
+   "pageTitle": "치료실 안내",
+   "sec": 7,
+   "section": "층별 안내",
+   "kind": "photo",
+   "src": "gonggan-sky-lounge-50edb36.jpg",
+   "alt": "10층 스카이라운지",
+   "changeable": false,
+   "w": 1448,
+   "h": 1086,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "치료실 안내"
+   ]
+  },
+  {
+   "page": "chiryo.html",
+   "pageTitle": "치료실 안내",
+   "sec": 7,
+   "section": "층별 안내",
+   "kind": "photo",
+   "src": "gonggan-healing-room-687cb4c.jpg",
+   "alt": "10층 힐링프로그램실",
+   "changeable": false,
+   "w": 1200,
+   "h": 800,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 2,
+   "usedIn": [
+    "치료실 안내",
+    "프로그램 안내"
+   ]
+  },
+  {
+   "page": "chiryo.html",
+   "pageTitle": "치료실 안내",
+   "sec": 7,
+   "section": "층별 안내",
+   "kind": "photo",
+   "src": "chiryo-9f-sogeum-pyeonbaek.jpg",
+   "alt": "9층 소금편백찜질방",
+   "changeable": false,
+   "w": 1500,
+   "h": 1071,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "먼저 바꿀 사진(글자)",
+   "cat": "글자",
+   "uses": 2,
+   "usedIn": [
+    "치료실 안내",
+    "단기입원·외래 회복치료 안내"
+   ]
+  },
+  {
+   "page": "chiryo.html",
+   "pageTitle": "치료실 안내",
+   "sec": 7,
+   "section": "층별 안내",
+   "kind": "photo",
+   "src": "chiryo-imsang-byeongnisil-e8732cd.jpg",
+   "alt": "2층 임상병리실",
+   "changeable": false,
+   "w": 1200,
+   "h": 800,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "치료실 안내"
+   ]
+  },
+  {
+   "page": "chiryo.html",
+   "pageTitle": "치료실 안내",
+   "sec": 7,
+   "section": "층별 안내",
+   "kind": "photo",
+   "src": "gonggan-1f-gallery-myeonhoe.jpg",
+   "alt": "1층 갤러리(면회 장소)",
+   "changeable": false,
+   "w": 1600,
+   "h": 1131,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "먼저 바꿀 사진(글자)",
+   "cat": "글자",
+   "uses": 3,
+   "usedIn": [
+    "암요양병원 입원 안내",
+    "치료실 안내",
+    "오시는 길·면회 안내"
+   ]
+  },
+  {
+   "page": "oerae.html",
+   "pageTitle": "단기입원·외래 회복치료 안내",
+   "sec": -1,
+   "section": "맨 위",
+   "kind": "photo",
+   "src": "oerae-bloom-lounge-geulja-eopsi-a20bc4d.jpg",
+   "alt": "9층 외래센터 블룸 라운지",
+   "changeable": true,
+   "w": 1200,
+   "h": 800,
+   "hero": true,
+   "rec": [
+    2000,
+    0
+   ],
+   "recText": "가로 2000 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 4,
+   "usedIn": [
+    "치료실 안내",
+    "단기입원·외래 회복치료 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내",
+    "식도암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "oerae.html",
+   "pageTitle": "단기입원·외래 회복치료 안내",
+   "sec": 1,
+   "section": "필요한 기간만 입원하는 단기입원",
+   "kind": "photo",
+   "src": "byeongsil-1insil-e.jpg",
+   "alt": "1인실 병실(2026)",
+   "changeable": true,
+   "w": 733,
+   "h": 500,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "단기입원·외래 회복치료 안내"
+   ]
+  },
+  {
+   "page": "oerae.html",
+   "pageTitle": "단기입원·외래 회복치료 안내",
+   "sec": 2,
+   "section": "외래 회복치료 7종",
+   "kind": "photo",
+   "src": "oerae-bloom-bokdo-d57c589.jpg",
+   "alt": "9층 외래센터 블룸 복도와 의자",
+   "changeable": true,
+   "w": 1280,
+   "h": 723,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "단기입원·외래 회복치료 안내"
+   ]
+  },
+  {
+   "page": "oerae.html",
+   "pageTitle": "단기입원·외래 회복치료 안내",
+   "sec": 2,
+   "section": "외래 회복치료 7종",
+   "kind": "photo",
+   "src": "chiryo-9f-sogeum-pyeonbaek.jpg",
+   "alt": "9층 소금편백찜질방",
+   "changeable": true,
+   "w": 1500,
+   "h": 1071,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "먼저 바꿀 사진(글자)",
+   "cat": "글자",
+   "uses": 2,
+   "usedIn": [
+    "치료실 안내",
+    "단기입원·외래 회복치료 안내"
+   ]
+  },
+  {
+   "page": "oerae.html",
+   "pageTitle": "단기입원·외래 회복치료 안내",
+   "sec": 5,
+   "section": "퇴원 후에도 이어집니다",
+   "kind": "photo",
+   "src": "gonggan-lounge-a.jpg",
+   "alt": "라운지",
+   "changeable": true,
+   "w": 1600,
+   "h": 1067,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 2,
+   "usedIn": [
+    "첫 화면",
+    "단기입원·외래 회복치료 안내"
+   ]
+  },
+  {
+   "page": "program.html",
+   "pageTitle": "프로그램 안내",
+   "sec": -1,
+   "section": "맨 위",
+   "kind": "photo",
+   "src": "program-pyeonbaek-trekking-a.jpg",
+   "alt": "편백숲 트레킹 숲길",
+   "changeable": true,
+   "w": 1000,
+   "h": 756,
+   "hero": true,
+   "rec": [
+    2000,
+    0
+   ],
+   "recText": "가로 2000 이상",
+   "priority": "먼저 바꿀 사진(계절)",
+   "cat": "계절",
+   "uses": 1,
+   "usedIn": [
+    "프로그램 안내"
+   ]
+  },
+  {
+   "page": "program.html",
+   "pageTitle": "프로그램 안내",
+   "sec": 0,
+   "section": "마음을 돌보는 정서 회복 프로그램",
+   "kind": "photo",
+   "src": "gonggan-healing-room-687cb4c.jpg",
+   "alt": "10층 힐링프로그램실",
+   "changeable": false,
+   "w": 1200,
+   "h": 800,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 2,
+   "usedIn": [
+    "치료실 안내",
+    "프로그램 안내"
+   ]
+  },
+  {
+   "page": "program.html",
+   "pageTitle": "프로그램 안내",
+   "sec": 0,
+   "section": "마음을 돌보는 정서 회복 프로그램",
+   "kind": "photo",
+   "src": "program-maedeup-son.jpg",
+   "alt": "매듭공예 시간",
+   "changeable": true,
+   "w": 279,
+   "h": 641,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "프로그램 안내"
+   ]
+  },
+  {
+   "page": "program.html",
+   "pageTitle": "프로그램 안내",
+   "sec": 0,
+   "section": "마음을 돌보는 정서 회복 프로그램",
+   "kind": "photo",
+   "src": "program-maedeup-keyring.jpg",
+   "alt": "매듭공예로 만든 키링",
+   "changeable": true,
+   "w": 145,
+   "h": 330,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "프로그램 안내"
+   ]
+  },
+  {
+   "page": "program.html",
+   "pageTitle": "프로그램 안내",
+   "sec": 0,
+   "section": "마음을 돌보는 정서 회복 프로그램",
+   "kind": "photo",
+   "src": "program-calligraphy.jpg",
+   "alt": "캘리그래피 시간",
+   "changeable": true,
+   "w": 85,
+   "h": 190,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 2,
+   "usedIn": [
+    "프로그램 안내",
+    "유방암 치료 단계별 회복 안내"
+   ]
+  },
+  {
+   "page": "program.html",
+   "pageTitle": "프로그램 안내",
+   "sec": 0,
+   "section": "마음을 돌보는 정서 회복 프로그램",
+   "kind": "photo",
+   "src": "program-dado-45d84ea.jpg",
+   "alt": "10층 스카이라운지 다도",
+   "changeable": false,
+   "w": 1500,
+   "h": 2000,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "프로그램 안내"
+   ]
+  },
+  {
+   "page": "program.html",
+   "pageTitle": "프로그램 안내",
+   "sec": 1,
+   "section": "몸을 움직이는 운동치료 프로그램",
+   "kind": "photo",
+   "src": "chiryo-jaehwal-undong-cda705f.jpg",
+   "alt": "3층 암재활치료실 운동치료 시간",
+   "changeable": false,
+   "w": 1448,
+   "h": 1086,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 4,
+   "usedIn": [
+    "치료실 안내",
+    "프로그램 안내",
+    "림프부종·통증·영양·피로·퇴원 후 관리",
+    "위암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "program.html",
+   "pageTitle": "프로그램 안내",
+   "sec": 1,
+   "section": "몸을 움직이는 운동치료 프로그램",
+   "kind": "photo",
+   "src": "program-yoga-a.jpg",
+   "alt": "요가 프로그램",
+   "changeable": true,
+   "w": 735,
+   "h": 299,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "프로그램 안내"
+   ]
+  },
+  {
+   "page": "program.html",
+   "pageTitle": "프로그램 안내",
+   "sec": 1,
+   "section": "몸을 움직이는 운동치료 프로그램",
+   "kind": "photo",
+   "src": "program-pyeonbaek-sign.jpg",
+   "alt": "편백숲 트레킹 길 이정표",
+   "changeable": true,
+   "w": 768,
+   "h": 1024,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "먼저 바꿀 사진(계절)",
+   "cat": "계절",
+   "uses": 1,
+   "usedIn": [
+    "프로그램 안내"
+   ]
+  },
+  {
+   "page": "program.html",
+   "pageTitle": "프로그램 안내",
+   "sec": 5,
+   "section": "지난 행사",
+   "kind": "photo",
+   "src": "haengsa-teukgang-pyeam.jpg",
+   "alt": "세브란스병원 이창영 교수·강상욱 교수 가을 초청 특강",
+   "changeable": false,
+   "w": 1280,
+   "h": 720,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "프로그램 안내"
+   ]
+  },
+  {
+   "page": "program.html",
+   "pageTitle": "프로그램 안내",
+   "sec": 5,
+   "section": "지난 행사",
+   "kind": "photo",
+   "src": "haengsa-talk-concert-c.jpg",
+   "alt": "제3회 항암 토크 콘서트",
+   "changeable": false,
+   "w": 1086,
+   "h": 683,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "먼저 바꿀 사진(사람·글자)",
+   "cat": "사람",
+   "uses": 3,
+   "usedIn": [
+    "첫 화면",
+    "프로그램 안내",
+    "암정보 도서관"
+   ]
+  },
+  {
+   "page": "program.html",
+   "pageTitle": "프로그램 안내",
+   "sec": 5,
+   "section": "지난 행사",
+   "kind": "photo",
+   "src": "haengsa-mini-concert.jpg",
+   "alt": "'나를, 봄' 미니 콘서트(외래센터 블룸 개소 기념)",
+   "changeable": false,
+   "w": 1037,
+   "h": 714,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "프로그램 안내"
+   ]
+  },
+  {
+   "page": "program.html",
+   "pageTitle": "프로그램 안내",
+   "sec": 5,
+   "section": "지난 행사",
+   "kind": "photo",
+   "src": "haengsa-violin-concert.jpg",
+   "alt": "치유 콘서트",
+   "changeable": false,
+   "w": 1037,
+   "h": 639,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 2,
+   "usedIn": [
+    "프로그램 안내",
+    "암정보 도서관"
+   ]
+  },
+  {
+   "page": "hoebok.html",
+   "pageTitle": "림프부종·통증·영양·피로·퇴원 후 관리",
+   "sec": 0,
+   "section": "림프부종",
+   "kind": "photo",
+   "src": "chiryo-amjaehwal-jeongyeong-265d343.jpg",
+   "alt": "3층 암재활치료실 전경",
+   "changeable": false,
+   "w": 1448,
+   "h": 1086,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 4,
+   "usedIn": [
+    "치료실 안내",
+    "림프부종·통증·영양·피로·퇴원 후 관리",
+    "유방암 치료 단계별 회복 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "hoebok.html",
+   "pageTitle": "림프부종·통증·영양·피로·퇴원 후 관리",
+   "sec": 1,
+   "section": "통증",
+   "kind": "photo",
+   "src": "chiryo-jaehwal-undong-cda705f.jpg",
+   "alt": "3층 암재활치료실 운동치료 시간",
+   "changeable": false,
+   "w": 1448,
+   "h": 1086,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 4,
+   "usedIn": [
+    "치료실 안내",
+    "프로그램 안내",
+    "림프부종·통증·영양·피로·퇴원 후 관리",
+    "위암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "hoebok.html",
+   "pageTitle": "림프부종·통증·영양·피로·퇴원 후 관리",
+   "sec": 2,
+   "section": "영양·식사",
+   "kind": "photo",
+   "src": "siksa-salad-a.jpg",
+   "alt": "아침 샐러드",
+   "changeable": true,
+   "w": 345,
+   "h": 765,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "먼저 바꿀 사진(음식)",
+   "cat": "음식",
+   "uses": 1,
+   "usedIn": [
+    "림프부종·통증·영양·피로·퇴원 후 관리"
+   ]
+  },
+  {
+   "page": "hoebok.html",
+   "pageTitle": "림프부종·통증·영양·피로·퇴원 후 관리",
+   "sec": 2,
+   "section": "영양·식사",
+   "kind": "photo",
+   "src": "siksa-chiryosik-b.jpg",
+   "alt": "치료식 식판 반찬",
+   "changeable": true,
+   "w": 1500,
+   "h": 1071,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 4,
+   "usedIn": [
+    "림프부종·통증·영양·피로·퇴원 후 관리",
+    "갑상선암 수술 후 회복 안내",
+    "간암·담도암 치료 중 회복 안내",
+    "식도암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "hoebok.html",
+   "pageTitle": "림프부종·통증·영양·피로·퇴원 후 관리",
+   "sec": 3,
+   "section": "피로·체력",
+   "kind": "photo",
+   "src": "program-pyeonbaek-trekking-b.jpg",
+   "alt": "편백숲 트레킹",
+   "changeable": true,
+   "w": 1600,
+   "h": 1079,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "먼저 바꿀 사진(계절)",
+   "cat": "계절",
+   "uses": 1,
+   "usedIn": [
+    "림프부종·통증·영양·피로·퇴원 후 관리"
+   ]
+  },
+  {
+   "page": "hoebok.html",
+   "pageTitle": "림프부종·통증·영양·피로·퇴원 후 관리",
+   "sec": 4,
+   "section": "퇴원 후",
+   "kind": "photo",
+   "src": "oerae-bloom-lounge-b.jpg",
+   "alt": "외래센터 블룸 라운지 소파",
+   "changeable": true,
+   "w": 1032,
+   "h": 716,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 2,
+   "usedIn": [
+    "첫 화면",
+    "림프부종·통증·영양·피로·퇴원 후 관리"
+   ]
+  },
+  {
+   "page": "uiryojin.html",
+   "pageTitle": "의료진 소개",
+   "sec": -1,
+   "section": "맨 위",
+   "kind": "photo",
+   "src": "uiryojin-kim-seonghun.jpg",
+   "alt": "김성훈 수석병원장",
+   "changeable": false,
+   "w": 1413,
+   "h": 1600,
+   "hero": true,
+   "rec": [
+    2000,
+    0
+   ],
+   "recText": "가로 2000 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 2,
+   "usedIn": [
+    "첫 화면",
+    "의료진 소개"
+   ]
+  },
+  {
+   "page": "uiryojin.html",
+   "pageTitle": "의료진 소개",
+   "sec": -1,
+   "section": "맨 위",
+   "kind": "photo",
+   "src": "uiryojin-jang-ikwan.jpg",
+   "alt": "장익완 병원장",
+   "changeable": false,
+   "w": 1413,
+   "h": 1600,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 4,
+   "usedIn": [
+    "첫 화면",
+    "의료진 소개",
+    "폐암 수술 후 회복 안내",
+    "전립선암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "uiryojin.html",
+   "pageTitle": "의료진 소개",
+   "sec": -1,
+   "section": "맨 위",
+   "kind": "photo",
+   "src": "uiryojin-lee-jeonggyeong.jpg",
+   "alt": "이정경 원장",
+   "changeable": false,
+   "w": 1413,
+   "h": 1600,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 3,
+   "usedIn": [
+    "첫 화면",
+    "의료진 소개",
+    "유방암 치료 단계별 회복 안내"
+   ]
+  },
+  {
+   "page": "uiryojin.html",
+   "pageTitle": "의료진 소개",
+   "sec": -1,
+   "section": "맨 위",
+   "kind": "photo",
+   "src": "uiryojin-lee-chungi.jpg",
+   "alt": "이춘기 자문의",
+   "changeable": false,
+   "w": 1413,
+   "h": 1600,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 2,
+   "usedIn": [
+    "첫 화면",
+    "의료진 소개"
+   ]
+  },
+  {
+   "page": "uiryojin.html",
+   "pageTitle": "의료진 소개",
+   "sec": -1,
+   "section": "맨 위",
+   "kind": "photo",
+   "src": "uiryojin-lee-chungi-interview.jpg",
+   "alt": "이춘기 자문의 인터뷰",
+   "changeable": true,
+   "w": 628,
+   "h": 472,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 5,
+   "usedIn": [
+    "의료진 소개",
+    "암정보 도서관",
+    "유방암 치료 단계별 회복 안내",
+    "폐암 수술 후 회복 안내",
+    "전립선암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "osineungil.html",
+   "pageTitle": "오시는 길·면회 안내",
+   "sec": -1,
+   "section": "맨 위",
+   "kind": "photo",
+   "src": "geonmul-oegwan-a.jpg",
+   "alt": "하일렌요양병원 건물 외관",
+   "changeable": true,
+   "w": 1600,
+   "h": 1173,
+   "hero": true,
+   "rec": [
+    2000,
+    0
+   ],
+   "recText": "가로 2000 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "오시는 길·면회 안내"
+   ]
+  },
+  {
+   "page": "osineungil.html",
+   "pageTitle": "오시는 길·면회 안내",
+   "sec": 2,
+   "section": "면회는 어디서 하나요",
+   "kind": "photo",
+   "src": "gonggan-1f-gallery-myeonhoe.jpg",
+   "alt": "1층 갤러리(면회 장소)",
+   "changeable": true,
+   "w": 1600,
+   "h": 1131,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "먼저 바꿀 사진(글자)",
+   "cat": "글자",
+   "uses": 3,
+   "usedIn": [
+    "암요양병원 입원 안내",
+    "치료실 안내",
+    "오시는 길·면회 안내"
+   ]
+  },
+  {
+   "page": "osineungil.html",
+   "pageTitle": "오시는 길·면회 안내",
+   "sec": 2,
+   "section": "면회는 어디서 하나요",
+   "kind": "photo",
+   "src": "gonggan-2f-lobby.jpg",
+   "alt": "2층 로비",
+   "changeable": true,
+   "w": 1500,
+   "h": 1071,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "먼저 바꿀 사진(글자)",
+   "cat": "글자",
+   "uses": 1,
+   "usedIn": [
+    "오시는 길·면회 안내"
+   ]
+  },
+  {
+   "page": "osineungil.html",
+   "pageTitle": "오시는 길·면회 안내",
+   "sec": 3,
+   "section": "병원 주변",
+   "kind": "photo",
+   "src": "geonmul-oegwan-bom.jpg",
+   "alt": "봄의 하일렌요양병원 건물",
+   "changeable": true,
+   "w": 522,
+   "h": 326,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "먼저 바꿀 사진(계절)",
+   "cat": "계절",
+   "uses": 1,
+   "usedIn": [
+    "오시는 길·면회 안내"
+   ]
+  },
+  {
+   "page": "doseogwan.html",
+   "pageTitle": "암정보 도서관",
+   "sec": -1,
+   "section": "맨 위",
+   "kind": "photo",
+   "src": "haengsa-talk-concert-a.jpg",
+   "alt": "항암 토크 콘서트 강연 장면",
+   "changeable": true,
+   "w": 900,
+   "h": 555,
+   "hero": true,
+   "rec": [
+    2000,
+    0
+   ],
+   "recText": "가로 2000 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암정보 도서관"
+   ]
+  },
+  {
+   "page": "doseogwan.html",
+   "pageTitle": "암정보 도서관",
+   "sec": 3,
+   "section": "영상 자료실",
+   "kind": "photo",
+   "src": "haengsa-talk-concert-b.jpg",
+   "alt": "항암 토크 콘서트 강의실",
+   "changeable": true,
+   "w": 900,
+   "h": 555,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암정보 도서관"
+   ]
+  },
+  {
+   "page": "doseogwan.html",
+   "pageTitle": "암정보 도서관",
+   "sec": 3,
+   "section": "영상 자료실",
+   "kind": "photo",
+   "src": "haengsa-talk-concert-c.jpg",
+   "alt": "제3회 항암 토크 콘서트",
+   "changeable": true,
+   "w": 1086,
+   "h": 683,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "먼저 바꿀 사진(사람·글자)",
+   "cat": "사람",
+   "uses": 3,
+   "usedIn": [
+    "첫 화면",
+    "프로그램 안내",
+    "암정보 도서관"
+   ]
+  },
+  {
+   "page": "doseogwan.html",
+   "pageTitle": "암정보 도서관",
+   "sec": 3,
+   "section": "영상 자료실",
+   "kind": "photo",
+   "src": "haengsa-violin-concert.jpg",
+   "alt": "치유 콘서트 연주",
+   "changeable": true,
+   "w": 1037,
+   "h": 639,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 2,
+   "usedIn": [
+    "프로그램 안내",
+    "암정보 도서관"
+   ]
+  },
+  {
+   "page": "doseogwan.html",
+   "pageTitle": "암정보 도서관",
+   "sec": 4,
+   "section": "자문의 칼럼",
+   "kind": "photo",
+   "src": "uiryojin-lee-chungi-interview.jpg",
+   "alt": "이춘기 자문의 인터뷰",
+   "changeable": true,
+   "w": 628,
+   "h": 472,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 5,
+   "usedIn": [
+    "의료진 소개",
+    "암정보 도서관",
+    "유방암 치료 단계별 회복 안내",
+    "폐암 수술 후 회복 안내",
+    "전립선암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "faq.html",
+   "pageTitle": "암요양병원 자주 묻는 질문",
+   "sec": -1,
+   "section": "맨 위",
+   "kind": "photo",
+   "src": "gonggan-sangdamsil.jpg",
+   "alt": "상담 공간",
+   "changeable": true,
+   "w": 1280,
+   "h": 853,
+   "hero": true,
+   "rec": [
+    2000,
+    0
+   ],
+   "recText": "가로 2000 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 2,
+   "usedIn": [
+    "암요양병원 입원 안내",
+    "암요양병원 자주 묻는 질문"
+   ]
+  },
+  {
+   "page": "faq.html",
+   "pageTitle": "암요양병원 자주 묻는 질문",
+   "sec": 1,
+   "section": "입퇴원 관련",
+   "kind": "photo",
+   "src": "gonggan-lounge-b.jpg",
+   "alt": "10층 힐링프로그램실",
+   "changeable": true,
+   "w": 1067,
+   "h": 1600,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "먼저 바꿀 사진(같은 공간)",
+   "cat": "겹침",
+   "uses": 2,
+   "usedIn": [
+    "첫 화면",
+    "암요양병원 자주 묻는 질문"
+   ]
+  },
+  {
+   "page": "amjong-gapsangseonam.html",
+   "pageTitle": "갑상선암 수술 후 회복 안내",
+   "sec": -1,
+   "section": "맨 위",
+   "kind": "photo",
+   "src": "byeongsil-1insil-a-b54b9c1.jpg",
+   "alt": "1인실 병실",
+   "changeable": false,
+   "w": 2000,
+   "h": 1333,
+   "hero": true,
+   "rec": [
+    2000,
+    0
+   ],
+   "recText": "가로 2000 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 13,
+   "usedIn": [
+    "첫 화면",
+    "암요양병원 입원 안내",
+    "갑상선암 수술 후 회복 안내",
+    "유방암 치료 단계별 회복 안내",
+    "폐암 수술 후 회복 안내",
+    "전립선암 수술 후 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내",
+    "간암·담도암 치료 중 회복 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내",
+    "췌장암 항암 중 회복 안내",
+    "혈액암·림프종 항암 중 회복 안내",
+    "신장암·방광암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-gapsangseonam.html",
+   "pageTitle": "갑상선암 수술 후 회복 안내",
+   "sec": 3,
+   "section": "방사성요오드 치료 전후 — 치료 전에는 저요오드식, 치료 후에는 격리 1인 병실",
+   "kind": "photo",
+   "src": "byeongsil-1insil-b.jpg",
+   "alt": "격리 1인 병실",
+   "changeable": true,
+   "w": 1500,
+   "h": 938,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 2,
+   "usedIn": [
+    "암요양병원 입원 안내",
+    "갑상선암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-gapsangseonam.html",
+   "pageTitle": "갑상선암 수술 후 회복 안내",
+   "sec": 5,
+   "section": "식사 — 영양컨시어지",
+   "kind": "photo",
+   "src": "siksa-chiryosik-b.jpg",
+   "alt": "치료식 식판 반찬",
+   "changeable": true,
+   "w": 1500,
+   "h": 1071,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 4,
+   "usedIn": [
+    "림프부종·통증·영양·피로·퇴원 후 관리",
+    "갑상선암 수술 후 회복 안내",
+    "간암·담도암 치료 중 회복 안내",
+    "식도암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-gapsangseonam.html",
+   "pageTitle": "갑상선암 수술 후 회복 안내",
+   "sec": 6,
+   "section": "힐링 프로그램 — 수술과 치료에 따라 참여가 달라집니다",
+   "kind": "photo",
+   "src": "program-yoga-b.jpg",
+   "alt": "요가 시간",
+   "changeable": true,
+   "w": 1600,
+   "h": 963,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "갑상선암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-gapsangseonam.html",
+   "pageTitle": "갑상선암 수술 후 회복 안내",
+   "sec": 7,
+   "section": "입원 생활 — 생활까지 배려한 병원 환경",
+   "kind": "photo",
+   "src": "byeongsil-geosil-b.jpg",
+   "alt": "병실 휴게 공간",
+   "changeable": true,
+   "w": 1500,
+   "h": 938,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "갑상선암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-yubangam.html",
+   "pageTitle": "유방암 치료 단계별 회복 안내",
+   "sec": -1,
+   "section": "맨 위",
+   "kind": "photo",
+   "src": "byeongsil-1insil-a-b54b9c1.jpg",
+   "alt": "1인실 병실",
+   "changeable": false,
+   "w": 2000,
+   "h": 1333,
+   "hero": true,
+   "rec": [
+    2000,
+    0
+   ],
+   "recText": "가로 2000 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 13,
+   "usedIn": [
+    "첫 화면",
+    "암요양병원 입원 안내",
+    "갑상선암 수술 후 회복 안내",
+    "유방암 치료 단계별 회복 안내",
+    "폐암 수술 후 회복 안내",
+    "전립선암 수술 후 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내",
+    "간암·담도암 치료 중 회복 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내",
+    "췌장암 항암 중 회복 안내",
+    "혈액암·림프종 항암 중 회복 안내",
+    "신장암·방광암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-yubangam.html",
+   "pageTitle": "유방암 치료 단계별 회복 안내",
+   "sec": 0,
+   "section": "유방암 치료는 어떤 순서로 이어지나요",
+   "kind": "photo",
+   "src": "uiryojin-lee-jeonggyeong.jpg",
+   "alt": "이정경 원장",
+   "changeable": false,
+   "w": 1413,
+   "h": 1600,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 3,
+   "usedIn": [
+    "첫 화면",
+    "의료진 소개",
+    "유방암 치료 단계별 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-yubangam.html",
+   "pageTitle": "유방암 치료 단계별 회복 안내",
+   "sec": 0,
+   "section": "유방암 치료는 어떤 순서로 이어지나요",
+   "kind": "photo",
+   "src": "uiryojin-lee-chungi-interview.jpg",
+   "alt": "이춘기 자문의",
+   "changeable": false,
+   "w": 628,
+   "h": 472,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 5,
+   "usedIn": [
+    "의료진 소개",
+    "암정보 도서관",
+    "유방암 치료 단계별 회복 안내",
+    "폐암 수술 후 회복 안내",
+    "전립선암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-yubangam.html",
+   "pageTitle": "유방암 치료 단계별 회복 안내",
+   "sec": 2,
+   "section": "수술 후 관리",
+   "kind": "photo",
+   "src": "chiryo-amjaehwal-jeongyeong-265d343.jpg",
+   "alt": "3층 암재활치료실 전경",
+   "changeable": false,
+   "w": 1448,
+   "h": 1086,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 4,
+   "usedIn": [
+    "치료실 안내",
+    "림프부종·통증·영양·피로·퇴원 후 관리",
+    "유방암 치료 단계별 회복 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-yubangam.html",
+   "pageTitle": "유방암 치료 단계별 회복 안내",
+   "sec": 2,
+   "section": "수술 후 관리",
+   "kind": "photo",
+   "src": "chiryo-jeochullyeok-leijeo.jpg",
+   "alt": "저출력 레이저 치료",
+   "changeable": true,
+   "w": 1123,
+   "h": 485,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "유방암 치료 단계별 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-yubangam.html",
+   "pageTitle": "유방암 치료 단계별 회복 안내",
+   "sec": 5,
+   "section": "재활 · 식이 · 일상 복귀 준비",
+   "kind": "photo",
+   "src": "siksa-chiryosik-a.jpg",
+   "alt": "치료식 식판",
+   "changeable": true,
+   "w": 1500,
+   "h": 1071,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "먼저 바꿀 사진(음식)",
+   "cat": "음식",
+   "uses": 4,
+   "usedIn": [
+    "첫 화면",
+    "유방암 치료 단계별 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-yubangam.html",
+   "pageTitle": "유방암 치료 단계별 회복 안내",
+   "sec": 5,
+   "section": "재활 · 식이 · 일상 복귀 준비",
+   "kind": "slot",
+   "slot": "yubang-siksa-portrait",
+   "label": "세로 영상 또는 사진 · 9:16 · 1080×1920",
+   "portrait": true,
+   "changeable": true,
+   "rec": [
+    1080,
+    1920
+   ],
+   "recText": "1080×1920 이상",
+   "priority": "빈 자리"
+  },
+  {
+   "page": "amjong-yubangam.html",
+   "pageTitle": "유방암 치료 단계별 회복 안내",
+   "sec": 6,
+   "section": "마음 회복 · 힐링 프로그램",
+   "kind": "photo",
+   "src": "program-calligraphy.jpg",
+   "alt": "캘리그래피 시간",
+   "changeable": true,
+   "w": 85,
+   "h": 190,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 2,
+   "usedIn": [
+    "프로그램 안내",
+    "유방암 치료 단계별 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-pyeam.html",
+   "pageTitle": "폐암 수술 후 회복 안내",
+   "sec": -1,
+   "section": "맨 위",
+   "kind": "photo",
+   "src": "byeongsil-1insil-a-b54b9c1.jpg",
+   "alt": "1인실 병실",
+   "changeable": false,
+   "w": 2000,
+   "h": 1333,
+   "hero": true,
+   "rec": [
+    2000,
+    0
+   ],
+   "recText": "가로 2000 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 13,
+   "usedIn": [
+    "첫 화면",
+    "암요양병원 입원 안내",
+    "갑상선암 수술 후 회복 안내",
+    "유방암 치료 단계별 회복 안내",
+    "폐암 수술 후 회복 안내",
+    "전립선암 수술 후 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내",
+    "간암·담도암 치료 중 회복 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내",
+    "췌장암 항암 중 회복 안내",
+    "혈액암·림프종 항암 중 회복 안내",
+    "신장암·방광암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-pyeam.html",
+   "pageTitle": "폐암 수술 후 회복 안내",
+   "sec": 0,
+   "section": "폐암 치료는 어떤 순서로 이어지나요",
+   "kind": "photo",
+   "src": "uiryojin-jang-ikwan.jpg",
+   "alt": "장익완 병원장",
+   "changeable": false,
+   "w": 1413,
+   "h": 1600,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 4,
+   "usedIn": [
+    "첫 화면",
+    "의료진 소개",
+    "폐암 수술 후 회복 안내",
+    "전립선암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-pyeam.html",
+   "pageTitle": "폐암 수술 후 회복 안내",
+   "sec": 0,
+   "section": "폐암 치료는 어떤 순서로 이어지나요",
+   "kind": "photo",
+   "src": "uiryojin-lee-chungi-interview.jpg",
+   "alt": "이춘기 자문의",
+   "changeable": false,
+   "w": 628,
+   "h": 472,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 5,
+   "usedIn": [
+    "의료진 소개",
+    "암정보 도서관",
+    "유방암 치료 단계별 회복 안내",
+    "폐암 수술 후 회복 안내",
+    "전립선암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-jeollipseonam.html",
+   "pageTitle": "전립선암 수술 후 회복 안내",
+   "sec": -1,
+   "section": "맨 위",
+   "kind": "photo",
+   "src": "byeongsil-1insil-a-b54b9c1.jpg",
+   "alt": "1인실 병실",
+   "changeable": false,
+   "w": 2000,
+   "h": 1333,
+   "hero": true,
+   "rec": [
+    2000,
+    0
+   ],
+   "recText": "가로 2000 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 13,
+   "usedIn": [
+    "첫 화면",
+    "암요양병원 입원 안내",
+    "갑상선암 수술 후 회복 안내",
+    "유방암 치료 단계별 회복 안내",
+    "폐암 수술 후 회복 안내",
+    "전립선암 수술 후 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내",
+    "간암·담도암 치료 중 회복 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내",
+    "췌장암 항암 중 회복 안내",
+    "혈액암·림프종 항암 중 회복 안내",
+    "신장암·방광암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-jeollipseonam.html",
+   "pageTitle": "전립선암 수술 후 회복 안내",
+   "sec": 0,
+   "section": "전립선암 치료는 어떤 순서로 이어지나요",
+   "kind": "photo",
+   "src": "uiryojin-jang-ikwan.jpg",
+   "alt": "장익완 병원장",
+   "changeable": false,
+   "w": 1413,
+   "h": 1600,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 4,
+   "usedIn": [
+    "첫 화면",
+    "의료진 소개",
+    "폐암 수술 후 회복 안내",
+    "전립선암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-jeollipseonam.html",
+   "pageTitle": "전립선암 수술 후 회복 안내",
+   "sec": 0,
+   "section": "전립선암 치료는 어떤 순서로 이어지나요",
+   "kind": "photo",
+   "src": "uiryojin-lee-chungi-interview.jpg",
+   "alt": "이춘기 자문의",
+   "changeable": false,
+   "w": 628,
+   "h": 472,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 5,
+   "usedIn": [
+    "의료진 소개",
+    "암정보 도서관",
+    "유방암 치료 단계별 회복 안내",
+    "폐암 수술 후 회복 안내",
+    "전립선암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-wiam.html",
+   "pageTitle": "위암 수술 후 회복 안내",
+   "sec": -1,
+   "section": "맨 위",
+   "kind": "photo",
+   "src": "siksa-chiryosik-a.jpg",
+   "alt": "치료식 식판",
+   "changeable": true,
+   "w": 1500,
+   "h": 1071,
+   "hero": true,
+   "rec": [
+    2000,
+    0
+   ],
+   "recText": "가로 2000 이상",
+   "priority": "먼저 바꿀 사진(음식)",
+   "cat": "음식",
+   "uses": 4,
+   "usedIn": [
+    "첫 화면",
+    "유방암 치료 단계별 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-wiam.html",
+   "pageTitle": "위암 수술 후 회복 안내",
+   "sec": 3,
+   "section": "수술 전 근육과 체력",
+   "kind": "photo",
+   "src": "chiryo-jaehwal-undong-cda705f.jpg",
+   "alt": "3층 암재활치료실 운동치료 시간",
+   "changeable": false,
+   "w": 1448,
+   "h": 1086,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 4,
+   "usedIn": [
+    "치료실 안내",
+    "프로그램 안내",
+    "림프부종·통증·영양·피로·퇴원 후 관리",
+    "위암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-wiam.html",
+   "pageTitle": "위암 수술 후 회복 안내",
+   "sec": 4,
+   "section": "수술 후 입원과 외래",
+   "kind": "photo",
+   "src": "byeongsil-1insil-a-b54b9c1.jpg",
+   "alt": "1인실 병실",
+   "changeable": false,
+   "w": 2000,
+   "h": 1333,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 13,
+   "usedIn": [
+    "첫 화면",
+    "암요양병원 입원 안내",
+    "갑상선암 수술 후 회복 안내",
+    "유방암 치료 단계별 회복 안내",
+    "폐암 수술 후 회복 안내",
+    "전립선암 수술 후 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내",
+    "간암·담도암 치료 중 회복 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내",
+    "췌장암 항암 중 회복 안내",
+    "혈액암·림프종 항암 중 회복 안내",
+    "신장암·방광암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-daejangam.html",
+   "pageTitle": "대장암·직장암 수술 후 회복 안내",
+   "sec": -1,
+   "section": "맨 위",
+   "kind": "photo",
+   "src": "byeongsil-1insil-a-b54b9c1.jpg",
+   "alt": "1인실 병실",
+   "changeable": false,
+   "w": 2000,
+   "h": 1333,
+   "hero": true,
+   "rec": [
+    2000,
+    0
+   ],
+   "recText": "가로 2000 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 13,
+   "usedIn": [
+    "첫 화면",
+    "암요양병원 입원 안내",
+    "갑상선암 수술 후 회복 안내",
+    "유방암 치료 단계별 회복 안내",
+    "폐암 수술 후 회복 안내",
+    "전립선암 수술 후 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내",
+    "간암·담도암 치료 중 회복 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내",
+    "췌장암 항암 중 회복 안내",
+    "혈액암·림프종 항암 중 회복 안내",
+    "신장암·방광암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-daejangam.html",
+   "pageTitle": "대장암·직장암 수술 후 회복 안내",
+   "sec": 0,
+   "section": "수술 후 배변 변화",
+   "kind": "photo",
+   "src": "siksa-chiryosik-a.jpg",
+   "alt": "치료식 식판",
+   "changeable": true,
+   "w": 1500,
+   "h": 1071,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "먼저 바꿀 사진(음식)",
+   "cat": "음식",
+   "uses": 4,
+   "usedIn": [
+    "첫 화면",
+    "유방암 치료 단계별 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-ganam.html",
+   "pageTitle": "간암·담도암 치료 중 회복 안내",
+   "sec": -1,
+   "section": "맨 위",
+   "kind": "photo",
+   "src": "byeongsil-1insil-a-b54b9c1.jpg",
+   "alt": "1인실 병실",
+   "changeable": false,
+   "w": 2000,
+   "h": 1333,
+   "hero": true,
+   "rec": [
+    2000,
+    0
+   ],
+   "recText": "가로 2000 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 13,
+   "usedIn": [
+    "첫 화면",
+    "암요양병원 입원 안내",
+    "갑상선암 수술 후 회복 안내",
+    "유방암 치료 단계별 회복 안내",
+    "폐암 수술 후 회복 안내",
+    "전립선암 수술 후 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내",
+    "간암·담도암 치료 중 회복 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내",
+    "췌장암 항암 중 회복 안내",
+    "혈액암·림프종 항암 중 회복 안내",
+    "신장암·방광암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-ganam.html",
+   "pageTitle": "간암·담도암 치료 중 회복 안내",
+   "sec": 2,
+   "section": "담도암 항암 중 메스껍고 못 먹을 때는 어떻게 하나요?",
+   "kind": "photo",
+   "src": "siksa-chiryosik-b.jpg",
+   "alt": "치료식 식판 반찬",
+   "changeable": true,
+   "w": 1500,
+   "h": 1071,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 4,
+   "usedIn": [
+    "림프부종·통증·영양·피로·퇴원 후 관리",
+    "갑상선암 수술 후 회복 안내",
+    "간암·담도암 치료 중 회복 안내",
+    "식도암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-buinam.html",
+   "pageTitle": "난소암·자궁내막암·자궁경부암 수술 후 회복 안내",
+   "sec": -1,
+   "section": "맨 위",
+   "kind": "photo",
+   "src": "byeongsil-1insil-a-b54b9c1.jpg",
+   "alt": "1인실 병실",
+   "changeable": false,
+   "w": 2000,
+   "h": 1333,
+   "hero": true,
+   "rec": [
+    2000,
+    0
+   ],
+   "recText": "가로 2000 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 13,
+   "usedIn": [
+    "첫 화면",
+    "암요양병원 입원 안내",
+    "갑상선암 수술 후 회복 안내",
+    "유방암 치료 단계별 회복 안내",
+    "폐암 수술 후 회복 안내",
+    "전립선암 수술 후 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내",
+    "간암·담도암 치료 중 회복 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내",
+    "췌장암 항암 중 회복 안내",
+    "혈액암·림프종 항암 중 회복 안내",
+    "신장암·방광암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-buinam.html",
+   "pageTitle": "난소암·자궁내막암·자궁경부암 수술 후 회복 안내",
+   "sec": 2,
+   "section": "다리 붓기와 림프 관리",
+   "kind": "photo",
+   "src": "chiryo-amjaehwal-jeongyeong-265d343.jpg",
+   "alt": "3층 암재활치료실 전경",
+   "changeable": false,
+   "w": 1448,
+   "h": 1086,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 4,
+   "usedIn": [
+    "치료실 안내",
+    "림프부종·통증·영양·피로·퇴원 후 관리",
+    "유방암 치료 단계별 회복 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-buinam.html",
+   "pageTitle": "난소암·자궁내막암·자궁경부암 수술 후 회복 안내",
+   "sec": 3,
+   "section": "외래 진료로 이어가는 회복",
+   "kind": "photo",
+   "src": "oerae-bloom-lounge-geulja-eopsi-a20bc4d.jpg",
+   "alt": "9층 외래센터 블룸 라운지",
+   "changeable": true,
+   "w": 1200,
+   "h": 800,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 4,
+   "usedIn": [
+    "치료실 안내",
+    "단기입원·외래 회복치료 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내",
+    "식도암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-sikdoam.html",
+   "pageTitle": "식도암 수술 후 회복 안내",
+   "sec": -1,
+   "section": "맨 위",
+   "kind": "photo",
+   "src": "siksa-chiryosik-b.jpg",
+   "alt": "치료식 식판 반찬",
+   "changeable": true,
+   "w": 1500,
+   "h": 1071,
+   "hero": true,
+   "rec": [
+    2000,
+    0
+   ],
+   "recText": "가로 2000 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 4,
+   "usedIn": [
+    "림프부종·통증·영양·피로·퇴원 후 관리",
+    "갑상선암 수술 후 회복 안내",
+    "간암·담도암 치료 중 회복 안내",
+    "식도암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-sikdoam.html",
+   "pageTitle": "식도암 수술 후 회복 안내",
+   "sec": 4,
+   "section": "체중이 많이 빠졌는데 항암이나 방사선 치료를 받을 수 있나요?",
+   "kind": "photo",
+   "src": "oerae-bloom-lounge-geulja-eopsi-a20bc4d.jpg",
+   "alt": "9층 외래센터 블룸 라운지",
+   "changeable": true,
+   "w": 1200,
+   "h": 800,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 4,
+   "usedIn": [
+    "치료실 안내",
+    "단기입원·외래 회복치료 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내",
+    "식도암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-chwejangam.html",
+   "pageTitle": "췌장암 항암 중 회복 안내",
+   "sec": -1,
+   "section": "맨 위",
+   "kind": "photo",
+   "src": "byeongsil-1insil-a-b54b9c1.jpg",
+   "alt": "1인실 병실",
+   "changeable": false,
+   "w": 2000,
+   "h": 1333,
+   "hero": true,
+   "rec": [
+    2000,
+    0
+   ],
+   "recText": "가로 2000 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 13,
+   "usedIn": [
+    "첫 화면",
+    "암요양병원 입원 안내",
+    "갑상선암 수술 후 회복 안내",
+    "유방암 치료 단계별 회복 안내",
+    "폐암 수술 후 회복 안내",
+    "전립선암 수술 후 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내",
+    "간암·담도암 치료 중 회복 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내",
+    "췌장암 항암 중 회복 안내",
+    "혈액암·림프종 항암 중 회복 안내",
+    "신장암·방광암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-hyeoraegam.html",
+   "pageTitle": "혈액암·림프종 항암 중 회복 안내",
+   "sec": -1,
+   "section": "맨 위",
+   "kind": "photo",
+   "src": "byeongsil-1insil-a-b54b9c1.jpg",
+   "alt": "1인실 병실",
+   "changeable": false,
+   "w": 2000,
+   "h": 1333,
+   "hero": true,
+   "rec": [
+    2000,
+    0
+   ],
+   "recText": "가로 2000 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 13,
+   "usedIn": [
+    "첫 화면",
+    "암요양병원 입원 안내",
+    "갑상선암 수술 후 회복 안내",
+    "유방암 치료 단계별 회복 안내",
+    "폐암 수술 후 회복 안내",
+    "전립선암 수술 후 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내",
+    "간암·담도암 치료 중 회복 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내",
+    "췌장암 항암 중 회복 안내",
+    "혈액암·림프종 항암 중 회복 안내",
+    "신장암·방광암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-sinjangam.html",
+   "pageTitle": "신장암·방광암 수술 후 회복 안내",
+   "sec": -1,
+   "section": "맨 위",
+   "kind": "photo",
+   "src": "byeongsil-1insil-a-b54b9c1.jpg",
+   "alt": "1인실 병실",
+   "changeable": false,
+   "w": 2000,
+   "h": 1333,
+   "hero": true,
+   "rec": [
+    2000,
+    0
+   ],
+   "recText": "가로 2000 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 13,
+   "usedIn": [
+    "첫 화면",
+    "암요양병원 입원 안내",
+    "갑상선암 수술 후 회복 안내",
+    "유방암 치료 단계별 회복 안내",
+    "폐암 수술 후 회복 안내",
+    "전립선암 수술 후 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내",
+    "간암·담도암 치료 중 회복 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내",
+    "췌장암 항암 중 회복 안내",
+    "혈액암·림프종 항암 중 회복 안내",
+    "신장암·방광암 수술 후 회복 안내"
+   ]
+  }
+ ],
+ "videoBadges": [
+  {
+   "page": "index.html",
+   "pageTitle": "첫 화면",
+   "section": "맨 위",
+   "slot": "index-hero-landscape",
+   "label": "가로 영상 · 16:9 · 1920×1080"
+  },
+  {
+   "page": "index.html",
+   "pageTitle": "첫 화면",
+   "section": "맨 위",
+   "slot": "index-hero-portrait",
+   "label": "세로 영상 · 9:16 · 1080×1920"
+  },
+  {
+   "page": "index.html",
+   "pageTitle": "첫 화면",
+   "section": "치료받으며 머무는 메디컬레지던스",
+   "slot": "index-gonggan-portrait",
+   "label": "세로 영상 또는 사진 · 9:16 · 1080×1920"
+  }
+ ]
+}
