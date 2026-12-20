@@ -899,3 +899,9 @@ html:not(.show-marks) .cards.diets:has(> div > [data-slot-empty]) { row-gap: 10p
 
 /* 12/1 디렉터 「이것은 삭제」: 첫 화면 큰 제목은 화면에서 숨기고 검색·화면 읽기용으로만 남긴다. 사진 아래 상담 버튼 두 개는 지움(위쪽 띠·아래 고정 버튼에 있음). */
 .page-home .home h1.h1-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* 12/17 첫 화면 문구를 기존 홈페이지 문구에 맞춤.
+   - 치료 카드 제목 아래 영문 이름.
+   - 글 확인 표식(.hwagin): 사진 표식과 같은 방식(.ph-todo·data-ph, html.show-marks 일 때만 보임)이고, 글을 가리지 않게 글 위 한 줄로 놓는다. */
+.page-home .card h3 .en { display: block; margin-top: 4px; font-family: "Pretendard Variable", Pretendard, sans-serif; font-size: .74rem; font-weight: 400; line-height: 1.4; letter-spacing: 0; color: var(--ink-soft); }
+html.show-marks .page-home .hwagin::before { position: static; display: block; width: fit-content; max-width: 100%; margin: 0 0 8px; background: rgba(140, 28, 28, .94); }

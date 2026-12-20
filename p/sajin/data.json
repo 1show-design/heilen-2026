@@ -1,13 +1,13 @@
 {
- "made": "2026-12-01 16:19",
+ "made": "2026-12-20 20:42",
  "pages": [
   {
    "file": "index.html",
    "title": "첫 화면",
    "sections": [
-    "입원·단기입원·외래 진료",
-    "온열암치료실",
-    "치료받으며 머무는 메디컬레지던스",
+    "외래·입원 안내",
+    "치료 프로그램",
+    "레지던스 회복공간",
     "의료진 소개",
     "암정보 도서관",
     "인증 내역",
@@ -161,15 +161,15 @@
    "file": "amjong-gapsangseonam.html",
    "title": "갑상선암 수술 후 회복 안내",
    "sections": [
-    "갑상선암 치료는 어떤 흐름으로 이어지나요",
-    "입원 첫날 — 이비인후과 주치의 진료로 시작합니다",
-    "입원 중 받으실 수 있는 치료",
+    "갑상선암 치료 코스 — 수술받으신 병원 일정에 맞춰 이어 갑니다",
+    "입원 첫날 — 이비인후과 전문의 진료로 시작합니다",
+    "받으실 수 있는 치료",
     "방사성요오드 치료 전후 — 치료 전에는 저요오드식, 치료 후에는 격리 1인 병실",
     "퇴원 후 — 단기입원과 외래 진료로 이어 갑니다",
     "식사 — 영양컨시어지",
     "힐링 프로그램 — 수술과 치료에 따라 참여가 달라집니다",
     "입원 생활 — 생활까지 배려한 병원 환경",
-    "안심 픽업과 오시는 길",
+    "안심 픽업 서비스 · 오시는 길",
     "자주 묻는 질문",
     "함께 보기",
     "더 읽어 보기"
@@ -179,15 +179,14 @@
    "file": "amjong-yubangam.html",
    "title": "유방암 치료 단계별 회복 안내",
    "sections": [
-    "유방암 치료는 어떤 순서로 이어지나요",
-    "이용 방법 — 환자의 상황에 따라 입원, 외래 진료 방법을 결정합니다",
-    "수술 후 관리",
-    "어느 단계든 · 면역 · 온열 치료",
-    "항암 · 방사선 시기의 치료",
+    "유방암 치료 단계",
+    "입원 · 단기입원 · 외래 통원",
+    "수술 부위와 림프 — 수술 후 관리에 집중합니다",
+    "치료 항목 — 항암부터 항호르몬·표적항암 기간의 치료입니다",
     "재활 · 식이 · 일상 복귀 준비",
     "마음 회복 · 힐링 프로그램",
     "입원 생활",
-    "안심 픽업과 오시는 길",
+    "안심 픽업 서비스 · 오시는 길",
     "자주 묻는 질문",
     "함께 보기",
     "더 읽어 보기"
@@ -197,14 +196,14 @@
    "file": "amjong-pyeam.html",
    "title": "폐암 수술 후 회복 안내",
    "sections": [
-    "폐암 치료는 어떤 순서로 이어지나요",
-    "수술 후 관리와 일상 복귀",
+    "폐암 치료 단계",
+    "수술 후 관리 · 일상 복귀",
     "수술 후 걱정",
     "치료 항목",
     "항암 중 걱정",
-    "입원과 외래 이용",
+    "입원 · 단기입원 · 외래 통원",
     "힐링 프로그램 · 운동",
-    "안심 픽업과 오시는 길",
+    "안심 픽업 서비스 · 오시는 길",
     "자주 묻는 질문",
     "함께 보기",
     "더 읽어 보기"
@@ -214,8 +213,8 @@
    "file": "amjong-jeollipseonam.html",
    "title": "전립선암 수술 후 회복 안내",
    "sections": [
-    "전립선암 치료는 어떤 순서로 이어지나요",
-    "이용 방법 — 환자의 상황에 따라 입원, 외래 진료 방법을 결정합니다",
+    "전립선암 치료 단계",
+    "입원 · 단기입원 · 외래 통원",
     "수술 후 관리",
     "소변이 새는 것과 배뇨 변화",
     "골반저근 운동",
@@ -223,7 +222,7 @@
     "치료 항목",
     "마음 회복 · 힐링 프로그램",
     "퇴원 후 외래 진료로 이어지는 회복",
-    "안심 픽업과 오시는 길",
+    "안심 픽업 서비스 · 오시는 길",
     "함께 보기",
     "더 읽어 보기"
    ]
@@ -232,11 +231,16 @@
    "file": "amjong-wiam.html",
    "title": "위암 수술 후 회복 안내",
    "sections": [
-    "위 절제 후 식사",
-    "식사 후 불편할 때",
+    "위암 치료 단계",
+    "수술 후 관리 · 식사 적응",
     "수술 후 체중 변화",
+    "증상별 수술·항암 부작용 관리",
+    "식사 후 불편할 때",
+    "치료 항목",
     "수술 전 근육과 체력",
-    "수술 후 입원과 외래",
+    "입원 · 단기입원 · 외래 통원",
+    "힐링 프로그램 · 운동",
+    "안심 픽업 서비스 · 오시는 길",
     "자주 묻는 질문",
     "함께 보기",
     "더 읽어 보기"
@@ -246,11 +250,17 @@
    "file": "amjong-daejangam.html",
    "title": "대장암·직장암 수술 후 회복 안내",
    "sections": [
+    "대장·직장암 치료 단계",
+    "수술 후 관리 · 일상 복귀",
     "수술 후 배변 변화",
     "장루와 병실",
+    "치료 항목",
     "항암 중 관리",
+    "입원 · 단기입원 · 외래 통원",
     "수술하지 않고 지켜보는 기간",
     "수술을 기다리는 동안",
+    "힐링 프로그램 · 운동",
+    "안심 픽업 서비스 · 오시는 길",
     "자주 묻는 질문",
     "함께 보기",
     "더 읽어 보기"
@@ -274,11 +284,17 @@
    "file": "amjong-buinam.html",
    "title": "난소암·자궁내막암·자궁경부암 수술 후 회복 안내",
    "sections": [
+    "치료 단계",
+    "수술 후 관리 · 부작용 관리",
+    "치료 항목",
     "수술 후 회복",
     "항암 중 관리",
     "다리 붓기와 림프 관리",
+    "입원 · 단기입원 · 외래 통원",
     "외래 진료로 이어가는 회복",
     "입원 생활",
+    "힐링 프로그램 · 운동",
+    "안심 픽업 서비스 · 오시는 길",
     "자주 묻는 질문",
     "함께 보기",
     "더 읽어 보기"
@@ -416,7 +432,7 @@
    "page": "index.html",
    "pageTitle": "첫 화면",
    "sec": 0,
-   "section": "입원·단기입원·외래 진료",
+   "section": "외래·입원 안내",
    "kind": "photo",
    "src": "oerae-bloom-lounge-b.jpg",
    "alt": "외래센터 블룸 라운지 소파",
@@ -441,7 +457,7 @@
    "page": "index.html",
    "pageTitle": "첫 화면",
    "sec": 1,
-   "section": "온열암치료실",
+   "section": "치료 프로그램",
    "kind": "photo",
    "src": "chiryo-goju-onyeol-6ef11aa.jpg",
    "alt": "고주파온열암치료실",
@@ -466,7 +482,7 @@
    "page": "index.html",
    "pageTitle": "첫 화면",
    "sec": 1,
-   "section": "온열암치료실",
+   "section": "치료 프로그램",
    "kind": "slot",
    "slot": "index-chiryo-portrait",
    "label": "세로 영상 또는 사진 · 9:16 · 1080×1920",
@@ -483,7 +499,7 @@
    "page": "index.html",
    "pageTitle": "첫 화면",
    "sec": 2,
-   "section": "치료받으며 머무는 메디컬레지던스",
+   "section": "레지던스 회복공간",
    "kind": "photo",
    "src": "byeongsil-naver-vip-02.jpg",
    "alt": "VIP실 침실과 나무 칸막이 너머 응접 공간",
@@ -508,7 +524,7 @@
    "page": "index.html",
    "pageTitle": "첫 화면",
    "sec": 2,
-   "section": "치료받으며 머무는 메디컬레지던스",
+   "section": "레지던스 회복공간",
    "kind": "slot",
    "slot": "index-teuksil",
    "label": "특실 사진 · 4:3 · 1600×1200",
@@ -525,7 +541,7 @@
    "page": "index.html",
    "pageTitle": "첫 화면",
    "sec": 2,
-   "section": "치료받으며 머무는 메디컬레지던스",
+   "section": "레지던스 회복공간",
    "kind": "photo",
    "src": "byeongsil-1insil-a-b54b9c1.jpg",
    "alt": "1인실 병실",
@@ -561,7 +577,7 @@
    "page": "index.html",
    "pageTitle": "첫 화면",
    "sec": 2,
-   "section": "치료받으며 머무는 메디컬레지던스",
+   "section": "레지던스 회복공간",
    "kind": "photo",
    "src": "byeongsil-naver-2in-01.jpg",
    "alt": "2인실 침대 두 개와 책상, TV가 있는 병실",
@@ -586,7 +602,7 @@
    "page": "index.html",
    "pageTitle": "첫 화면",
    "sec": 2,
-   "section": "치료받으며 머무는 메디컬레지던스",
+   "section": "레지던스 회복공간",
    "kind": "photo",
    "src": "byeongsil-naver-4in-03.jpg",
    "alt": "4인실 중앙 통로 양쪽의 침대와 책상, 번호키 옷장",
@@ -611,7 +627,7 @@
    "page": "index.html",
    "pageTitle": "첫 화면",
    "sec": 2,
-   "section": "치료받으며 머무는 메디컬레지던스",
+   "section": "레지던스 회복공간",
    "kind": "photo",
    "src": "gonggan-lounge-b.jpg",
    "alt": "10층 힐링프로그램실",
@@ -651,10 +667,11 @@
    "recText": "긴 쪽 1600 이상",
    "priority": "",
    "cat": "",
-   "uses": 2,
+   "uses": 3,
    "usedIn": [
     "첫 화면",
-    "의료진 소개"
+    "의료진 소개",
+    "갑상선암 수술 후 회복 안내"
    ]
   },
   {
@@ -676,12 +693,14 @@
    "recText": "긴 쪽 1600 이상",
    "priority": "",
    "cat": "",
-   "uses": 4,
+   "uses": 6,
    "usedIn": [
     "첫 화면",
     "의료진 소개",
     "폐암 수술 후 회복 안내",
-    "전립선암 수술 후 회복 안내"
+    "전립선암 수술 후 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내"
    ]
   },
   {
@@ -703,11 +722,12 @@
    "recText": "긴 쪽 1600 이상",
    "priority": "",
    "cat": "",
-   "uses": 3,
+   "uses": 4,
    "usedIn": [
     "첫 화면",
     "의료진 소개",
-    "유방암 치료 단계별 회복 안내"
+    "유방암 치료 단계별 회복 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내"
    ]
   },
   {
@@ -717,7 +737,7 @@
    "section": "의료진 소개",
    "kind": "photo",
    "src": "uiryojin-lee-chungi.jpg",
-   "alt": "이춘기 자문의",
+   "alt": "이춘기 교수",
    "changeable": false,
    "w": 1413,
    "h": 1600,
@@ -2645,10 +2665,11 @@
    "recText": "가로 2000 이상",
    "priority": "",
    "cat": "",
-   "uses": 2,
+   "uses": 3,
    "usedIn": [
     "첫 화면",
-    "의료진 소개"
+    "의료진 소개",
+    "갑상선암 수술 후 회복 안내"
    ]
   },
   {
@@ -2670,12 +2691,14 @@
    "recText": "긴 쪽 1600 이상",
    "priority": "",
    "cat": "",
-   "uses": 4,
+   "uses": 6,
    "usedIn": [
     "첫 화면",
     "의료진 소개",
     "폐암 수술 후 회복 안내",
-    "전립선암 수술 후 회복 안내"
+    "전립선암 수술 후 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내"
    ]
   },
   {
@@ -2697,11 +2720,12 @@
    "recText": "긴 쪽 1600 이상",
    "priority": "",
    "cat": "",
-   "uses": 3,
+   "uses": 4,
    "usedIn": [
     "첫 화면",
     "의료진 소개",
-    "유방암 치료 단계별 회복 안내"
+    "유방암 치료 단계별 회복 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내"
    ]
   },
   {
@@ -2711,7 +2735,7 @@
    "section": "맨 위",
    "kind": "photo",
    "src": "uiryojin-lee-chungi.jpg",
-   "alt": "이춘기 자문의",
+   "alt": "이춘기 교수",
    "changeable": false,
    "w": 1413,
    "h": 1600,
@@ -2736,7 +2760,7 @@
    "section": "맨 위",
    "kind": "photo",
    "src": "uiryojin-lee-chungi-interview.jpg",
-   "alt": "이춘기 자문의 인터뷰",
+   "alt": "이춘기 교수 인터뷰",
    "changeable": true,
    "w": 628,
    "h": 472,
@@ -2748,13 +2772,16 @@
    "recText": "긴 쪽 1600 이상",
    "priority": "",
    "cat": "",
-   "uses": 5,
+   "uses": 8,
    "usedIn": [
     "의료진 소개",
     "암정보 도서관",
     "유방암 치료 단계별 회복 안내",
     "폐암 수술 후 회복 안내",
-    "전립선암 수술 후 회복 안내"
+    "전립선암 수술 후 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내"
    ]
   },
   {
@@ -2961,7 +2988,7 @@
    "section": "자문의 칼럼",
    "kind": "photo",
    "src": "uiryojin-lee-chungi-interview.jpg",
-   "alt": "이춘기 자문의 인터뷰",
+   "alt": "이춘기 교수 인터뷰",
    "changeable": true,
    "w": 628,
    "h": 472,
@@ -2973,13 +3000,16 @@
    "recText": "긴 쪽 1600 이상",
    "priority": "",
    "cat": "",
-   "uses": 5,
+   "uses": 8,
    "usedIn": [
     "의료진 소개",
     "암정보 도서관",
     "유방암 치료 단계별 회복 안내",
     "폐암 수술 후 회복 안내",
-    "전립선암 수술 후 회복 안내"
+    "전립선암 수술 후 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내"
    ]
   },
   {
@@ -3066,6 +3096,32 @@
     "췌장암 항암 중 회복 안내",
     "혈액암·림프종 항암 중 회복 안내",
     "신장암·방광암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-gapsangseonam.html",
+   "pageTitle": "갑상선암 수술 후 회복 안내",
+   "sec": 1,
+   "section": "입원 첫날 — 이비인후과 전문의 진료로 시작합니다",
+   "kind": "photo",
+   "src": "uiryojin-kim-seonghun.jpg",
+   "alt": "김성훈 수석병원장",
+   "changeable": false,
+   "w": 1413,
+   "h": 1600,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 3,
+   "usedIn": [
+    "첫 화면",
+    "의료진 소개",
+    "갑상선암 수술 후 회복 안내"
    ]
   },
   {
@@ -3208,7 +3264,38 @@
    "page": "amjong-yubangam.html",
    "pageTitle": "유방암 치료 단계별 회복 안내",
    "sec": 0,
-   "section": "유방암 치료는 어떤 순서로 이어지나요",
+   "section": "유방암 치료 단계",
+   "kind": "photo",
+   "src": "uiryojin-lee-chungi-interview.jpg",
+   "alt": "이춘기 교수",
+   "changeable": false,
+   "w": 628,
+   "h": 472,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 8,
+   "usedIn": [
+    "의료진 소개",
+    "암정보 도서관",
+    "유방암 치료 단계별 회복 안내",
+    "폐암 수술 후 회복 안내",
+    "전립선암 수술 후 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-yubangam.html",
+   "pageTitle": "유방암 치료 단계별 회복 안내",
+   "sec": 0,
+   "section": "유방암 치료 단계",
    "kind": "photo",
    "src": "uiryojin-lee-jeonggyeong.jpg",
    "alt": "이정경 원장",
@@ -3223,46 +3310,19 @@
    "recText": "긴 쪽 1600 이상",
    "priority": "",
    "cat": "",
-   "uses": 3,
+   "uses": 4,
    "usedIn": [
     "첫 화면",
     "의료진 소개",
-    "유방암 치료 단계별 회복 안내"
-   ]
-  },
-  {
-   "page": "amjong-yubangam.html",
-   "pageTitle": "유방암 치료 단계별 회복 안내",
-   "sec": 0,
-   "section": "유방암 치료는 어떤 순서로 이어지나요",
-   "kind": "photo",
-   "src": "uiryojin-lee-chungi-interview.jpg",
-   "alt": "이춘기 자문의",
-   "changeable": false,
-   "w": 628,
-   "h": 472,
-   "hero": false,
-   "rec": [
-    1600,
-    0
-   ],
-   "recText": "긴 쪽 1600 이상",
-   "priority": "",
-   "cat": "",
-   "uses": 5,
-   "usedIn": [
-    "의료진 소개",
-    "암정보 도서관",
     "유방암 치료 단계별 회복 안내",
-    "폐암 수술 후 회복 안내",
-    "전립선암 수술 후 회복 안내"
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내"
    ]
   },
   {
    "page": "amjong-yubangam.html",
    "pageTitle": "유방암 치료 단계별 회복 안내",
    "sec": 2,
-   "section": "수술 후 관리",
+   "section": "수술 부위와 림프 — 수술 후 관리에 집중합니다",
    "kind": "photo",
    "src": "chiryo-amjaehwal-jeongyeong-265d343.jpg",
    "alt": "3층 암재활치료실 전경",
@@ -3289,7 +3349,7 @@
    "page": "amjong-yubangam.html",
    "pageTitle": "유방암 치료 단계별 회복 안내",
    "sec": 2,
-   "section": "수술 후 관리",
+   "section": "수술 부위와 림프 — 수술 후 관리에 집중합니다",
    "kind": "photo",
    "src": "chiryo-jeochullyeok-leijeo.jpg",
    "alt": "저출력 레이저 치료",
@@ -3312,7 +3372,7 @@
   {
    "page": "amjong-yubangam.html",
    "pageTitle": "유방암 치료 단계별 회복 안내",
-   "sec": 5,
+   "sec": 4,
    "section": "재활 · 식이 · 일상 복귀 준비",
    "kind": "photo",
    "src": "siksa-chiryosik-a.jpg",
@@ -3339,7 +3399,7 @@
   {
    "page": "amjong-yubangam.html",
    "pageTitle": "유방암 치료 단계별 회복 안내",
-   "sec": 5,
+   "sec": 4,
    "section": "재활 · 식이 · 일상 복귀 준비",
    "kind": "slot",
    "slot": "yubang-siksa-portrait",
@@ -3356,7 +3416,7 @@
   {
    "page": "amjong-yubangam.html",
    "pageTitle": "유방암 치료 단계별 회복 안내",
-   "sec": 6,
+   "sec": 5,
    "section": "마음 회복 · 힐링 프로그램",
    "kind": "photo",
    "src": "program-calligraphy.jpg",
@@ -3418,7 +3478,38 @@
    "page": "amjong-pyeam.html",
    "pageTitle": "폐암 수술 후 회복 안내",
    "sec": 0,
-   "section": "폐암 치료는 어떤 순서로 이어지나요",
+   "section": "폐암 치료 단계",
+   "kind": "photo",
+   "src": "uiryojin-lee-chungi-interview.jpg",
+   "alt": "이춘기 교수",
+   "changeable": false,
+   "w": 628,
+   "h": 472,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 8,
+   "usedIn": [
+    "의료진 소개",
+    "암정보 도서관",
+    "유방암 치료 단계별 회복 안내",
+    "폐암 수술 후 회복 안내",
+    "전립선암 수술 후 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-pyeam.html",
+   "pageTitle": "폐암 수술 후 회복 안내",
+   "sec": 0,
+   "section": "폐암 치료 단계",
    "kind": "photo",
    "src": "uiryojin-jang-ikwan.jpg",
    "alt": "장익완 병원장",
@@ -3433,40 +3524,14 @@
    "recText": "긴 쪽 1600 이상",
    "priority": "",
    "cat": "",
-   "uses": 4,
+   "uses": 6,
    "usedIn": [
     "첫 화면",
     "의료진 소개",
     "폐암 수술 후 회복 안내",
-    "전립선암 수술 후 회복 안내"
-   ]
-  },
-  {
-   "page": "amjong-pyeam.html",
-   "pageTitle": "폐암 수술 후 회복 안내",
-   "sec": 0,
-   "section": "폐암 치료는 어떤 순서로 이어지나요",
-   "kind": "photo",
-   "src": "uiryojin-lee-chungi-interview.jpg",
-   "alt": "이춘기 자문의",
-   "changeable": false,
-   "w": 628,
-   "h": 472,
-   "hero": false,
-   "rec": [
-    1600,
-    0
-   ],
-   "recText": "긴 쪽 1600 이상",
-   "priority": "",
-   "cat": "",
-   "uses": 5,
-   "usedIn": [
-    "의료진 소개",
-    "암정보 도서관",
-    "유방암 치료 단계별 회복 안내",
-    "폐암 수술 후 회복 안내",
-    "전립선암 수술 후 회복 안내"
+    "전립선암 수술 후 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내"
    ]
   },
   {
@@ -3509,7 +3574,38 @@
    "page": "amjong-jeollipseonam.html",
    "pageTitle": "전립선암 수술 후 회복 안내",
    "sec": 0,
-   "section": "전립선암 치료는 어떤 순서로 이어지나요",
+   "section": "전립선암 치료 단계",
+   "kind": "photo",
+   "src": "uiryojin-lee-chungi-interview.jpg",
+   "alt": "이춘기 교수",
+   "changeable": false,
+   "w": 628,
+   "h": 472,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 8,
+   "usedIn": [
+    "의료진 소개",
+    "암정보 도서관",
+    "유방암 치료 단계별 회복 안내",
+    "폐암 수술 후 회복 안내",
+    "전립선암 수술 후 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-jeollipseonam.html",
+   "pageTitle": "전립선암 수술 후 회복 안내",
+   "sec": 0,
+   "section": "전립선암 치료 단계",
    "kind": "photo",
    "src": "uiryojin-jang-ikwan.jpg",
    "alt": "장익완 병원장",
@@ -3524,40 +3620,14 @@
    "recText": "긴 쪽 1600 이상",
    "priority": "",
    "cat": "",
-   "uses": 4,
+   "uses": 6,
    "usedIn": [
     "첫 화면",
     "의료진 소개",
     "폐암 수술 후 회복 안내",
-    "전립선암 수술 후 회복 안내"
-   ]
-  },
-  {
-   "page": "amjong-jeollipseonam.html",
-   "pageTitle": "전립선암 수술 후 회복 안내",
-   "sec": 0,
-   "section": "전립선암 치료는 어떤 순서로 이어지나요",
-   "kind": "photo",
-   "src": "uiryojin-lee-chungi-interview.jpg",
-   "alt": "이춘기 자문의",
-   "changeable": false,
-   "w": 628,
-   "h": 472,
-   "hero": false,
-   "rec": [
-    1600,
-    0
-   ],
-   "recText": "긴 쪽 1600 이상",
-   "priority": "",
-   "cat": "",
-   "uses": 5,
-   "usedIn": [
-    "의료진 소개",
-    "암정보 도서관",
-    "유방암 치료 단계별 회복 안내",
-    "폐암 수술 후 회복 안내",
-    "전립선암 수술 후 회복 안내"
+    "전립선암 수술 후 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내"
    ]
   },
   {
@@ -3590,7 +3660,67 @@
   {
    "page": "amjong-wiam.html",
    "pageTitle": "위암 수술 후 회복 안내",
-   "sec": 3,
+   "sec": 0,
+   "section": "위암 치료 단계",
+   "kind": "photo",
+   "src": "uiryojin-lee-chungi-interview.jpg",
+   "alt": "이춘기 교수",
+   "changeable": false,
+   "w": 628,
+   "h": 472,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 8,
+   "usedIn": [
+    "의료진 소개",
+    "암정보 도서관",
+    "유방암 치료 단계별 회복 안내",
+    "폐암 수술 후 회복 안내",
+    "전립선암 수술 후 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-wiam.html",
+   "pageTitle": "위암 수술 후 회복 안내",
+   "sec": 0,
+   "section": "위암 치료 단계",
+   "kind": "photo",
+   "src": "uiryojin-jang-ikwan.jpg",
+   "alt": "장익완 병원장",
+   "changeable": false,
+   "w": 1413,
+   "h": 1600,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 6,
+   "usedIn": [
+    "첫 화면",
+    "의료진 소개",
+    "폐암 수술 후 회복 안내",
+    "전립선암 수술 후 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-wiam.html",
+   "pageTitle": "위암 수술 후 회복 안내",
+   "sec": 6,
    "section": "수술 전 근육과 체력",
    "kind": "photo",
    "src": "chiryo-jaehwal-undong-cda705f.jpg",
@@ -3617,8 +3747,8 @@
   {
    "page": "amjong-wiam.html",
    "pageTitle": "위암 수술 후 회복 안내",
-   "sec": 4,
-   "section": "수술 후 입원과 외래",
+   "sec": 7,
+   "section": "입원 · 단기입원 · 외래 통원",
    "kind": "photo",
    "src": "byeongsil-1insil-a-b54b9c1.jpg",
    "alt": "1인실 병실",
@@ -3690,6 +3820,66 @@
    "page": "amjong-daejangam.html",
    "pageTitle": "대장암·직장암 수술 후 회복 안내",
    "sec": 0,
+   "section": "대장·직장암 치료 단계",
+   "kind": "photo",
+   "src": "uiryojin-lee-chungi-interview.jpg",
+   "alt": "이춘기 교수",
+   "changeable": false,
+   "w": 628,
+   "h": 472,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 8,
+   "usedIn": [
+    "의료진 소개",
+    "암정보 도서관",
+    "유방암 치료 단계별 회복 안내",
+    "폐암 수술 후 회복 안내",
+    "전립선암 수술 후 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-daejangam.html",
+   "pageTitle": "대장암·직장암 수술 후 회복 안내",
+   "sec": 0,
+   "section": "대장·직장암 치료 단계",
+   "kind": "photo",
+   "src": "uiryojin-jang-ikwan.jpg",
+   "alt": "장익완 병원장",
+   "changeable": false,
+   "w": 1413,
+   "h": 1600,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 6,
+   "usedIn": [
+    "첫 화면",
+    "의료진 소개",
+    "폐암 수술 후 회복 안내",
+    "전립선암 수술 후 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-daejangam.html",
+   "pageTitle": "대장암·직장암 수술 후 회복 안내",
+   "sec": 2,
    "section": "수술 후 배변 변화",
    "kind": "photo",
    "src": "siksa-chiryosik-a.jpg",
@@ -3815,7 +4005,65 @@
   {
    "page": "amjong-buinam.html",
    "pageTitle": "난소암·자궁내막암·자궁경부암 수술 후 회복 안내",
-   "sec": 2,
+   "sec": 0,
+   "section": "치료 단계",
+   "kind": "photo",
+   "src": "uiryojin-lee-chungi-interview.jpg",
+   "alt": "이춘기 교수",
+   "changeable": false,
+   "w": 628,
+   "h": 472,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 8,
+   "usedIn": [
+    "의료진 소개",
+    "암정보 도서관",
+    "유방암 치료 단계별 회복 안내",
+    "폐암 수술 후 회복 안내",
+    "전립선암 수술 후 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-buinam.html",
+   "pageTitle": "난소암·자궁내막암·자궁경부암 수술 후 회복 안내",
+   "sec": 0,
+   "section": "치료 단계",
+   "kind": "photo",
+   "src": "uiryojin-lee-jeonggyeong.jpg",
+   "alt": "이정경 원장",
+   "changeable": false,
+   "w": 1413,
+   "h": 1600,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 4,
+   "usedIn": [
+    "첫 화면",
+    "의료진 소개",
+    "유방암 치료 단계별 회복 안내",
+    "난소암·자궁내막암·자궁경부암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "amjong-buinam.html",
+   "pageTitle": "난소암·자궁내막암·자궁경부암 수술 후 회복 안내",
+   "sec": 5,
    "section": "다리 붓기와 림프 관리",
    "kind": "photo",
    "src": "chiryo-amjaehwal-jeongyeong-265d343.jpg",
@@ -3842,7 +4090,7 @@
   {
    "page": "amjong-buinam.html",
    "pageTitle": "난소암·자궁내막암·자궁경부암 수술 후 회복 안내",
-   "sec": 3,
+   "sec": 7,
    "section": "외래 진료로 이어가는 회복",
    "kind": "photo",
    "src": "oerae-bloom-lounge-geulja-eopsi-a20bc4d.jpg",
@@ -4047,7 +4295,7 @@
   {
    "page": "index.html",
    "pageTitle": "첫 화면",
-   "section": "치료받으며 머무는 메디컬레지던스",
+   "section": "레지던스 회복공간",
    "slot": "index-gonggan-portrait",
    "label": "세로 영상 또는 사진 · 9:16 · 1080×1920"
   }
