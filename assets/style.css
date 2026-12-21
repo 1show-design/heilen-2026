@@ -905,3 +905,28 @@ html:not(.show-marks) .cards.diets:has(> div > [data-slot-empty]) { row-gap: 10p
    - 글 확인 표식(.hwagin): 사진 표식과 같은 방식(.ph-todo·data-ph, html.show-marks 일 때만 보임)이고, 글을 가리지 않게 글 위 한 줄로 놓는다. */
 .page-home .card h3 .en { display: block; margin-top: 4px; font-family: "Pretendard Variable", Pretendard, sans-serif; font-size: .74rem; font-weight: 400; line-height: 1.4; letter-spacing: 0; color: var(--ink-soft); }
 html.show-marks .page-home .hwagin::before { position: static; display: block; width: fit-content; max-width: 100%; margin: 0 0 8px; background: rgba(140, 28, 28, .94); }
+
+/* 12/21 디렉터 보면서 고치기
+   - 글 확인 표식(.hwagin)을 첫 화면 밖 쪽에서도 글 위 한 줄로(의료진 쪽 박경희 원장 진료 시작일 표식).
+   - 첫 화면 의료진 다섯 분(.cards.five): 휴대폰은 상근 의료진 네 분 2×2, 자문의는 아래 가운데. 넓은 화면은 한 줄.
+   - 첫 화면 치료식 사진 아래 「치료식 더 보기」 단추.
+   - 입원 안내 식사: 치료식 칸마다 한두 줄 설명, 하루 식사 구성 사진 칸. */
+html.show-marks .hwagin::before { position: static; display: block; width: fit-content; max-width: 100%; margin: 0 0 8px; background: rgba(140, 28, 28, .94); }
+.cards.five { grid-template-columns: repeat(2, 1fr); gap: 0 14px; }
+.cards.five > :last-child { grid-column: 1 / -1; justify-self: center; width: calc(50% - 7px); }
+@media (min-width: 720px) {
+  .cards.five { grid-template-columns: repeat(5, 1fr); gap: 0 20px; }
+  .cards.five > :last-child { grid-column: auto; justify-self: stretch; width: auto; }
+}
+.home > p.siksa-more { margin: 10px 0 4px; text-align: center; }
+.cards.diets .diet-desc { margin: 0 0 14px; font-size: .86rem; line-height: 1.6; color: var(--ink-soft); }
+.cards.meal-day { grid-template-columns: repeat(2, 1fr); gap: 6px 12px; align-items: start; }
+.cards.meal-day > * { min-width: 0; margin: 0; }
+.cards.meal-day figure { margin: 0; padding: 0; }
+.cards.meal-day figure img { aspect-ratio: 4 / 3; width: 100%; object-fit: cover; }
+.cards.meal-day figcaption { margin: 8px 0 2px; padding: 0; font-size: .9rem; font-weight: 500; color: var(--ink); }
+.cards.meal-day p { margin: 0 0 14px; font-size: .86rem; line-height: 1.6; color: var(--ink-soft); }
+@media (min-width: 720px) { .cards.meal-day { grid-template-columns: repeat(4, 1fr); gap: 0 20px; } }
+ol.bap-steps { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 16px; padding: 0; list-style: none; counter-reset: bap; }
+ol.bap-steps li { counter-increment: bap; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--paper-soft); font-size: .9rem; }
+ol.bap-steps li::before { content: counter(bap) ". "; color: var(--ink-soft); }

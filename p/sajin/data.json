@@ -1,5 +1,5 @@
 {
- "made": "2026-12-20 20:42",
+ "made": "2026-12-21 12:21",
  "pages": [
   {
    "file": "index.html",
@@ -736,6 +736,31 @@
    "sec": 3,
    "section": "의료진 소개",
    "kind": "photo",
+   "src": "uiryojin-park-kyunghee.jpg",
+   "alt": "박경희 원장",
+   "changeable": false,
+   "w": 1130,
+   "h": 1280,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 2,
+   "usedIn": [
+    "첫 화면",
+    "의료진 소개"
+   ]
+  },
+  {
+   "page": "index.html",
+   "pageTitle": "첫 화면",
+   "sec": 3,
+   "section": "의료진 소개",
+   "kind": "photo",
    "src": "uiryojin-lee-chungi.jpg",
    "alt": "이춘기 교수",
    "changeable": false,
@@ -1348,6 +1373,107 @@
    "sec": 4,
    "section": "지내시는 동안",
    "kind": "photo",
+   "src": "siksa-chiryosik-b.jpg",
+   "alt": "식판에 담긴 치료식 한 상",
+   "changeable": false,
+   "w": 1500,
+   "h": 1071,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 5,
+   "usedIn": [
+    "암요양병원 입원 안내",
+    "림프부종·통증·영양·피로·퇴원 후 관리",
+    "갑상선암 수술 후 회복 안내",
+    "간암·담도암 치료 중 회복 안내",
+    "식도암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 4,
+   "section": "지내시는 동안",
+   "kind": "photo",
+   "src": "siksa-salad-b.jpg",
+   "alt": "그릇에 담긴 아침 샐러드",
+   "changeable": false,
+   "w": 345,
+   "h": 765,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 4,
+   "section": "지내시는 동안",
+   "kind": "photo",
+   "src": "siksa-teuksik-day.jpg",
+   "alt": "특식데이 식탁에 차린 음식",
+   "changeable": false,
+   "w": 492,
+   "h": 376,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "먼저 바꿀 사진(음식)",
+   "cat": "음식",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 4,
+   "section": "지내시는 동안",
+   "kind": "photo",
+   "src": "gonggan-sky-lounge-50edb36.jpg",
+   "alt": "10층 스카이라운지 식당",
+   "changeable": false,
+   "w": 1448,
+   "h": 1086,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 2,
+   "usedIn": [
+    "암요양병원 입원 안내",
+    "치료실 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 4,
+   "section": "지내시는 동안",
+   "kind": "photo",
    "src": "siksa-sikdan-01-6348fa3.jpg",
    "alt": "식단 사진 1",
    "changeable": false,
@@ -1943,8 +2069,9 @@
    "recText": "긴 쪽 1600 이상",
    "priority": "",
    "cat": "",
-   "uses": 1,
+   "uses": 2,
    "usedIn": [
+    "암요양병원 입원 안내",
     "치료실 안내"
    ]
   },
@@ -2589,8 +2716,9 @@
    "recText": "긴 쪽 1600 이상",
    "priority": "",
    "cat": "",
-   "uses": 4,
+   "uses": 5,
    "usedIn": [
+    "암요양병원 입원 안내",
     "림프부종·통증·영양·피로·퇴원 후 관리",
     "갑상선암 수술 후 회복 안내",
     "간암·담도암 치료 중 회복 안내",
@@ -2726,6 +2854,31 @@
     "의료진 소개",
     "유방암 치료 단계별 회복 안내",
     "난소암·자궁내막암·자궁경부암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "uiryojin.html",
+   "pageTitle": "의료진 소개",
+   "sec": -1,
+   "section": "맨 위",
+   "kind": "photo",
+   "src": "uiryojin-park-kyunghee.jpg",
+   "alt": "박경희 원장",
+   "changeable": false,
+   "w": 1130,
+   "h": 1280,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 2,
+   "usedIn": [
+    "첫 화면",
+    "의료진 소개"
    ]
   },
   {
@@ -3168,8 +3321,9 @@
    "recText": "긴 쪽 1600 이상",
    "priority": "",
    "cat": "",
-   "uses": 4,
+   "uses": 5,
    "usedIn": [
+    "암요양병원 입원 안내",
     "림프부종·통증·영양·피로·퇴원 후 관리",
     "갑상선암 수술 후 회복 안내",
     "간암·담도암 치료 중 회복 안내",
@@ -3958,8 +4112,9 @@
    "recText": "긴 쪽 1600 이상",
    "priority": "",
    "cat": "",
-   "uses": 4,
+   "uses": 5,
    "usedIn": [
+    "암요양병원 입원 안내",
     "림프부종·통증·영양·피로·퇴원 후 관리",
     "갑상선암 수술 후 회복 안내",
     "간암·담도암 치료 중 회복 안내",
@@ -4133,8 +4288,9 @@
    "recText": "가로 2000 이상",
    "priority": "",
    "cat": "",
-   "uses": 4,
+   "uses": 5,
    "usedIn": [
+    "암요양병원 입원 안내",
     "림프부종·통증·영양·피로·퇴원 후 관리",
     "갑상선암 수술 후 회복 안내",
     "간암·담도암 치료 중 회복 안내",
