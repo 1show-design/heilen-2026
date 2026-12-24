@@ -890,6 +890,8 @@ html:not(.show-marks) .cards.rooms > .r-main:has(> [data-slot-empty]) .room-cap 
 /* 식사 종류 사진이 아직 없으면: 사진 자리는 접고 이름만 작은 칸으로(빈 4:3 상자가 줄지어 보이지 않게) */
 html:not(.show-marks) .cards.diets > div:has(> [data-slot-empty]) .room-cap { margin: 0; padding: 14px 8px; text-align: center; background: var(--paper-soft); border: 1px solid var(--line); border-radius: 14px; font-size: .85rem; }
 html:not(.show-marks) .cards.diets:has(> div > [data-slot-empty]) { row-gap: 10px; }
+/* 사진 있는 칸과 없는 칸이 섞이면 없는 칸도 사진 크기(4:3)로 맞춤 */
+html:not(.show-marks) .cards.diets:has(> div > figure > img) > div:has(> [data-slot-empty]) .room-cap { display: flex; align-items: center; justify-content: center; aspect-ratio: 4 / 3; margin-bottom: 12px; padding: 0; border-radius: 0; }
 /* 12/1 첫 화면 큰 사진은 벚꽃 핀 건물 외관 그대로(디렉터, 총괄 창 전달). PC 의 낮은 띠에서 시계탑 글자와 벚꽃이 함께 보이게
    첫 화면에서만 사진 틀을 가운데 1200px 폭으로 좁히고 높이를 올려 사진 세로의 4분의 3 가량이 보이게 한다. 휴대폰은 기본값(42% 55%)으로 건물 전체가 보인다. */
 @media (min-width: 960px) {

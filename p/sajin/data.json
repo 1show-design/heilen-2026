@@ -1,5 +1,5 @@
 {
- "made": "2026-12-21 12:21",
+ "made": "2026-12-24 12:22",
  "pages": [
   {
    "file": "index.html",
@@ -525,17 +525,24 @@
    "pageTitle": "첫 화면",
    "sec": 2,
    "section": "레지던스 회복공간",
-   "kind": "slot",
-   "slot": "index-teuksil",
-   "label": "특실 사진 · 4:3 · 1600×1200",
-   "portrait": false,
-   "changeable": true,
+   "kind": "photo",
+   "src": "byeongsil-teuksil-a.jpg",
+   "alt": "특실 침대와 보조 침대, 창가 탁자",
+   "changeable": false,
+   "w": 1448,
+   "h": 1086,
+   "hero": false,
    "rec": [
     1600,
-    1200
+    0
    ],
-   "recText": "1600×1200 이상",
-   "priority": "빈 자리"
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "첫 화면"
+   ]
   },
   {
    "page": "index.html",
@@ -848,11 +855,11 @@
    "sec": 0,
    "section": "입원 상담과 예약",
    "kind": "photo",
-   "src": "gonggan-sangdamsil.jpg",
-   "alt": "상담 공간",
-   "changeable": true,
-   "w": 1280,
-   "h": 853,
+   "src": "gonggan-sangdamsil-b.jpg",
+   "alt": "원내 상담실의 상담 탁자와 의자",
+   "changeable": false,
+   "w": 1448,
+   "h": 965,
    "hero": false,
    "rec": [
     1600,
@@ -865,6 +872,30 @@
    "usedIn": [
     "암요양병원 입원 안내",
     "암요양병원 자주 묻는 질문"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 0,
+   "section": "입원 상담과 예약",
+   "kind": "photo",
+   "src": "gonggan-sangdamsil-sofa.jpg",
+   "alt": "원내 상담실의 소파와 낮은 탁자, 겨울 장식",
+   "changeable": false,
+   "w": 2000,
+   "h": 1333,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
    ]
   },
   {
@@ -969,17 +1000,72 @@
    "pageTitle": "암요양병원 입원 안내",
    "sec": 1,
    "section": "병실 고르기",
-   "kind": "slot",
-   "slot": "ipwon-teuksil",
-   "label": "특실 대표 사진 · 3:2 · 2400×1600",
-   "portrait": false,
-   "changeable": true,
+   "kind": "photo",
+   "src": "byeongsil-teuksil-b.jpg",
+   "alt": "특실 침대와 소파, 창가 탁자",
+   "changeable": false,
+   "w": 1448,
+   "h": 965,
+   "hero": false,
    "rec": [
-    2400,
-    1600
+    1600,
+    0
    ],
-   "recText": "2400×1600 이상",
-   "priority": "빈 자리"
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 1,
+   "section": "병실 고르기",
+   "kind": "photo",
+   "src": "byeongsil-teuksil-c.jpg",
+   "alt": "특실 세면대와 거울, TV, 책상",
+   "changeable": false,
+   "w": 2000,
+   "h": 1333,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
+  },
+  {
+   "page": "ipwon.html",
+   "pageTitle": "암요양병원 입원 안내",
+   "sec": 1,
+   "section": "병실 고르기",
+   "kind": "photo",
+   "src": "byeongsil-teuksil-d.jpg",
+   "alt": "특실 책상과 서랍장, TV",
+   "changeable": false,
+   "w": 2000,
+   "h": 1333,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
   },
   {
    "page": "ipwon.html",
@@ -1270,68 +1356,96 @@
    "pageTitle": "암요양병원 입원 안내",
    "sec": 4,
    "section": "지내시는 동안",
-   "kind": "slot",
-   "slot": "ipwon-siksa-ilban",
-   "label": "일반식 사진 · 4:3 · 1600×1200",
-   "portrait": false,
-   "changeable": true,
+   "kind": "photo",
+   "src": "siksa-ilbansik-a.jpg",
+   "alt": "식판에 담긴 일반식. 밥과 국, 쌈 채소, 반찬",
+   "changeable": false,
+   "w": 1240,
+   "h": 930,
+   "hero": false,
    "rec": [
     1600,
-    1200
+    0
    ],
-   "recText": "1600×1200 이상",
-   "priority": "빈 자리"
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
   },
   {
    "page": "ipwon.html",
    "pageTitle": "암요양병원 입원 안내",
    "sec": 4,
    "section": "지내시는 동안",
-   "kind": "slot",
-   "slot": "ipwon-siksa-hangam",
-   "label": "항암식 사진 · 4:3 · 1600×1200",
-   "portrait": false,
-   "changeable": true,
+   "kind": "photo",
+   "src": "siksa-ilbansik-a.jpg",
+   "alt": "식판에 담긴 밥과 국, 쌈 채소, 반찬",
+   "changeable": false,
+   "w": 1240,
+   "h": 930,
+   "hero": false,
    "rec": [
     1600,
-    1200
+    0
    ],
-   "recText": "1600×1200 이상",
-   "priority": "빈 자리"
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
   },
   {
    "page": "ipwon.html",
    "pageTitle": "암요양병원 입원 안내",
    "sec": 4,
    "section": "지내시는 동안",
-   "kind": "slot",
-   "slot": "ipwon-siksa-wijeoljesik",
-   "label": "위절제식 사진 · 4:3 · 1600×1200",
-   "portrait": false,
-   "changeable": true,
+   "kind": "photo",
+   "src": "siksa-wijeoljesik-a.jpg",
+   "alt": "위절제식으로 나온 죽과 국, 고기 반찬",
+   "changeable": false,
+   "w": 760,
+   "h": 570,
+   "hero": false,
    "rec": [
     1600,
-    1200
+    0
    ],
-   "recText": "1600×1200 이상",
-   "priority": "빈 자리"
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
   },
   {
    "page": "ipwon.html",
    "pageTitle": "암요양병원 입원 안내",
    "sec": 4,
    "section": "지내시는 동안",
-   "kind": "slot",
-   "slot": "ipwon-siksa-jeojansa",
-   "label": "저잔사식 사진 · 4:3 · 1600×1200",
-   "portrait": false,
-   "changeable": true,
+   "kind": "photo",
+   "src": "siksa-wijeoljesik-a.jpg",
+   "alt": "저잔사식 죽과 국, 고기 반찬",
+   "changeable": false,
+   "w": 760,
+   "h": 570,
+   "hero": false,
    "rec": [
     1600,
-    1200
+    0
    ],
-   "recText": "1600×1200 이상",
-   "priority": "빈 자리"
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
   },
   {
    "page": "ipwon.html",
@@ -1355,17 +1469,24 @@
    "pageTitle": "암요양병원 입원 안내",
    "sec": 4,
    "section": "지내시는 동안",
-   "kind": "slot",
-   "slot": "ipwon-siksa-jeoyodeu",
-   "label": "저요오드식 사진 · 4:3 · 1600×1200",
-   "portrait": false,
-   "changeable": true,
+   "kind": "photo",
+   "src": "siksa-jeoyodeusik-a.jpg",
+   "alt": "식판에 담긴 저요오드식. 밥과 국, 쌈 채소, 반찬",
+   "changeable": false,
+   "w": 960,
+   "h": 720,
+   "hero": false,
    "rec": [
     1600,
-    1200
+    0
    ],
-   "recText": "1600×1200 이상",
-   "priority": "빈 자리"
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "암요양병원 입원 안내"
+   ]
   },
   {
    "page": "ipwon.html",
@@ -1401,11 +1522,11 @@
    "sec": 4,
    "section": "지내시는 동안",
    "kind": "photo",
-   "src": "siksa-salad-b.jpg",
+   "src": "siksa-salad-d.jpg",
    "alt": "그릇에 담긴 아침 샐러드",
    "changeable": false,
-   "w": 345,
-   "h": 765,
+   "w": 960,
+   "h": 720,
    "hero": false,
    "rec": [
     1600,
@@ -3171,11 +3292,11 @@
    "sec": -1,
    "section": "맨 위",
    "kind": "photo",
-   "src": "gonggan-sangdamsil.jpg",
-   "alt": "상담 공간",
-   "changeable": true,
-   "w": 1280,
-   "h": 853,
+   "src": "gonggan-sangdamsil-b.jpg",
+   "alt": "원내 상담실의 상담 탁자와 의자",
+   "changeable": false,
+   "w": 1448,
+   "h": 965,
    "hero": true,
    "rec": [
     2000,
