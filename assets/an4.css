@@ -116,7 +116,7 @@ strong, b { font-weight: var(--an-w-strong); }
   .site-header .nav-bar { display: flex; flex-wrap: nowrap; justify-content: center; gap: 36px; margin: 0; border: 0; }
   .site-header .nav-bar a { display: inline-flex; align-items: center; min-height: 44px; padding: 0; margin: 0; border: 0; font-size: 1rem; font-weight: var(--an-w-strong); letter-spacing: 0; color: inherit; white-space: nowrap; }
   .site-header .nav-bar a:nth-child(n+6) { display: none; }   /* 4안은 앞의 다섯 항목만 보인다. 나머지는 「메뉴」 안에 모두 있다 */
-  .site-header .nav-bar a:hover, .site-header .nav-bar a[aria-current="page"] { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 8px; }
+  .site-header .nav-bar a:hover, .site-header .nav-bar a[aria-current] { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 8px; }
 }
 @media (min-width: 1240px) and (max-width: 1359px) { .site-header .nav-bar { gap: 24px; } }
 

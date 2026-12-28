@@ -186,3 +186,8 @@ section.related > ul:not(:has(small)) > li > a { display: flex; align-items: cen
 }
 ul.links > li { padding: 14px 0; border-color: var(--an-line); }
 .more a { text-underline-offset: 6px; }
+
+/* 치료 — 치료실 안내와 치료식 두 쪽을 오가는 단추 */
+main > .an-sub { display: flex; gap: 28px; margin: 8px 0 28px; border-bottom: 1px solid var(--an-line); }
+main > .an-sub a { padding: 14px 0; font-size: 1.1rem; color: var(--an-ink); text-decoration: none; }
+main > .an-sub a[aria-current="page"] { margin-bottom: -1px; border-bottom: 2px solid var(--an-ink); }

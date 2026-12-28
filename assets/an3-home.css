@@ -63,8 +63,8 @@ main.an3 .a3-care p { max-width: 330px; margin: 0 auto; }
 .a3-care3 article { display: grid; grid-template-columns: repeat(12, 1fr); align-items: center; }
 .a3-care3 img { grid-column: 1 / 9; grid-row: 1; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
 .a3-care3 article > a { grid-column: 8 / 13; grid-row: 1; position: relative; padding: 52px 0 52px 56px; background: var(--an-bg); border-top: 1px solid var(--an-line-strong); border-bottom: 1px solid var(--an-line-strong); }
-.a3-care3 article:nth-child(2) img { grid-column: 5 / 13; }
-.a3-care3 article:nth-child(2) > a { grid-column: 1 / 6; padding: 52px 56px 52px 0; }
+.a3-care3 article:nth-child(even) img { grid-column: 5 / 13; }
+.a3-care3 article:nth-child(even) > a { grid-column: 1 / 6; padding: 52px 56px 52px 0; }
 .a3-care3 h3 { font-size: 34px; line-height: 1.5; }
 .a3-care3 .en { display: block; margin: 4px 0 16px; font: 400 16px/1.6 var(--an-font); letter-spacing: 0; color: var(--an-ink-soft); }
 
@@ -145,7 +145,7 @@ main.an3 .a3-rel h2 { font: 500 var(--an-fs-label)/1.75 var(--an-font); letter-s
   .a3-intro, .a3-title, main.an3 .a3-note, main.an3 .a3-more, main.an3 .a3-ov, main.an3 .a3-talk, main.an3 > .a3-ct, main.an3 > .a3-rel { padding-left: var(--an-gutter); padding-right: var(--an-gutter); }
   .a3-qa { width: calc(100% - 2 * var(--an-gutter)); }
   .a3-care3 article > a { padding: 32px 0 32px 32px; }
-  .a3-care3 article:nth-child(2) > a { padding: 32px 32px 32px 0; }
+  .a3-care3 article:nth-child(even) > a { padding: 32px 32px 32px 0; }
   .a3-care3 h3 { font-size: 28px; }
   .a3-doc { gap: 14px; }
   .a3-doc b { font-size: 22px; }
@@ -171,7 +171,7 @@ main.an3 .a3-rel h2 { font: 500 var(--an-fs-label)/1.75 var(--an-font); letter-s
   main.an3 .a3-care h3 { margin-top: 20px; font-size: 27px; }
   .a3-care3 { gap: 44px; }
   .a3-care3 article { display: block; }
-  .a3-care3 article > a, .a3-care3 article:nth-child(2) > a { display: block; padding: 24px 0 0; border: 0; }
+  .a3-care3 article > a, .a3-care3 article:nth-child(even) > a { display: block; padding: 24px 0 0; border: 0; }
   .a3-care3 h3 { font-size: 27px; }
   .a3-rooms { gap: 0; }
   .a3-rooms figure { width: 86%; }
