@@ -1,0 +1,180 @@
+/* 하일렌요양병원 홈페이지 2026 — 4안(라운지) 공통 틀 · 2026-12-28
+   style.css 바로 뒤에 불러와 덮어쓴다. 색·크기는 모두 --an- 변수로 쓴다(3안 theme-an3.css 는 이 변수만 덮어쓴다).
+   변수·class 설명은 work/design_261228/CONTRACT.md. 여기에는 머리·꼬리·단추·구역 제목 같은 공통 모양만 둔다. */
+
+:root {
+  /* 색 */
+  --an-bg: #ebe7df;            /* 돌색 바탕 */
+  --an-surface: #f8f6f1;       /* 밝은 칸(카드·메뉴 판) */
+  --an-white: #ffffff;
+  --an-ink: #17211e;           /* 본문 글자 */
+  --an-ink-soft: #564f42;      /* 보조 글자 */
+  --an-line: #b9b1a1;          /* 가는 선 */
+  --an-line-strong: #17211e;   /* 묶음 윗선 */
+  --an-dark: #15302a;          /* 짙은 녹색 띠·단추 */
+  --an-dark-deep: #0e221d;     /* 짙은 녹색 호버 */
+  --an-on-dark: #ffffff;       /* 짙은 바탕 위 글자 */
+  --an-on-dark-line: #a9bbb4;  /* 짙은 바탕 위 선 */
+  --an-gold: #6d5426;          /* 돌색 바탕 위 작은 이름표 */
+  --an-gold-on-dark: #dcc9a3;  /* 짙은 바탕 위 작은 이름표 */
+  --an-kakao: #fee500;
+  --an-kakao-ink: #191600;
+  --an-focus: #7a9fd0;
+  /* 머리·꼬리 */
+  --an-head-bg: var(--an-bg);
+  --an-head-ink: var(--an-ink);
+  --an-head-h: 76px;
+  --an-head-pad: 20px;
+  --an-foot-bg: var(--an-bg);
+  --an-foot-ink: var(--an-ink);
+  --an-foot-line: transparent;
+  /* 글꼴·굵기 */
+  --an-font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  --an-font-head: var(--an-font);
+  --an-w-body: 400;
+  --an-w-head: 400;
+  --an-w-sub: 500;
+  --an-w-strong: 600;
+  --an-w-btn: 700;
+  --an-ls-head: -.045em;
+  /* 글자 크기(휴대폰) */
+  --an-fs-body: 17px;
+  --an-lh-body: 1.75;
+  --an-fs-hero: 38px;
+  --an-fs-h1: 34px;            /* 안쪽 쪽 제목 */
+  --an-fs-h2: 31px;            /* 큰 구역 제목 */
+  --an-fs-h2s: 31px;           /* 왼쪽 칸 구역 제목 */
+  --an-fs-h3: 28px;
+  --an-fs-label: 17px;
+  --an-fs-small: 15px;
+  /* 간격·폭·둥글기 */
+  --an-wide: 1280px;           /* 사진·격자 폭 = 1440 - 좌우 80 */
+  --an-gutter: 20px;
+  --an-sec: 84px;              /* 구역 사이 */
+  --an-gap: 28px;
+  --an-tile-gap: 4px;          /* 붙여 놓은 칸 사이 */
+  --an-radius: 0;
+  --an-btn-h: 58px;
+}
+@media (min-width: 901px) {
+  :root {
+    --an-head-h: 88px; --an-head-pad: 48px;
+    --an-fs-body: 18px; --an-fs-hero: 68px; --an-fs-h1: 54px; --an-fs-h2: 54px; --an-fs-h2s: 44px; --an-fs-h3: 36px; --an-fs-label: 19px;
+    --an-gutter: 48px; --an-sec: 140px; --an-btn-h: 62px;
+  }
+}
+@media (min-width: 1200px) { :root { --an-gutter: 80px; } }
+@media (min-width: 901px) and (max-width: 1199px) { :root { --an-fs-hero: 52px; --an-fs-h1: 44px; --an-fs-h2: 44px; --an-fs-h2s: 36px; --an-fs-h3: 30px; } }
+
+/* 옛 변수 이름을 4안 값에 이어 붙인다. style.css 의 옛 규칙이 저절로 4안 색이 된다 */
+:root, .page-home {
+  --ink: var(--an-ink); --ink-soft: var(--an-ink-soft); --line: var(--an-line); --line-strong: var(--an-line);
+  --paper: var(--an-bg); --paper-soft: var(--an-surface);
+  --accent: var(--an-dark); --accent-deep: var(--an-dark-deep); --accent-pale: var(--an-surface); --sand: var(--an-surface);
+  --amber: var(--an-gold); --amber-pale: var(--an-surface);
+  --radius: var(--an-radius); --gutter: var(--an-gutter); --wide: var(--an-wide); --hh: var(--an-head-h);
+}
+:root { font-size: var(--an-fs-body); }
+html { scroll-padding-top: 24px; }   /* 머리가 따라오지 않으므로 쪽 안 링크는 위 여백만 둔다 */
+body, body.page-home {
+  background: var(--an-bg); color: var(--an-ink); padding-bottom: 0;
+  font-family: var(--an-font); font-weight: var(--an-w-body); line-height: var(--an-lh-body);
+}
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--an-focus); outline-offset: 3px; }
+
+/* ───── 제목 ───── */
+h1, h2, h3, .page-home h1, .page-home h2, .page-home h3 {
+  font-family: var(--an-font-head); font-weight: var(--an-w-head); letter-spacing: var(--an-ls-head); text-wrap: balance;
+}
+h1 { font-size: var(--an-fs-h1); line-height: 1.32; }
+h1 .h1-slogan { font-family: var(--an-font); font-weight: var(--an-w-sub); color: var(--an-gold); letter-spacing: 0; }
+strong, b { font-weight: var(--an-w-strong); }
+.an-nb { white-space: nowrap; }   /* 전화번호가 줄 사이에서 나뉘지 않게 */
+
+/* ───── 머리: 왼쪽 로고, 가운데 다섯 항목, 오른쪽 전화와 「메뉴」 ───── */
+.site-header, .page-home .site-header {
+  position: relative; top: auto; z-index: 20;
+  display: flex; align-items: center; justify-content: space-between; gap: 28px;
+  min-height: var(--an-head-h); padding: 0 var(--an-head-pad);
+  background: var(--an-head-bg); color: var(--an-head-ink); border-bottom: 0; backdrop-filter: none;
+}
+.site-header .brand { display: block; flex: none; padding: 8px 0; }
+.site-header .brand .logo { width: 200px; height: auto; }
+.site-header .nav-bar { display: none; }
+.site-header .an-head-right { display: flex; align-items: center; gap: 26px; flex: none; }
+.site-header .tel { display: none; font-size: 20px; font-weight: var(--an-w-btn); letter-spacing: 0; color: inherit; }
+.site-header .nav { margin: 0; }
+.site-header .nav summary { font-size: 1rem; font-weight: var(--an-w-strong); letter-spacing: 0; color: inherit; gap: 10px; padding: 0; }
+.site-header .nav summary::before { width: 22px; height: 1.6px; box-shadow: 0 10px 0 currentColor; transform: translateY(-5px); }
+.site-header .nav summary::after { width: 22px; height: 1.6px; }
+.site-header .nav[open] summary::before { box-shadow: none; transform: rotate(45deg); }
+@media (min-width: 901px) {
+  .site-header .brand .logo { width: 236px; }
+  .site-header .tel { display: inline-flex; }
+}
+@media (min-width: 1240px) {
+  .site-header .nav-bar { display: flex; flex-wrap: nowrap; justify-content: center; gap: 36px; margin: 0; border: 0; }
+  .site-header .nav-bar a { display: inline-flex; align-items: center; min-height: 44px; padding: 0; margin: 0; border: 0; font-size: 1rem; font-weight: var(--an-w-strong); letter-spacing: 0; color: inherit; white-space: nowrap; }
+  .site-header .nav-bar a:nth-child(n+6) { display: none; }   /* 4안은 앞의 다섯 항목만 보인다. 나머지는 「메뉴」 안에 모두 있다 */
+  .site-header .nav-bar a:hover, .site-header .nav-bar a[aria-current="page"] { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 8px; }
+}
+@media (min-width: 1240px) and (max-width: 1359px) { .site-header .nav-bar { gap: 24px; } }
+
+/* 메뉴 판: 자바스크립트 없이 details 로 연다. 머리 아래로 화면 폭 전체 */
+.site-header .nav-groups {
+  background: var(--an-surface); color: var(--an-ink); border: 0; border-bottom: 1px solid var(--an-line);
+  padding: 18px var(--an-head-pad) 28px; max-height: none; overflow: visible;
+}
+.site-header .nav-group b { font-size: var(--an-fs-small); font-weight: var(--an-w-strong); letter-spacing: 0; color: var(--an-gold); margin: 10px 0 2px; }
+.site-header .nav li { margin: 0; }
+.site-header .nav li a { display: flex; align-items: center; min-height: 48px; padding: 6px 0; border: 0; font-size: 1rem; font-weight: var(--an-w-sub); line-height: 1.4; color: var(--an-ink); }
+.site-header .nav li a:hover, .site-header .nav li a[aria-current="page"] { color: var(--an-ink); text-decoration: underline; text-underline-offset: 6px; font-weight: var(--an-w-sub); }
+.site-header .nav-foot { border-top-color: var(--an-line); font-size: var(--an-fs-small); }
+@media (max-width: 719px) { .site-header .nav-groups { grid-template-columns: 1fr 1fr; gap: 6px 24px; } .site-header .nav-group:first-child { grid-column: 1 / -1; } .site-header .nav-group:first-child ul { grid-template-columns: 1fr 1fr; column-gap: 24px; } }   /* 휴대폰: 짧은 묶음은 두 칸으로 */
+@media (min-width: 901px) { .site-header .nav-groups { padding-top: 26px; padding-bottom: 36px; } }
+
+/* ───── 단추: 네모, 카카오톡은 노란 바탕 ───── */
+.btn, .page-home .btn, .an-btn {
+  display: flex; align-items: center; justify-content: center; min-height: var(--an-btn-h); padding: 10px 24px;
+  border: 1px solid var(--an-dark); border-radius: var(--an-radius); background: transparent; color: var(--an-ink);
+  font-size: 1rem; font-weight: var(--an-w-strong); letter-spacing: 0; line-height: 1.4; text-align: center; text-decoration: none;
+}
+.btn:hover, .page-home .btn:hover, .an-btn:hover { background: var(--an-dark); border-color: var(--an-dark); color: var(--an-on-dark); }
+.btn.primary, .page-home .btn.primary, .an-btn-dark { background: var(--an-dark); border-color: var(--an-dark); color: var(--an-on-dark); }
+.btn.primary:hover, .page-home .btn.primary:hover, .an-btn-dark:hover { background: var(--an-dark-deep); border-color: var(--an-dark-deep); color: var(--an-on-dark); }
+.btn.primary[href*="pf.kakao.com"], .page-home .btn.primary[href*="pf.kakao.com"], .an-btn-kakao,
+.btn.primary[href*="pf.kakao.com"]:hover, .page-home .btn.primary[href*="pf.kakao.com"]:hover, .an-btn-kakao:hover { background: var(--an-kakao); border-color: var(--an-kakao); color: var(--an-kakao-ink); }
+
+/* ───── 구역 부품(첫 화면·안쪽 쪽이 함께 쓴다) ───── */
+.an-w { width: 100%; max-width: calc(var(--an-wide) + 2 * var(--an-gutter)); margin-left: auto; margin-right: auto; padding-left: var(--an-gutter); padding-right: var(--an-gutter); }
+.an-sec { padding-top: var(--an-sec); }
+.an-label { margin: 0 0 16px; font-size: var(--an-fs-label); font-weight: var(--an-w-strong); line-height: 1.5; color: var(--an-gold); }
+.an-h2, .page-home h2.an-h2 { margin: 0; padding: 0; border: 0; font-size: var(--an-fs-h2); line-height: 1.32; }
+.an-split { display: grid; grid-template-columns: 1fr; gap: 32px; align-items: start; }
+.an-split .an-h2, .page-home .an-split h2.an-h2 { font-size: var(--an-fs-h2s); }
+.an-dark { background: var(--an-dark); color: var(--an-on-dark); }
+.an-dark h1, .an-dark h2, .an-dark h3, .an-dark a:not([class]) { color: inherit; }
+.an-dark .an-label { color: var(--an-gold-on-dark); }
+.an-more { margin: 24px 0 0; }
+.an-more a { display: inline-flex; align-items: center; min-height: 44px; font-weight: var(--an-w-btn); color: inherit; text-decoration: underline; text-underline-offset: 6px; }
+.an-tile { background: var(--an-surface); color: var(--an-ink); text-decoration: none; border-radius: var(--an-radius); }
+@media (min-width: 901px) {
+  .an-split { grid-template-columns: 4fr 8fr; gap: 72px; }
+  .an-split > :first-child { position: sticky; top: 48px; }
+}
+
+/* ───── 꼬리 ───── */
+.site-footer, .page-home .site-footer { margin-top: var(--an-sec); background: var(--an-foot-bg); color: var(--an-foot-ink); border-top: 1px solid var(--an-foot-line); }
+.site-footer .inner { max-width: calc(var(--an-wide) + 2 * var(--an-gutter)); padding: 44px var(--an-gutter) 88px; font-size: var(--an-fs-small); line-height: 1.7; }   /* 아래 여백은 떠 있는 상담 단추가 마지막 줄을 가리지 않을 만큼 */
+.site-footer .inner, .site-footer .inner p, .site-footer .inner p strong, .site-footer nav a, .site-footer .channels a,
+.page-home .site-footer .inner, .page-home .site-footer .inner p, .page-home .site-footer .inner p strong, .page-home .site-footer nav a, .page-home .site-footer .channels a { color: var(--an-foot-ink); }
+.site-footer .inner p { margin: 0; }
+.site-footer nav { display: flex; flex-wrap: wrap; gap: 0 24px; margin: 8px 0; padding: 0; border: 0; }
+.site-footer nav a { display: flex; align-items: center; min-height: 44px; padding: 0; font-weight: var(--an-w-btn); letter-spacing: 0; }
+.site-footer nav a:hover, .site-footer .channels a:hover { color: var(--an-foot-ink); text-decoration: underline; text-underline-offset: 6px; }
+.site-footer .channels a { padding: 10px 2px; }
+@media (min-width: 901px) { .site-footer .inner { padding-bottom: 52px; } }
+@media (min-width: 901px) and (max-width: 1500px) { .site-footer .inner { padding-bottom: 96px; } }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+@media print { .fab { display: none; } }

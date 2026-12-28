@@ -17,6 +17,9 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable.css">
 <link rel="stylesheet" href="https://hangeul.pstatic.net/hangeul_static/css/maru-buri.css">
 <link rel="stylesheet" href="assets/style.css?v=20261201f">
+<link rel="stylesheet" href="assets/an4.css">
+<link rel="stylesheet" href="assets/fab.css">
+<link rel="stylesheet" href="assets/an4-inner.css">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -158,10 +161,21 @@
 <body>
 
 <header class="site-header">
-  <div class="bar">
-    <a class="brand" href="index.html"><img src="assets/img/logo2.svg" alt="하일렌요양병원" width="167" height="24" class="logo"></a>
-    <span class="head-cta"><a class="kakao" href="https://pf.kakao.com/_hrVAG">카카오톡 상담</a><a class="tel" href="tel:062-439-1000">062-439-1000</a></span>
-  </div>
+  <a class="brand" href="index.html"><img src="assets/img/logo2.svg" alt="하일렌요양병원" width="167" height="24" class="logo"></a>
+  <nav class="nav-bar" aria-label="주요 메뉴">
+    <a href="ipwon.html">입원 안내</a>
+    <a href="oerae.html">단기입원·외래</a>
+    <a href="uiryojin.html">의료진 소개</a>
+    <a href="chiryo.html">치료실 안내</a>
+    <a href="amjong.html">암종별 회복 안내</a>
+    <a href="program.html">프로그램</a>
+    <a href="doseogwan.html">암정보 도서관</a>
+    <a href="osineungil.html">오시는 길·면회</a>
+    <a href="faq.html">자주 묻는 질문</a>
+    <a href="biyong.html">비급여·비용</a>
+  </nav>
+  <div class="an-head-right">
+  <a class="tel" href="tel:062-439-1000">062-439-1000</a>
   <details class="nav">
   <summary>메뉴</summary>
   <div class="nav-groups">
@@ -217,18 +231,7 @@
     <p class="nav-foot"><a href="index.html">첫 화면</a> · <a href="sosik.html">소식</a> · <a href="privacy.html">개인정보처리방침</a></p>
   </div>
 </details>
-  <nav class="nav-bar" aria-label="주요 메뉴">
-    <a href="ipwon.html">입원 안내</a>
-    <a href="oerae.html">단기입원·외래</a>
-    <a href="uiryojin.html">의료진 소개</a>
-    <a href="chiryo.html">치료실 안내</a>
-    <a href="amjong.html">암종별 회복 안내</a>
-    <a href="program.html">프로그램</a>
-    <a href="doseogwan.html">암정보 도서관</a>
-    <a href="osineungil.html">오시는 길·면회</a>
-    <a href="faq.html">자주 묻는 질문</a>
-    <a href="biyong.html">비급여·비용</a>
-  </nav>
+  </div>
 </header>
 
 <main>
@@ -269,7 +272,7 @@
       <dt>첫날 진료</dt><dd>이비인후과 전문의가 목소리, 칼슘, 수술 부위, 목·어깨를 확인합니다</dd>
       <dt>식사</dt><dd>입원 중 식사는 주치의가 환자 상태에 맞춰 처방하고, 치료식(일반식 · 항암식 · 위절제식 · 저잔사식 · 저염식 · 저요오드식 등) 가운데에서 고릅니다.</dd>
       <dt>병실</dt><dd>1인실 위주 · 방사성요오드 치료 후에는 격리 1인 병실</dd>
-      <dt>문의</dt><dd>원내 상담실 · 카카오톡 채널 · 062-439-1000</dd>
+      <dt>문의</dt><dd>원내 상담실 · 카카오톡 채널 · <span class="an-nb">062-439-1000</span></dd>
     </dl>
   </div>
 
@@ -585,15 +588,20 @@
 <footer class="site-footer">
   <div class="inner">
     <p class="notice">모든 치료 결정은 반드시 주치의 또는 지금 다니시는 대학병원·암병원 담당 의료진과 상담한 후 진행하시기 바랍니다. 치료 효과와 부작용은 환자의 병기·체질·치료 이력에 따라 다를 수 있습니다.</p>
-    <p><strong>하일렌요양병원</strong> · 61928 전남광주통합특별시 서구 상무대로 1176 · 대표전화 062-439-1000 · 팩스 062-439-1199</p>
+    <nav aria-label="꼬리 메뉴"><a href="index.html#sec-gaeyo">병원소개</a> <a href="ipwon.html">입원 안내</a> <a href="faq.html">자주 묻는 질문</a> <a href="biyong.html">비급여 항목 안내</a> <a href="privacy.html">개인정보처리방침</a> <a href="osineungil.html">오시는 길</a> <a href="sosik.html">소식</a></nav>
+    <p><strong>하일렌요양병원</strong> · 61928 전남광주통합특별시 서구 상무대로 1176 · 대표전화 <span class="an-nb">062-439-1000</span> · 팩스 <span class="an-nb">062-439-1199</span></p>
     <p>원내 치료는 주말·공휴일에도 입원·외래 모두 이어집니다 · 주차·발레파킹 무료 · 원무과 2층(중앙 엘리베이터)</p>
     <p>대표 김성훈, 장익완 · 사업자등록번호 598-90-02054 · 개인정보 보호책임자 장익완(heilen231023@naver.com)</p>
-    <nav aria-label="꼬리 메뉴"><a href="index.html#sec-gaeyo">병원소개</a> <a href="ipwon.html">입원 안내</a> <a href="faq.html">자주 묻는 질문</a> <a href="biyong.html">비급여 항목 안내</a> <a href="privacy.html">개인정보처리방침</a> <a href="osineungil.html">오시는 길</a> <a href="sosik.html">소식</a></nav>
     <p class="channels">공식 채널 <a href="https://blog.naver.com/hello_heilen">네이버 블로그</a> · <a href="https://www.youtube.com/@hello_heilen">유튜브</a> · <a href="https://www.instagram.com/heilen_medical">인스타그램</a> · <a href="https://pf.kakao.com/_hrVAG">카카오톡 채널</a> · <a href="https://talk.naver.com/ct/w42u38">네이버 톡톡</a></p>
     <p>Copyright © 하일렌요양병원. All rights reserved. / Hosting by CAFE24 / Design by ZINIDAMI</p>
   </div>
 </footer>
 
-<nav class="dock" aria-label="상담 바로가기"><a href="https://pf.kakao.com/_hrVAG">카카오톡 상담</a><a href="tel:062-439-1000">전화 상담</a></nav>
+<div class="fab" id="fab" data-fab>
+  <a class="fab-btn fab-ai" href="faq.html" data-fab-ai>AI 상담</a>
+  <a class="fab-btn fab-kakao" href="https://pf.kakao.com/_hrVAG" target="_blank" rel="noopener">카카오톡 상담</a>
+  <a class="fab-btn fab-tel" href="tel:062-439-1000">전화 상담</a>
+</div>
+<script src="assets/fab.js" defer></script>
 </body>
 </html>

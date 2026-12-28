@@ -1,0 +1,45 @@
+/* 하일렌요양병원 홈페이지 2026 — 3안(클래식 호텔) 색·글꼴 · 2026-12-28
+   an4.css 뒤에 이 한 줄만 더하면 그 쪽이 3안 색이 된다. 변수만 덮어쓰고, 맨 아래에 로고를 가운데 두는 머리 배치만 더한다.
+   쓰는 법은 work/design_261228/AN3_NOTES.md */
+@import url("https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500&display=swap");
+
+:root {
+  --an-bg: #ffffff;
+  --an-surface: #f4efe6;       /* 베이지 칸 */
+  --an-ink: #141414;
+  --an-ink-soft: #4a443a;
+  --an-line: #e0d7c7;
+  --an-line-strong: #b39768;   /* 가는 금색 선 */
+  --an-dark: #141414;
+  --an-dark-deep: #33302a;
+  --an-on-dark: #ffffff;
+  --an-on-dark-line: #6f685b;
+  --an-gold: #7a5f34;
+  --an-gold-on-dark: #dcc9a3;
+  --an-foot-bg: #141414;
+  --an-foot-ink: #d8d4cc;
+  --an-foot-line: #141414;
+  --an-font-head: "Noto Serif KR", "Nanum Myeongjo", AppleMyungjo, serif;
+  --an-w-head: 500;            /* 시안과 같은 굵기. 더 가늘게 하려면 400 */
+  --an-ls-head: -.02em;
+  --an-radius: 0;
+  --an-fs-hero: 27px; --an-fs-h1: 28px; --an-fs-h2: 27px; --an-fs-h2s: 27px; --an-fs-h3: 24px;
+}
+@media (min-width: 901px) and (max-width: 1199px) {
+  :root { --an-head-h: 96px; --an-fs-hero: 46px; --an-fs-h1: 40px; --an-fs-h2: 36px; --an-fs-h2s: 34px; --an-fs-h3: 28px; }
+}
+@media (min-width: 1200px) {
+  :root { --an-head-h: 104px; --an-head-pad: 80px; --an-fs-hero: 56px; --an-fs-h1: 46px; --an-fs-h2: 42px; --an-fs-h2s: 38px; --an-fs-h3: 31px; }
+}
+
+/* 머리: 가로 메뉴가 보이는 폭(1240px 이상)에서 메뉴 왼쪽, 로고 가운데, 전화·메뉴 오른쪽 */
+@media (min-width: 1240px) {
+  .site-header, .page-home .site-header { display: grid; grid-template-columns: 1fr auto 1fr; }
+  .site-header .brand { grid-column: 2; grid-row: 1; }
+  .site-header .nav-bar { grid-column: 1; grid-row: 1; justify-content: flex-start; gap: 34px; }
+  .site-header .nav-bar a:nth-child(n+4) { display: none; }   /* 왼쪽 칸에 드는 세 항목. 나머지는 「메뉴」 안에 있다 */
+  .site-header .an-head-right { grid-column: 3; grid-row: 1; justify-content: flex-end; }
+}
+
+/* 오른쪽 아래 상담 단추와 상담 창의 녹색을 검정으로(모양은 fab.css 그대로) */
+.fab.fab, .hs.hs { --f-green: var(--an-dark); --f-stone: var(--an-surface); --f-line: #cbbfa8; --f-ink: var(--an-ink); }

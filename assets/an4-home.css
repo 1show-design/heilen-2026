@@ -1,0 +1,173 @@
+/* 하일렌요양병원 홈페이지 2026 — 첫 화면(4안 라운지) · 2026-12-28
+   index.html 만 부른다. 색·크기는 an4.css 의 --an- 변수를 쓴다. style.css 의 옛 .page-home 규칙을 덮으려고 앞에 .page-home 을 붙인다. */
+
+.page-home .an4-home { display: block; margin: 0; padding: 0; max-width: none; }
+.page-home .an4-home > section { display: block; margin: 0; background: none !important; }
+.page-home .an4-home > section:not(.an-sec) { padding-bottom: 0; }
+.page-home .an4-home > section.an-sec { padding-bottom: 0 !important; }
+.page-home .an4-home > section.an-dark { background: var(--an-dark) !important; color: var(--an-on-dark); }
+.page-home .an4-home figure { margin: 0; }
+.page-home .an4-home figure img { display: block; width: 100%; max-width: none; border-radius: var(--an-radius); object-fit: cover; }
+.page-home .an4-home figure figcaption { padding: 0; margin: 10px 0 0; font-size: var(--an-fs-small); letter-spacing: 0; line-height: 1.5; color: var(--an-ink-soft); }
+.page-home .an4-home h2, .page-home .an4-home h3 { margin: 0; padding: 0; border: 0; }
+.page-home .an4-home p { margin: 0; }
+.page-home .an4-home ul { list-style: none; margin: 0; padding: 0; }
+.page-home .an4-home li { margin: 0; }
+.page-home .an4-home .an-split > *, .page-home .an4-home .h4-ph > *, .page-home .an4-home .h4-ct > * { min-width: 0; grid-column: auto; }
+.page-home .an4-home h2.an-label { margin: 0 0 16px; font-family: var(--an-font); font-size: var(--an-fs-label); font-weight: var(--an-w-strong); line-height: 1.5; letter-spacing: 0; color: var(--an-gold); }
+.page-home .an4-home .an-dark h2.an-label { color: var(--an-gold-on-dark); }
+.page-home .an4-home .an-more { margin-top: 24px; }
+.page-home .an4-home .an-more a { padding: 0; margin: 0; }
+.page-home .an4-home h3 { font-size: var(--an-fs-h3); line-height: 1.35; }
+/* 구역의 큰 문장(제목 모양의 문단) */
+.page-home .an4-home .h4-say { font-family: var(--an-font-head); font-weight: var(--an-w-head); font-size: var(--an-fs-h2s); line-height: 1.32; letter-spacing: var(--an-ls-head); text-wrap: balance; }
+.page-home .an4-home .h4-say-big { font-size: var(--an-fs-h2); max-width: 960px; }
+.page-home .an4-home .h4-say + p { margin-top: 22px; }
+
+/* 경로 글자는 화면낭독기에만 */
+.page-home .an4-home > .crumb { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* ───── 첫 화면: 짙은 녹색 글 칸과 건물 사진 ───── */
+.page-home .an4-home .hero-wrap { display: grid; grid-template-columns: 1fr; gap: 0; margin: 0; background: var(--an-dark); color: var(--an-on-dark); }
+.page-home .an4-home .hero-frame-main { order: -1; width: 100%; height: 440px; margin: 0; border-radius: 0; justify-self: stretch; }
+.page-home .an4-home .hero-frame-main img, .page-home .an4-home .hero-frame-main video { width: 100%; height: 100%; object-fit: cover; object-position: 44% 45%; }
+.page-home .an4-home .hero-copy { width: auto; max-width: none; justify-self: stretch; padding: 44px var(--an-gutter) 150px; }
+.page-home .an4-home .hero-copy h1 { margin: 0; font-family: var(--an-font); font-size: 1rem; font-weight: var(--an-w-sub); line-height: 1.7; letter-spacing: 0; color: var(--an-gold-on-dark); }
+.page-home .an4-home .hero-copy h1 .h1-slogan { display: inline; margin: 0; padding: 0; background: none; border-radius: 0; font: inherit; letter-spacing: 0; color: inherit; }
+.page-home .an4-home .hero-wrap .tagline { margin: 16px 0 0; font-family: var(--an-font-head); font-size: var(--an-fs-hero); font-weight: var(--an-w-head); line-height: 1.28; letter-spacing: var(--an-ls-head); color: inherit; text-wrap: balance; }
+
+/* 겹친 병실 사진과 치료 시기 세 줄 */
+.page-home .an4-home .h4-ph { display: grid; grid-template-columns: 1fr; }
+.page-home .an4-home .h4-ph > figure { position: relative; margin: -104px 0 0 var(--an-gutter); }
+.page-home .an4-home .h4-ph img { aspect-ratio: 3 / 2; height: auto; }
+.page-home .an4-home .h4-ph .hero-sub { display: block; padding: 28px var(--an-gutter) 0; }
+.page-home .an4-home .hero-sub li { padding: 24px 0; border-bottom: 1px solid var(--an-line); font-size: 1.1rem; line-height: 1.6; color: var(--an-ink); }
+.page-home .an4-home .hero-sub b { display: block; margin: 0; font-size: 26px; font-weight: var(--an-w-sub); line-height: 1.4; letter-spacing: -.04em; color: inherit; }
+
+/* ───── 외래·입원 안내 ───── */
+.page-home .an4-home .h4-care { display: grid; grid-template-columns: 1fr; gap: 40px; margin-top: 30px; }
+.page-home .an4-home .h4-care > article { position: relative; }
+.page-home .an4-home .h4-care article > a { display: block; position: static; color: inherit; text-decoration: none; }
+.page-home .an4-home .h4-care article > a::after { content: ""; position: absolute; inset: 0; }   /* 사진까지 카드 전체를 누르는 자리로 */
+.page-home .an4-home .h4-care img { height: auto; aspect-ratio: 3 / 2; }
+.page-home .an4-home .h4-care h3 { margin: 18px 0 6px; }
+.page-home .an4-home .h4-care > article:hover h3, .page-home .an4-home .h4-th-text:hover h3 { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 8px; }
+.page-home .an4-home .h4-care-foot { margin-top: 36px; display: grid; gap: 12px; }
+.page-home .an4-home .h4-care-foot .an-more { margin: 0; }
+.page-home .an4-home .values { display: grid; grid-template-columns: 1fr; gap: var(--an-tile-gap); margin-top: 48px; border: 0; }
+.page-home .an4-home .values li { display: grid; padding: 0; border: 0; }
+.page-home .an4-home .values a { display: block; height: 100%; padding: 24px; border-radius: var(--an-radius); box-shadow: none; background: var(--an-surface); color: var(--an-ink); font-size: 1rem; line-height: 1.7; text-decoration: none; }
+.page-home .an4-home .values b { display: block; margin: 0 0 6px; font-size: 1.2rem; font-weight: var(--an-w-sub); line-height: 1.45; letter-spacing: -.03em; color: inherit; }
+
+/* ───── 치료 프로그램 ───── */
+.page-home .an4-home .h4-th { display: grid; gap: 48px; }
+.page-home .an4-home .h4-th img { height: auto; aspect-ratio: 16 / 10; }
+.page-home .an4-home .h4-th-text { display: block; margin-top: 18px; color: inherit; text-decoration: none; }
+.page-home .an4-home .h4-th-text .en { display: block; margin: 4px 0 12px; font-family: var(--an-font); font-size: 16px; font-weight: 400; line-height: 1.5; letter-spacing: 0; color: var(--an-ink-soft); }
+.page-home .an4-home .an-split .slot-portrait { margin: 32px 0 0; width: min(100%, 300px); }
+
+/* ───── 레지던스 회복공간: 병실은 옆으로 넘겨 본다 ───── */
+.page-home .an4-home > section.h4-dark { margin-top: var(--an-sec); padding: 72px 0 64px; }
+.page-home .an4-home .h4-rooms { display: flex; gap: 12px; margin-top: 28px; padding: 0 var(--an-gutter) 14px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: var(--an-gutter); scrollbar-width: thin; scrollbar-color: var(--an-on-dark-line) transparent; }
+.page-home .an4-home .h4-rooms:focus-visible { outline: 3px solid var(--an-focus); outline-offset: 3px; }
+.page-home .an4-home .h4-rooms > figure { flex: none; width: 86%; scroll-snap-align: start; }
+.page-home .an4-home .h4-rooms img { height: auto; aspect-ratio: 16 / 10; }
+.page-home .an4-home .h4-rooms figcaption { margin-top: 10px; font-size: 23px; letter-spacing: -.03em; color: inherit; }
+.page-home .an4-home .h4-rooms figcaption a { display: inline-flex; align-items: center; min-height: 44px; padding: 0; color: inherit; text-decoration: none; }
+.page-home .an4-home .h4-rooms figcaption a:hover { text-decoration: underline; text-underline-offset: 6px; }
+.page-home .an4-home .h4-room-foot { margin-top: 26px; }
+.page-home .an4-home .h4-room-foot h3, .page-home .an4-home .h4-siseol h3 { color: inherit; }
+.page-home .an4-home .h4-room-foot p { margin-top: 10px; }
+.page-home .an4-home .h4-siseol { display: grid; grid-template-columns: 1fr; gap: 24px; margin-top: 56px; }
+.page-home .an4-home .h4-siseol img { height: auto; aspect-ratio: 4 / 3; object-position: 50% 74%; }
+.page-home .an4-home .h4-siseol .an-more { margin-top: 10px; }
+
+/* ───── 의료진 ───── */
+.page-home .an4-home .h4-doc { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--an-tile-gap); margin-top: 28px; }
+.page-home .an4-home .h4-doc figure { background: var(--an-surface); }
+.page-home .an4-home .h4-doc img { height: auto; aspect-ratio: 3 / 4; object-position: 50% 0; }
+.page-home .an4-home .h4-doc figcaption { margin: 0; }
+.page-home .an4-home .h4-doc figcaption a { display: block; padding: 12px 10px 14px; color: var(--an-ink-soft); text-decoration: none; }
+.page-home .an4-home .h4-doc b { display: block; font-size: 20px; font-weight: var(--an-w-sub); color: var(--an-ink); }
+.page-home .an4-home .h4-doc span { display: block; }
+
+/* ───── 함께 보기 ───── */
+/* 자주 묻는 질문 */
+.page-home .an4-home .h4-qa-go { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; margin-top: 24px; }
+.page-home .an4-home .h4-qa-go .an-more { margin: 0; }
+.page-home .an4-home .h4-qa details { border-bottom: 1px solid var(--an-line); }
+.page-home .an4-home .h4-qa details:first-of-type { border-top: 1px solid var(--an-line-strong); }
+.page-home .an4-home .h4-qa summary { display: flex; align-items: center; min-height: 74px; padding: 12px 48px 12px 0; font-size: 19px; font-weight: var(--an-w-sub); line-height: 1.45; letter-spacing: 0; color: inherit; }
+.page-home .an4-home .h4-qa details p { padding: 0 0 30px; color: inherit; }
+.page-home .an4-home .h4-go a { display: flex; align-items: center; min-height: 74px; border-top: 1px solid var(--an-line-strong); font-size: 1.15rem; font-weight: var(--an-w-sub); color: inherit; text-decoration: none; }
+.page-home .an4-home .h4-go a:hover { text-decoration: underline; text-underline-offset: 6px; }
+.page-home .an4-home .h4-can { display: grid; grid-template-columns: 1fr 1fr; gap: var(--an-tile-gap); margin-bottom: 40px; }
+.page-home .an4-home .h4-can li { display: grid; padding: 0; border: 0; }
+.page-home .an4-home .h4-can a { display: flex; align-items: center; min-height: 70px; padding: 10px 14px; font-size: 17px; font-weight: var(--an-w-sub); line-height: 1.4; color: inherit; }
+.page-home .an4-home .h4-can a:hover { background: var(--an-white); }
+
+/* ───── 협력 병원·인증·개요 ───── */
+.page-home .an4-home .h4-par { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px 12px; padding: 12px; background: var(--an-white); }
+.page-home .an4-home .h4-par li { display: grid; place-items: center; height: 78px; }
+.page-home .an4-home .h4-par img { width: 100%; max-width: 170px; height: auto; max-height: 62px; object-fit: contain; border-radius: 0; }
+.page-home .an4-home > section.h4-cert { padding-top: 56px; }
+.page-home .an4-home figure.cert { max-width: none; }
+.page-home .an4-home figure.cert img { width: 300px; max-width: 100%; height: auto; }
+.page-home .an4-home .h4-ov { display: grid; gap: 18px; }
+
+/* ───── 상담 ───── */
+.page-home .an4-home > section.h4-ct { display: grid; grid-template-columns: 1fr; margin-top: var(--an-sec); }
+.page-home .an4-home .h4-ct img { height: 300px; }
+.page-home .an4-home .h4-ct-text { display: flex; flex-direction: column; justify-content: center; gap: 22px; padding: 52px var(--an-gutter); }
+.page-home .an4-home .h4-ct-text > p, .page-home .an4-home .h4-ct-text h2.an-label { margin: 0; }
+.page-home .an4-home .h4-ct span.h4-say { display: block; margin-bottom: 22px; }
+.page-home .an4-home .h4-ct .h4-tel { display: inline-block; font-size: 32px; font-weight: 300; line-height: 1.3; letter-spacing: -.02em; text-decoration: none; white-space: nowrap; }
+.page-home .an4-home .h4-ct .btn { width: 100%; max-width: 380px; }
+.page-home .an4-home .h4-small { font-size: 16px; }
+.page-home .an4-home .h4-small a { text-decoration: underline; text-underline-offset: 4px; }
+.page-home .an4-home .source { margin: 0; padding: 28px 0 0; border: 0; font-size: var(--an-fs-small); letter-spacing: 0; }
+.page-home .site-footer { margin-top: 0; }
+
+@media (min-width: 901px) {
+  .page-home .an4-home .hero-wrap { grid-template-columns: 1fr 1fr; }
+  .page-home .an4-home .hero-frame-main { order: 0; height: auto; min-height: 860px; }
+  .page-home .an4-home .hero-frame-main img, .page-home .an4-home .hero-frame-main video { position: absolute; inset: 0; }
+  .page-home .an4-home .hero-copy { padding: 104px 48px 300px max(var(--an-gutter), calc((100vw - var(--an-wide)) / 2)); }
+  .page-home .an4-home .hero-wrap .tagline { margin-top: 26px; }
+  .page-home .an4-home .h4-ph { grid-template-columns: 1fr 1fr; max-width: calc(var(--an-wide) + 2 * var(--an-gutter)); margin: 0 auto; padding: 0 var(--an-gutter); gap: 64px; }
+  .page-home .an4-home .h4-ph > figure { margin: -210px 0 0; }
+  .page-home .an4-home .h4-ph .hero-sub { padding: 40px 0 0; }
+  .page-home .an4-home .hero-sub b { font-size: 32px; }
+  .page-home .an4-home .h4-care { grid-template-columns: 5fr 4fr 3fr; gap: var(--an-gap); align-items: start; margin-top: 52px; }
+  .page-home .an4-home .h4-care img { height: 520px; aspect-ratio: auto; }
+  .page-home .an4-home .h4-care > article:nth-child(2) img { height: 430px; }
+  .page-home .an4-home .h4-care > article:nth-child(3) img { height: 340px; }
+  .page-home .an4-home .h4-care-foot { grid-template-columns: 1fr auto; align-items: center; gap: 8px 40px; }
+  .page-home .an4-home .h4-care-foot .an-more { grid-row: 2; }
+  .page-home .an4-home .h4-care-foot .btn { grid-column: 2; grid-row: 1 / 3; padding: 10px 32px; }
+  .page-home .an4-home .values { grid-template-columns: repeat(3, 1fr); margin-top: 64px; }
+  .page-home .an4-home .values a { padding: 30px 28px 34px; }
+  .page-home .an4-home .h4-th { gap: 76px; }
+  .page-home .an4-home > section.h4-dark { padding: 112px 0 100px; }
+  .page-home .an4-home .h4-rooms { gap: var(--an-gap); margin-top: 52px; padding-left: max(var(--an-gutter), calc((100vw - var(--an-wide)) / 2)); scroll-padding-left: max(var(--an-gutter), calc((100vw - var(--an-wide)) / 2)); }
+  .page-home .an4-home .h4-rooms > figure { width: min(980px, 68%); }
+  .page-home .an4-home .h4-rooms figcaption { font-size: 28px; }
+  .page-home .an4-home .h4-siseol { grid-template-columns: 7fr 5fr; gap: 64px; align-items: end; margin-top: 88px; }
+  .page-home .an4-home .h4-siseol img { aspect-ratio: 16 / 10; }
+  .page-home .an4-home .h4-doc { grid-template-columns: repeat(5, minmax(0, 1fr)); margin-top: 48px; }
+  .page-home .an4-home .h4-doc figcaption a { padding: 18px 20px 22px; }
+  .page-home .an4-home .h4-doc b { font-size: 25px; }
+  .page-home .an4-home .h4-qa summary { min-height: 84px; font-size: 21px; }
+  .page-home .an4-home .h4-can { grid-template-columns: repeat(3, 1fr); }
+  .page-home .an4-home .h4-can a { min-height: 86px; padding: 10px 24px; font-size: 19px; }
+  .page-home .an4-home .h4-par { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px 28px; padding: 24px 28px; }
+  .page-home .an4-home > section.h4-ct { grid-template-columns: 1fr 1fr; }
+  .page-home .an4-home .h4-ct figure { position: relative; min-height: 560px; }
+  .page-home .an4-home .h4-ct img { position: absolute; inset: 0; height: 100%; }
+  .page-home .an4-home .h4-ct-text { padding: 80px; }
+  .page-home .an4-home .h4-ct .h4-tel { font-size: 46px; }
+}
+@media (min-width: 901px) and (max-width: 1199px) {
+  .page-home .an4-home .h4-ct-text { padding: 64px 48px; }
+  .page-home .an4-home .h4-ct .h4-tel { font-size: 36px; }
+}

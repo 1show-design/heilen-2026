@@ -1,0 +1,191 @@
+/* 하일렌요양병원 홈페이지 2026 — 3안(클래식 호텔) 첫 화면 전용 · 2026-12-28
+   p/an3/index.html 에서만 부른다. body.page-an3. 색·글꼴은 theme-an3.css 의 변수를 쓴다. 시안은 work/home_sian_261226/an3.html */
+
+/* 옛 main 격자를 끄고 구역을 차례로 쌓는다 */
+main.an3, main.an3 > section { display: block; padding: 0; margin: 0; background: none; }
+main.an3 { overflow-x: clip; }
+.an3 h1, .an3 h2, .an3 h3, .an3 p, .an3 ul, .an3 figure { margin: 0; }
+.an3 h2, .an3 h3 { padding: 0; border: 0; font-family: var(--an-font-head); font-weight: var(--an-w-head); letter-spacing: var(--an-ls-head); }
+.an3 ul { list-style: none; padding: 0; }
+.an3 ul.an-w { margin-left: auto; margin-right: auto; padding-left: var(--an-gutter); padding-right: var(--an-gutter); }
+.an3 .nb { white-space: nowrap; }
+.an3 a { color: inherit; text-decoration: none; }
+.an3 img { display: block; border-radius: 0; }
+
+body.page-an3 { padding-bottom: 0; }   /* 꼬리 아래 여백이 이미 있어 휴대폰에서 흰 띠가 남지 않게 */
+
+/* 맨 윗줄: 주소와 전화 */
+.a3-top { background: var(--an-dark); color: var(--an-on-dark); font-size: 15px; }
+.a3-top .an-w { display: flex; justify-content: space-between; align-items: center; gap: 20px; min-height: 44px; }
+.a3-top a { display: inline-flex; align-items: center; min-height: 44px; font-size: 17px; font-weight: 600; color: inherit; text-decoration: none; }
+.page-an3 .site-header .tel { display: none; }   /* 전화는 윗줄에 있다 */
+
+/* 첫 화면: 건물 외관을 화면 폭 그대로, 아래에 흰 세 칸 */
+.a3-hero { width: 100%; max-width: none; height: 700px; object-fit: cover; object-position: 50% 22%; }
+.a3-bar { position: relative; z-index: 1; width: calc(100% - 160px); max-width: 1240px; display: grid; grid-template-columns: repeat(3, 1fr); background: var(--an-bg); border-bottom: 1px solid var(--an-line-strong); text-align: center; }
+main.an3 .a3-bar { margin: -64px auto 0; }
+.a3-bar li { margin: 0; padding: 34px 26px 36px; border-left: 1px solid var(--an-line); }
+.a3-bar li:first-child { border-left: 0; }
+.a3-bar b { display: block; margin-bottom: 4px; font-family: var(--an-font-head); font-size: 27px; font-weight: var(--an-w-head); letter-spacing: var(--an-ls-head); }
+.a3-intro { padding: 104px 20px 0; text-align: center; }
+.a3-intro h1 { font: 500 18px/1.75 var(--an-font); letter-spacing: 0; color: var(--an-gold); }
+.a3-intro h1 .h1-slogan { display: inline; font: inherit; }
+.an3 .a3-lead { margin-top: 22px; font-family: var(--an-font-head); font-weight: var(--an-w-head); font-size: var(--an-fs-hero); line-height: 1.4; letter-spacing: var(--an-ls-head); }
+.a3-intro::after { content: ""; display: block; width: 1px; height: 84px; margin: 52px auto 0; background: var(--an-line-strong); }
+
+/* 핵심 가치 세 줄 */
+.a3-values { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; text-align: center; }
+main.an3 .a3-values { padding-top: 48px; }
+.a3-values li { margin: 0; }
+.a3-values b { display: block; margin-bottom: 8px; font-weight: 500; }
+.a3-values a { display: block; max-width: 340px; margin: 0 auto; font-size: 16px; line-height: 1.7; color: var(--an-ink-soft); }
+.a3-values b { font-size: 18px; color: var(--an-ink); }
+
+/* 구역 제목: 모두 가운데 */
+.a3-title { padding: 88px 20px 52px; text-align: center; }
+.a3-title h2.an-label { margin: 0 0 14px; font: 500 var(--an-fs-label)/1.75 var(--an-font); letter-spacing: 0; color: var(--an-gold); }
+.a3-title h2:not(.an-label), .an3 .a3-say { max-width: 1000px; margin: 0 auto; font-family: var(--an-font-head); font-weight: var(--an-w-head); font-size: var(--an-fs-h2); line-height: 1.5; letter-spacing: var(--an-ls-head); text-wrap: balance; }
+.a3-note { text-align: center; }
+main.an3 .a3-note { max-width: 900px; margin: 0 auto; padding: 44px 20px 0; }
+.a3-more { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+main.an3 .a3-more { padding: 36px 20px 0; }
+.a3-more a { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 34px; border: 1px solid var(--an-ink); font-weight: 500; }
+.a3-more a:hover { background: var(--an-dark); color: var(--an-on-dark); }
+
+/* 외래·입원 */
+.a3-care { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; text-align: center; }
+.a3-care img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
+main.an3 .a3-care h3 { margin: 28px 0 10px; font-size: var(--an-fs-h3); line-height: 1.5; }
+main.an3 .a3-care p { max-width: 330px; margin: 0 auto; }
+
+/* 치료 프로그램: 사진과 흰 글상자가 번갈아 */
+.a3-care3 { display: grid; gap: 72px; }
+.a3-care3 article { display: grid; grid-template-columns: repeat(12, 1fr); align-items: center; }
+.a3-care3 img { grid-column: 1 / 9; grid-row: 1; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+.a3-care3 article > a { grid-column: 8 / 13; grid-row: 1; position: relative; padding: 52px 0 52px 56px; background: var(--an-bg); border-top: 1px solid var(--an-line-strong); border-bottom: 1px solid var(--an-line-strong); }
+.a3-care3 article:nth-child(2) img { grid-column: 5 / 13; }
+.a3-care3 article:nth-child(2) > a { grid-column: 1 / 6; padding: 52px 56px 52px 0; }
+.a3-care3 h3 { font-size: 34px; line-height: 1.5; }
+.a3-care3 .en { display: block; margin: 4px 0 16px; font: 400 16px/1.6 var(--an-font); letter-spacing: 0; color: var(--an-ink-soft); }
+
+/* 병실: 가운데 한 장이 크게, 옆 장은 살짝 */
+.a3-rooms { position: relative; display: flex; align-items: center; gap: 36px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.a3-rooms::-webkit-scrollbar { display: none; }
+.a3-rooms figure { flex: none; width: 62%; scroll-snap-align: center; }
+main.an3 .a3-rooms figure:first-child { margin-left: 19%; }
+main.an3 .a3-rooms figure:last-child { margin-right: 19%; }
+.a3-rooms.js figure { transform: scale(.88); opacity: .55; transition: transform .4s, opacity .4s; }
+.a3-rooms.js figure.on { transform: none; opacity: 1; }
+.a3-rooms img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; }
+.a3-rooms figcaption { margin: 0; padding-top: 20px; text-align: center; font-family: var(--an-font-head); font-weight: var(--an-w-head); font-size: 29px; line-height: 1.5; letter-spacing: var(--an-ls-head); color: var(--an-ink); }
+.a3-pn { display: flex; justify-content: center; gap: 12px; padding: 16px 0 14px; }
+.a3-pn[hidden] { display: none; }
+.a3-pn button { width: 56px; height: 56px; display: grid; place-items: center; padding: 0; border: 1px solid var(--an-line-strong); border-radius: 50%; background: none; color: inherit; cursor: pointer; }
+main.an3 .a3-rooms + .a3-pn + .a3-note { padding-top: 0; }
+
+/* 시설: 세로 사진 한 장과 글 */
+.a3-fac { display: grid; grid-template-columns: repeat(2, 1fr); gap: 56px; align-items: center; max-width: 1000px; text-align: center; }
+main.an3 .a3-fac { margin: 0 auto; padding-top: 88px; }
+.a3-fac img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
+.a3-fac h3 { font-size: var(--an-fs-h3); line-height: 1.5; }
+
+/* 의료진 */
+.a3-doc { display: grid; grid-template-columns: repeat(5, 1fr); gap: 24px; text-align: center; line-height: 1.5; }
+.a3-doc img { width: 100%; height: auto; aspect-ratio: 5 / 6; object-fit: cover; object-position: 50% 0; margin-bottom: 18px; }
+.a3-doc b { display: block; font-family: var(--an-font-head); font-weight: var(--an-w-head); font-size: 26px; letter-spacing: var(--an-ls-head); }
+.a3-doc span { font-size: 16px; color: var(--an-ink-soft); }
+
+/* 자주 묻는 질문 */
+.a3-qa { width: calc(100% - 40px); max-width: 940px; border-top: 1px solid var(--an-line-strong); }
+main.an3 .a3-qa { margin: 0 auto; }
+.a3-qa details, .a3-qa details:first-of-type { border-top: 0; border-bottom: 1px solid var(--an-line); }
+.a3-qa summary { display: flex; align-items: center; min-height: 84px; padding: 12px 44px 12px 0; font-size: 21px; font-weight: 500; line-height: 1.45; }
+.a3-qa summary:hover { color: inherit; }
+main.an3 .a3-qa details p { padding: 0 0 30px; margin: 0; }
+
+/* 암종별 */
+.a3-can ul { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--an-line-strong); }
+.a3-can li { margin: 0; }
+.a3-can li a { display: grid; place-items: center; min-height: 78px; height: 100%; padding: 8px; border-bottom: 1px solid var(--an-line); font-weight: 500; line-height: 1.4; text-align: center; }
+.a3-can li a:hover { background: var(--an-surface); }
+main.an3 .a3-talk { max-width: 940px; margin: 0 auto; padding: 0 20px; text-align: center; }
+.a3-talk img { width: 100%; height: auto; }
+
+/* 협력 병원·인증 */
+.a3-par { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px 28px; }
+.a3-par li { height: 78px; margin: 0; display: grid; place-items: center; }
+.a3-par img { width: 100%; max-width: 180px; height: auto; max-height: 65px; object-fit: contain; }
+.a3-cert { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 14px 24px; }
+.a3-cert img { width: 300px; height: auto; background: none; }
+.a3-cert figcaption { margin: 0; text-align: center; font-size: 1rem; letter-spacing: 0; color: var(--an-ink); }
+
+/* 병원 개요 */
+.a3-ov { display: grid; gap: 18px; max-width: 900px; }
+main.an3 .a3-ov { margin: 0 auto; padding: 0 20px; }
+
+/* 문의 */
+main.an3 > .a3-ct { margin-top: 112px; padding: 84px 20px 88px; background: var(--an-surface); text-align: center; }
+main.an3 .a3-ct h2.an-label { margin: 0 0 14px; font: 500 var(--an-fs-label)/1.75 var(--an-font); letter-spacing: 0; color: var(--an-gold); }
+.a3-ct .tel { display: block; justify-self: auto; text-align: center; letter-spacing: 0; font-family: var(--an-font-head); font-weight: var(--an-w-head); font-size: 54px; line-height: 1.3; }
+main.an3 .a3-ct .tel { margin: 18px 0 26px; }
+main.an3 .a3-ct .btn { display: inline-flex; min-width: 300px; margin: 0; }
+main.an3 .a3-ct .btn.primary { color: var(--an-kakao-ink); }
+main.an3 .a3-ct p:not(.a3-say) { max-width: 760px; margin: 22px auto 0; }
+.a3-ct p a, .a3-rel a { text-decoration: underline; text-underline-offset: 5px; }
+.a3-rel ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 28px; }
+.a3-rel a { display: inline-flex; align-items: center; min-height: 44px; }
+.a3-rel .source { font-size: 15px; color: var(--an-ink-soft); border: 0; padding: 4px 0 0; }
+main.an3 > .a3-rel { padding: 40px 20px 44px; text-align: center; }
+main.an3 .a3-rel h2 { font: 500 var(--an-fs-label)/1.75 var(--an-font); letter-spacing: 0; color: var(--an-gold); }
+.page-an3 .site-footer { margin-top: 0; }
+
+@media (min-width: 901px) and (max-width: 1199px) {
+  .a3-hero { height: 560px; }
+  /* 오른쪽 끝 상담 단추(폭 48px) 자리를 비운다 */
+  .a3-intro, .a3-title, main.an3 .a3-note, main.an3 .a3-more, main.an3 .a3-ov, main.an3 .a3-talk, main.an3 > .a3-ct, main.an3 > .a3-rel { padding-left: var(--an-gutter); padding-right: var(--an-gutter); }
+  .a3-qa { width: calc(100% - 2 * var(--an-gutter)); }
+  .a3-care3 article > a { padding: 32px 0 32px 32px; }
+  .a3-care3 article:nth-child(2) > a { padding: 32px 32px 32px 0; }
+  .a3-care3 h3 { font-size: 28px; }
+  .a3-doc { gap: 14px; }
+  .a3-doc b { font-size: 22px; }
+}
+@media (max-width: 900px) {
+  .a3-top span { display: none; }
+  .a3-top .an-w { justify-content: center; }
+  .a3-hero { height: 380px; }
+  .a3-bar { width: calc(100% - 40px); grid-template-columns: 1fr; }
+  main.an3 .a3-bar { margin-top: -36px; }
+  .a3-bar li, .a3-bar li:first-child { padding: 18px 14px; border-left: 0; border-top: 1px solid var(--an-line); }
+  .a3-bar li:first-child { border-top: 0; }
+  .a3-bar b { font-size: 23px; }
+  .a3-intro { padding-top: 60px; }
+  .a3-intro h1 { font-size: 17px; }
+  .an3 .a3-lead { letter-spacing: -.05em; }
+  .a3-intro::after { height: 52px; margin-top: 36px; }
+  .a3-values { grid-template-columns: 1fr; gap: 26px; }
+  main.an3 .a3-values { padding-top: 36px; }
+  .a3-title { padding: 60px 20px 32px; }
+  .a3-care { grid-template-columns: 1fr; gap: 44px; }
+  .a3-care img { aspect-ratio: 3 / 2; }
+  main.an3 .a3-care h3 { margin-top: 20px; font-size: 27px; }
+  .a3-care3 { gap: 44px; }
+  .a3-care3 article { display: block; }
+  .a3-care3 article > a, .a3-care3 article:nth-child(2) > a { display: block; padding: 24px 0 0; border: 0; }
+  .a3-care3 h3 { font-size: 27px; }
+  .a3-rooms { gap: 0; }
+  .a3-rooms figure { width: 86%; }
+  main.an3 .a3-rooms figure:first-child { margin-left: 7%; }
+  main.an3 .a3-rooms figure:last-child { margin-right: 7%; }
+  .a3-rooms figcaption { font-size: 24px; }
+  .a3-fac { grid-template-columns: 1fr; gap: 24px; }
+  main.an3 .a3-fac { padding-top: 60px; }
+  .a3-doc { grid-template-columns: repeat(3, 1fr); gap: 22px 10px; }
+  .a3-doc b { font-size: 21px; }
+  .a3-qa summary { min-height: 74px; font-size: 19px; }
+  .a3-can ul { grid-template-columns: 1fr 1fr; }
+  .a3-par { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px 12px; }
+  main.an3 > .a3-ct { margin-top: 72px; padding: 60px 20px; }
+  .a3-ct .tel { font-size: 38px; }
+}
+@media (prefers-reduced-motion: reduce) { .a3-rooms.js figure { transition: none; } }

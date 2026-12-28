@@ -1,5 +1,5 @@
 {
- "made": "2026-12-24 12:22",
+ "made": "2026-12-28 12:34",
  "pages": [
   {
    "file": "index.html",
@@ -9,12 +9,12 @@
     "치료 프로그램",
     "레지던스 회복공간",
     "의료진 소개",
-    "암정보 도서관",
-    "인증 내역",
-    "협력 병원",
     "함께 보기",
-    "상담",
-    "병원 개요"
+    "암정보 도서관",
+    "협력 병원",
+    "인증 내역",
+    "병원 개요",
+    "상담"
    ]
   },
   {
@@ -407,25 +407,23 @@
    "sec": -1,
    "section": "맨 위",
    "kind": "photo",
-   "src": "siksa-chiryosik-a.jpg",
-   "alt": "식판에 담긴 치료식 한 상",
-   "changeable": true,
-   "w": 1500,
-   "h": 1071,
+   "src": "byeongsil-naver-vip-02.jpg",
+   "alt": "VIP실 침실과 나무 칸막이 너머 응접 공간",
+   "changeable": false,
+   "w": 1600,
+   "h": 1067,
    "hero": false,
    "rec": [
     1600,
     0
    ],
    "recText": "긴 쪽 1600 이상",
-   "priority": "먼저 바꿀 사진(음식)",
-   "cat": "음식",
-   "uses": 4,
+   "priority": "",
+   "cat": "",
+   "uses": 2,
    "usedIn": [
     "첫 화면",
-    "유방암 치료 단계별 회복 안내",
-    "위암 수술 후 회복 안내",
-    "대장암·직장암 수술 후 회복 안내"
+    "암요양병원 입원 안내"
    ]
   },
   {
@@ -452,6 +450,74 @@
     "첫 화면",
     "림프부종·통증·영양·피로·퇴원 후 관리"
    ]
+  },
+  {
+   "page": "index.html",
+   "pageTitle": "첫 화면",
+   "sec": 0,
+   "section": "외래·입원 안내",
+   "kind": "photo",
+   "src": "byeongsil-teuksil-a.jpg",
+   "alt": "특실 침대와 보조 침대, 창가 탁자",
+   "changeable": false,
+   "w": 1448,
+   "h": 1086,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "첫 화면"
+   ]
+  },
+  {
+   "page": "index.html",
+   "pageTitle": "첫 화면",
+   "sec": 0,
+   "section": "외래·입원 안내",
+   "kind": "photo",
+   "src": "siksa-chiryosik-a.jpg",
+   "alt": "식판에 담긴 치료식 한 상",
+   "changeable": true,
+   "w": 1500,
+   "h": 1071,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "먼저 바꿀 사진(음식)",
+   "cat": "음식",
+   "uses": 4,
+   "usedIn": [
+    "첫 화면",
+    "유방암 치료 단계별 회복 안내",
+    "위암 수술 후 회복 안내",
+    "대장암·직장암 수술 후 회복 안내"
+   ]
+  },
+  {
+   "page": "index.html",
+   "pageTitle": "첫 화면",
+   "sec": 1,
+   "section": "치료 프로그램",
+   "kind": "slot",
+   "slot": "index-chiryo-portrait",
+   "label": "세로 영상 또는 사진 · 9:16 · 1080×1920",
+   "portrait": true,
+   "changeable": true,
+   "rec": [
+    1080,
+    1920
+   ],
+   "recText": "1080×1920 이상",
+   "priority": "빈 자리"
   },
   {
    "page": "index.html",
@@ -483,17 +549,48 @@
    "pageTitle": "첫 화면",
    "sec": 1,
    "section": "치료 프로그램",
-   "kind": "slot",
-   "slot": "index-chiryo-portrait",
-   "label": "세로 영상 또는 사진 · 9:16 · 1080×1920",
-   "portrait": true,
-   "changeable": true,
+   "kind": "photo",
+   "src": "chiryo-goap-sanso-a8945b8.jpg",
+   "alt": "고압산소치료실",
+   "changeable": false,
+   "w": 2000,
+   "h": 1333,
+   "hero": false,
    "rec": [
-    1080,
-    1920
+    1600,
+    0
    ],
-   "recText": "1080×1920 이상",
-   "priority": "빈 자리"
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "첫 화면"
+   ]
+  },
+  {
+   "page": "index.html",
+   "pageTitle": "첫 화면",
+   "sec": 1,
+   "section": "치료 프로그램",
+   "kind": "photo",
+   "src": "chiryo-jeonsin-onyeol-266e5d8.jpg",
+   "alt": "전신온열실",
+   "changeable": false,
+   "w": 2000,
+   "h": 1333,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 1,
+   "usedIn": [
+    "첫 화면"
+   ]
   },
   {
    "page": "index.html",
@@ -790,7 +887,7 @@
   {
    "page": "index.html",
    "pageTitle": "첫 화면",
-   "sec": 4,
+   "sec": 5,
    "section": "암정보 도서관",
    "kind": "photo",
    "src": "haengsa-talk-concert-c.jpg",
@@ -811,6 +908,32 @@
     "첫 화면",
     "프로그램 안내",
     "암정보 도서관"
+   ]
+  },
+  {
+   "page": "index.html",
+   "pageTitle": "첫 화면",
+   "sec": 9,
+   "section": "상담",
+   "kind": "photo",
+   "src": "gonggan-sangdamsil-b.jpg",
+   "alt": "원내 상담실의 상담 탁자와 의자",
+   "changeable": false,
+   "w": 1448,
+   "h": 965,
+   "hero": false,
+   "rec": [
+    1600,
+    0
+   ],
+   "recText": "긴 쪽 1600 이상",
+   "priority": "",
+   "cat": "",
+   "uses": 3,
+   "usedIn": [
+    "첫 화면",
+    "암요양병원 입원 안내",
+    "암요양병원 자주 묻는 질문"
    ]
   },
   {
@@ -868,8 +991,9 @@
    "recText": "긴 쪽 1600 이상",
    "priority": "",
    "cat": "",
-   "uses": 2,
+   "uses": 3,
    "usedIn": [
+    "첫 화면",
     "암요양병원 입원 안내",
     "암요양병원 자주 묻는 질문"
    ]
@@ -3305,8 +3429,9 @@
    "recText": "가로 2000 이상",
    "priority": "",
    "cat": "",
-   "uses": 2,
+   "uses": 3,
    "usedIn": [
+    "첫 화면",
     "암요양병원 입원 안내",
     "암요양병원 자주 묻는 질문"
    ]
