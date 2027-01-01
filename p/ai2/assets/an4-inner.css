@@ -1,0 +1,193 @@
+/* 하일렌요양병원 홈페이지 2026 — 4안(라운지) 안쪽 쪽 부품 · 2026-12-28
+   차례: style.css → an4.css → fab.css → 이 파일. 색·크기는 --an- 변수로만 쓴다.
+   짜임: 1100px 이상에서 구역 제목은 왼쪽 칸, 내용은 오른쪽 칸(4안의 「공간」 구역과 같은 4:8 짜임). 그보다 좁으면 한 줄로 쌓는다.
+   검토용 표식(.ph-todo::before, .slot-badge, .slot::after, [data-slot-empty])의 보임·숨김은 style.css 가 정하고 여기서 건드리지 않는다. */
+
+:root {
+  --in-h2: 27px;
+  --in-h3: 21px;
+  --in-sec: 64px;      /* 구역 위 여백 */
+  --in-pad: 26px;      /* 구역 윗선과 제목 사이 */
+}
+@media (min-width: 901px) { :root { --in-h2: 34px; --in-h3: 24px; --in-sec: 96px; --in-pad: 36px; } }
+@media (min-width: 1100px) {
+  :root {
+    --in-w: min(100% - 2 * var(--an-gutter), var(--an-wide));
+    --cols: [full-start] minmax(var(--an-gutter), 1fr) [wide-start] calc(var(--in-w) * .34)
+            [content-start] calc(var(--in-w) * .66) [content-end wide-end] minmax(var(--an-gutter), 1fr) [full-end];
+    /* 구역 안에서는 넓은 사진도 오른쪽 칸에 놓인다 */
+    --cols-sec: [full-start] minmax(var(--an-gutter), 1fr) [head-start] calc(var(--in-w) * .34)
+            [head-end wide-start content-start] calc(var(--in-w) * .66) [content-end wide-end] minmax(var(--an-gutter), 1fr) [full-end];
+  }
+}
+
+/* ───── 쪽 머리 ───── */
+main { padding-bottom: 0; }
+main > .crumb { grid-column: wide; margin-top: 20px; font-size: var(--an-fs-small); letter-spacing: 0; }
+main > h1 { grid-column: wide; font-size: var(--an-fs-h1); line-height: 1.32; margin: 28px 0 24px; }
+.lead { font-size: 1.12rem; line-height: 1.75; font-weight: 300; margin-bottom: 32px; }
+.lead strong { font-weight: 400; }
+@media (min-width: 901px) {
+  main > h1 { margin: 52px 0 44px; }
+  .lead { font-size: 1.2rem; margin-bottom: 48px; }
+}
+
+/* ───── 구역 제목 ───── */
+h2 { font-size: var(--in-h2); line-height: 1.36; margin: var(--in-sec) 0 18px; padding-top: var(--in-pad); border-top: 1px solid var(--an-line-strong); }
+h3 { font-size: var(--in-h3); line-height: 1.45; letter-spacing: -.035em; margin: 40px 0 10px; }
+h2 + h3, h2 + p + h3 { margin-top: 24px; }
+@media (min-width: 1100px) {
+  main > section:has(> h2) { grid-template-columns: var(--cols-sec); margin-top: var(--in-sec); }
+  main > section:has(> h2)::before { content: ""; grid-column: head-start / content-end; grid-row: 1; height: 1px; margin-bottom: var(--in-pad); background: var(--an-line-strong); }
+  main > section > h2 { grid-column: head; grid-row: 2 / span 60; align-self: start; position: sticky; top: 40px; scroll-margin-top: calc(var(--in-pad) + 4px); margin: 0; padding: 0 48px 0 0; border: 0; }
+  main > section > h2:target { position: static; }   /* 쪽 안 링크가 구역 맨 위로 가게 */
+  main > section > h2 + * { margin-top: 0; }
+  /* 구역 윗선 바로 아래에 문답·표가 올 때 선이 두 줄로 겹치지 않게 */
+  main > section > h2 + details:first-of-type, main > section > h2 + .facts { border-top: 0; }
+  main > section > h2 + .faq > details:first-of-type { border-top: 0; }
+  main > section > h2 + details, main > section > h2 + .faq { margin-top: -26px; }
+  main > section > h2 + .facts { margin-top: -17px; }
+}
+@media (min-width: 1100px) { main > section.faq:has(> h2), main > section.related:has(> h2) { margin-top: var(--in-sec); } }
+main > .muted:has(+ h1), main > .muted:has(+ .lead) { margin-bottom: 0; }
+main > .muted:has(+ h1) { grid-column: wide; margin-top: 28px; }
+main > .muted + h1 { margin-top: 10px; }
+
+/* ───── 글·목록 ───── */
+li { margin: 8px 0; }
+ol > li::marker { color: var(--an-gold); font-weight: 500; }
+main a:not([class]) { text-underline-offset: 5px; }
+.muted, small { color: var(--an-ink-soft); }
+.source { font-size: var(--an-fs-small); letter-spacing: 0; margin-top: var(--in-sec); padding-top: 18px; }
+.source b { font-weight: 500; }
+.cta { margin-top: 40px; }
+.cta-note { font-size: var(--an-fs-small); }
+
+/* ───── 핵심 안내(.facts)·표 ───── */
+.facts { border-top: 1px solid var(--an-line-strong); margin: 36px 0; }
+.facts dt, .facts dd { padding: 17px 0; border-bottom: 1px solid var(--an-line); }
+.facts dl { column-gap: 0; }
+.facts dt { padding-right: 14px; }
+.facts dt { color: var(--an-gold); font-size: .95rem; font-weight: 600; letter-spacing: 0; padding-top: 18px; }
+.facts dd { font-size: 1.03rem; }
+main dl:not(.facts dl) { margin: 20px 0 28px; border-top: 1px solid var(--an-line); }
+main dl:not(.facts dl) dt { padding-top: 16px; font-weight: 500; }
+main dl:not(.facts dl) dd { margin: 0; padding: 2px 0 16px; border-bottom: 1px solid var(--an-line); }
+table { font-size: 1rem; }
+th, td { padding: 16px 16px 16px 0; border-bottom: 1px solid var(--an-line); }
+th { color: var(--an-gold); font-size: .95rem; font-weight: 600; letter-spacing: 0; border-bottom: 1px solid var(--an-line-strong); }
+tbody th { border-bottom-color: var(--an-line); }
+.table-wrap {
+  background:
+    linear-gradient(90deg, var(--an-bg) 30%, transparent) 0 0 / 40px 100%,
+    linear-gradient(90deg, transparent, var(--an-bg) 70%) 100% 0 / 40px 100%,
+    linear-gradient(90deg, rgba(0,0,0,.13), transparent) 0 0 / 12px 100%,
+    linear-gradient(270deg, rgba(0,0,0,.13), transparent) 100% 0 / 12px 100%;
+  background-repeat: no-repeat; background-attachment: local, local, scroll, scroll;
+}
+
+/* 휴대폰: 여섯 열짜리 비급여 표. 비용 열이 밀지 않아도 보이게 칸을 줄인다 */
+@media (max-width: 700px) {
+  .table-wrap table:has(thead th:nth-child(6)) { min-width: 0; font-size: 13px; line-height: 1.45; }
+  .table-wrap table:has(thead th:nth-child(6)) :is(th, td) { padding: 11px 6px 11px 0; font-size: 13px; letter-spacing: -.02em; word-break: normal; overflow-wrap: anywhere; }
+  .table-wrap table:has(thead th:nth-child(6)) td:nth-last-child(2) { white-space: nowrap; }   /* 금액이 숫자 중간에서 끊기지 않게 */
+}
+
+/* ───── 밝은 칸: 안내 상자·차례·카드·단계 ───── */
+.note, .note.limit, .toc, .prog-list { background: var(--an-surface); border: 0; border-radius: var(--an-radius); padding: 24px 22px; margin: 28px 0; }
+.note.limit strong { color: var(--an-ink); }
+.note ul.links { border-top: 0; margin-bottom: 0; }
+.note ul.links > li:last-child { border-bottom: 0; }
+.toc b, .prog-list-tit { font-size: 1rem; font-weight: 600; letter-spacing: 0; color: var(--an-gold); }
+.toc li a { font-size: 1rem; min-height: 40px; padding: 6px 0; }
+.lib-index li a { font-weight: 400; }
+.prog-list ul { gap: var(--an-tile-gap); }
+.prog-list a, .prog-list span, ul.lib-shelf-index li a { background: var(--an-bg); border: 0; border-radius: var(--an-radius); min-height: 44px; padding: 10px 16px; font-size: 1rem; line-height: 1.5; }
+.prog-list a:hover, .prog-list a:focus-visible, ul.lib-shelf-index li a:hover { background: var(--an-dark); color: var(--an-on-dark); }
+@media (min-width: 901px) { .note, .note.limit, .toc, .prog-list { padding: 32px 36px; } }
+
+.cards:has(> .card) { gap: var(--an-tile-gap); margin: 28px 0; }
+.card { background: var(--an-surface); border: 0; border-radius: var(--an-radius); padding: 22px 22px 24px; }
+.card h3, .card:hover h3 { font-size: var(--in-h3); font-weight: var(--an-w-head); letter-spacing: -.035em; color: var(--an-ink); margin-bottom: 8px; }
+.card:hover h3 { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 6px; }
+.card p { font-size: .95rem; color: var(--an-ink-soft); }
+@media (min-width: 901px) { .card { padding: 28px 28px 32px; } }
+@media (min-width: 1100px) {
+  main > .cards.centers { grid-column: wide; grid-template-columns: repeat(5, minmax(0, 1fr)); margin: 4px 0 48px; }
+  .cards.centers .card { padding: 26px 22px 30px; }
+}
+ol.bap-steps { gap: var(--an-tile-gap); margin: 18px 0 24px; }
+ol.bap-steps li { margin: 0; background: var(--an-surface); border: 0; border-radius: var(--an-radius); padding: 14px 20px; font-size: 1rem; }
+ol.bap-steps li::before { color: var(--an-gold); font-weight: 500; }
+
+/* ───── 접는 문답 ───── */
+main details { border-bottom: 1px solid var(--an-line); }
+main details:first-of-type, h2 + details, h3 + details, p + details { border-top: 1px solid var(--an-line-strong); }
+main details + details { border-top: 0; }
+main summary, .lib-shelves details.lib-shelf > summary { font-size: 1.08rem; font-weight: 500; line-height: 1.5; padding: 22px 48px 22px 0; }
+main summary::after { right: 2px; width: 20px; height: 20px; margin-top: -10px; background: linear-gradient(currentColor, currentColor) center / 20px 1px no-repeat, linear-gradient(currentColor, currentColor) center / 1px 20px no-repeat; }
+main details p { margin-bottom: 26px; padding-right: 48px; }
+.faq summary { padding-left: 0; }
+.faq summary::before { content: none; }
+.lib-count { font-size: .85rem; letter-spacing: 0; }
+@media (min-width: 901px) { main summary, .lib-shelves details.lib-shelf > summary { font-size: 1.14rem; padding-top: 26px; padding-bottom: 26px; } }
+
+/* ───── 사진 ───── */
+figure figcaption { font-size: var(--an-fs-small); letter-spacing: 0; margin-top: 12px; }
+.gallery { gap: 28px 12px; }
+.gallery figure img { aspect-ratio: 3 / 2; }
+@media (min-width: 901px) { .gallery:has(> figure:nth-child(3):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.haengsa figcaption { font-size: 1rem; padding-top: 12px; }
+.haengsa figcaption b { font-size: var(--an-fs-small); color: var(--an-gold); font-weight: 500; }
+.floors .fl-photos figcaption, .cards.rooms .room-cap, .cards.diets .room-cap { font-size: var(--an-fs-small); letter-spacing: 0; }
+.cards.diets .diet-desc, .cards.meal-day p { font-size: var(--an-fs-small); }
+.cards.meal-day figcaption { font-size: 1rem; }
+html:not(.show-marks) .cards.rooms > .r-main:has(> [data-slot-empty]) .room-cap,
+html:not(.show-marks) .cards.diets > div:has(> [data-slot-empty]) .room-cap { border: 0; border-radius: var(--an-radius); }
+@media (min-width: 1100px) {
+  main > figure.hero img { width: 100%; }
+  main > section > .haengsa { justify-content: flex-start; gap: 32px 20px; }
+  main > section > .haengsa figure { flex-basis: calc((100% - 20px) / 2); }
+}
+
+/* ───── 의료진 ───── */
+.portrait { margin: 32px 0; }
+.portrait h2 { border-top: 0; padding-top: 0; margin: 0 0 14px; }
+.portrait h3 { margin-top: 26px; }
+.portrait figure img { width: min(100%, 420px); aspect-ratio: 628 / 472; margin: 0; }   /* 늦게 불러오는 사진의 자리를 먼저 잡는다 */
+@media (max-width: 559px) { .portrait > img { width: 200px; margin-bottom: 20px; } }
+main > .portrait:has(h2) { grid-column: wide; border-top: 1px solid var(--an-line-strong); padding-top: var(--in-pad); margin: 56px 0 0; }
+@media (max-width: 1099px) { main > .portrait:has(h2) { grid-column: content; } }
+@media (min-width: 1100px) {
+  main > .portrait:has(h2) { grid-template-columns: 34% 66%; gap: 0; margin-top: 80px; }
+  main > .portrait:has(h2) > img { width: calc(100% - 72px); }
+  main > .portrait:has(h2) h2 { font-size: var(--an-fs-h3); }
+}
+
+/* ───── 층별 안내 ───── */
+.floors { border-top: 1px solid var(--an-line-strong); }
+.floors > li { padding: 22px 0 24px; border-bottom: 1px solid var(--an-line); }
+.floors strong { font-size: 1.12rem; font-weight: 500; }
+.floors .sub { font-size: 1rem; }
+.floors .sub.etc, .floors p { font-size: .95rem; }
+
+/* ───── 함께 보기·더 읽어 보기 ───── */
+.related { margin-bottom: 0; }
+.related li { border-bottom: 1px solid var(--an-line); }
+.related li a { padding: 14px 0; line-height: 1.5; }
+.related li small { font-size: var(--an-fs-small); letter-spacing: 0; margin: -10px 0 12px; }
+section.related > ul:not(:has(small)) { display: grid; grid-template-columns: 1fr 1fr; gap: var(--an-tile-gap); }
+section.related > ul:not(:has(small)) > li { padding: 0; border: 0; background: var(--an-surface); }
+section.related > ul:not(:has(small)) > li > a { display: flex; align-items: center; height: 100%; min-height: 70px; padding: 10px 16px; font-weight: 500; }
+@media (min-width: 901px) {
+  section.related > ul:not(:has(small)) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  section.related > ul:not(:has(small)):has(> li:nth-child(4):last-child) { grid-template-columns: 1fr 1fr; }
+  section.related > ul:not(:has(small)) > li > a { min-height: 86px; padding: 10px 24px; }
+}
+ul.links > li { padding: 14px 0; border-color: var(--an-line); }
+.more a { text-underline-offset: 6px; }
+
+/* 치료 — 치료실 안내와 치료식 두 쪽을 오가는 단추 */
+main > .an-sub { display: flex; gap: 28px; margin: 8px 0 28px; border-bottom: 1px solid var(--an-line); }
+main > .an-sub a { padding: 14px 0; font-size: 1.1rem; color: var(--an-ink); text-decoration: none; }
+main > .an-sub a[aria-current="page"] { margin-bottom: -1px; border-bottom: 2px solid var(--an-ink); }
