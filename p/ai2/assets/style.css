@@ -932,3 +932,7 @@ html.show-marks .hwagin::before { position: static; display: block; width: fit-c
 ol.bap-steps { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 16px; padding: 0; list-style: none; counter-reset: bap; }
 ol.bap-steps li { counter-increment: bap; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--paper-soft); font-size: .9rem; }
 ol.bap-steps li::before { content: counter(bap) ". "; color: var(--ink-soft); }
+
+/* 일정표처럼 글자가 든 그림(2027-01-02): 어느 너비에서나 잘라 내지 않고 전체를 보여 준다 */
+figure.doc-full img { width: 100%; height: auto !important; max-height: none !important; aspect-ratio: auto !important; object-fit: contain !important; }
+figure.doc-full > a { display: block; }
